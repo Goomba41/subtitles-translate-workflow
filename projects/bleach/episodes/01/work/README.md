@@ -4,11 +4,11 @@
 
 | Файл | Откуда |
 |---|---|
-| `full.ass` | `../../scripts/prepare_source.py` (из mkv) |
+| `full.ass` | `../../../scripts/prepare_source.py` (из mkv) |
 | `src.tsv`, `uniq.tsv` | `prepare_source.py` |
 | `ru1.tsv`, `ru2.tsv`, `ru3.tsv` | перевод (хранятся в git) |
 | `soft.tsv` | мягкие варианты для all-ages (хранятся в git) |
-| `../../../fonts/*.ttf` | `../../scripts/fetch_fonts.sh` + локальная сборка |
+| `../../../fonts/*.ttf` | `../../../scripts/fetch_fonts.sh` + локальная сборка |
 
 `full.ass`, `src.tsv`, `uniq.tsv`, `rus_18.ass`, `rus_all.ass` в git не хранятся:
 они восстанавливаются из mkv и TSV перевода.
