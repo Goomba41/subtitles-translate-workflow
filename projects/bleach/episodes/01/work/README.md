@@ -15,12 +15,21 @@
 
 ## Сборка
 
+`../translation.tsv` — единый источник для переводчика и редактора.
+
 ```bash
-python build_table.py        # ../translation.tsv — человекочитаемая таблица
-python build_dialogue_list.py # ../dialogue-list.tsv — диалоговый лист
-python build_ru.py           # rus_18.ass
-python build_ru.py --all     # rus_all.ass
+# после правок translation.tsv
+python apply_translation.py   # translation.tsv -> ru1/2/3.tsv + soft.tsv
+
+python build_ru.py            # rus_18.ass
+python build_ru.py --all      # rus_all.ass
+
+python build_dialogue_list.py # ../dialogue-list.tsv из translation.tsv
 ```
+
+`build_table.py` — только первичная инициализация `translation.tsv`
+из `ru*.tsv` и `dialogue-list.tsv`. После ручных правок его не запускать:
+он перезапишет таблицу.
 
 `build_ru.py` читает `uniq.tsv` и `ru*.tsv`, собирает ASS с PT Sans, Neucha,
 Paper Johnny Eins RU, Pacifico, Marck Script и Yeseva One. Для 18+ и all-ages
