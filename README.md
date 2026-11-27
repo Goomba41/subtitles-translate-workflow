@@ -52,7 +52,7 @@ python build_ru.py
 python build_ru.py --all
 ```
 
-Сборка mkv — только `mkvmerge` (MKVToolNix), не ffmpeg: ffmpeg ломает ASS-дорожку для libass.
+Сборка mkv — только `mkvmerge` (MKVToolNix), не ffmpeg: ffmpeg ломает ASS-дорожку для libass. Если `mkvmerge` не в PATH, задайте `MKVMERGE=/path/to/mkvmerge`.
 
 ```bash
 cd projects/bleach

@@ -14,8 +14,9 @@ out="$4"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 fonts="$(cd "$here/.." && pwd)/fonts"
 
-if ! command -v mkvmerge >/dev/null 2>&1; then
-  echo "mkvmerge не найден. Установите MKVToolNix." >&2
+MKVMERGE="${MKVMERGE:-mkvmerge}"
+if ! command -v "$MKVMERGE" >/dev/null 2>&1; then
+  echo "mkvmerge не найден. Установите MKVToolNix или задайте MKVMERGE=/path/to/mkvmerge." >&2
   exit 1
 fi
 
@@ -32,7 +33,7 @@ do
 done
 
 # 3 — индекс английской полной дорожки в исходном релизе (0-based).
-mkvmerge -o "$out" \
+"$MKVMERGE" -o "$out" \
   --default-track-flag 3:no "$orig" \
   --language 0:rus --track-name "0:Russian [18+]" --default-track-flag 0:yes "$rus18" \
   --language 0:rus --track-name "0:Russian [All ages]" --default-track-flag 0:no "$rusall" \
