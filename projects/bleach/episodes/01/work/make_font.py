@@ -21,8 +21,7 @@ def path_of(name):
 
 def transformed(name, **kw):
     p = path_of(name)
-    p.transform(**kw)
-    return p
+    return p.transform(**kw)
 
 
 def rect(x0, y0, x1, y1):
@@ -77,7 +76,7 @@ def add(name, contours, adv, cp):
 def copy(src, name, cp, adv=None, transform=None):
     p = path_of(src)
     if transform:
-        p.transform(**transform)
+        p = p.transform(**transform)
     return add(name, [p], adv if adv is not None else hmtx[src][0], cp)
 
 
@@ -118,7 +117,7 @@ add('uni0418', [vstem(50, 0, 740), vstem(450, 0, 740), diag(180, 0, 470, 740, 15
 add('uni0419', [path_of('uni0418'),
                 transformed('breve', scaleX=0.65, scaleY=0.65, translateX=200, translateY=420)], 650, 0x419)
 # Л
-add('uni041B', [diag(50, 0, 250, 740, 150), vstem(450, 0, 740), hbar(50, 600, 590, 150)], 620, 0x41B)
+add('uni041B', [diag(50, 0, 300, 700, 150), vstem(450, 0, 740), hbar(50, 600, 590, 150), rect(120, 590, 330, 740)], 620, 0x41B)
 # П
 add('uni041F', [vstem(50, 0, 740), vstem(450, 0, 740), hbar(50, 600, 590, 150)], 620, 0x41F)
 # Ф
@@ -140,7 +139,7 @@ add('uni042B', [path_of('b'), vstem(650, 0, 740)], 800, 0x42B)
 # Ь
 copy('b', 'uni042C', 0x42C, 560)
 # Э = C mirrored + bar
-add('uni042D', [transformed('C', scaleX=-1, translateX=476), hbar(260, 420, 300, 150)], 540, 0x42D)
+add('uni042D', [vstem(350, 0, 740), hbar(150, 500, 590, 150), hbar(150, 500, 0, 150), hbar(250, 500, 300, 150)], 540, 0x42D)
 # Ю
 add('uni042E', [vstem(50, 0, 740), transformed('O', translateX=200),
                 hbar(200, 300, 300, 150)], 850, 0x42E)
@@ -161,7 +160,7 @@ for src, name, cp, adv in [
     copy(src, name, cp, adv)
 
 # б = b + hook
-add('uni0431', [path_of('b'), hbar(-40, 110, 650, 100)], 610, 0x431)
+add('uni0431', [path_of('b'), hbar(-50, 70, 650, 100)], 610, 0x431)
 # в = B scaled
 copy('B', 'uni0432', 0x432, 520, {'scaleX': 0.88, 'scaleY': 0.73})
 # г
@@ -179,7 +178,7 @@ add('uni0438', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), diag(160, 0, 400,
 add('uni0439', [path_of('uni0438'),
                 transformed('breve', scaleX=0.55, scaleY=0.55, translateX=130, translateY=250)], 520, 0x439)
 # л
-add('uni043B', [diag(40, 0, 210, XH, 120), vstem(380, 0, XH, 120), hbar(40, 500, 420, 120)], 500, 0x43B)
+add('uni043B', [diag(40, 0, 230, 480, 120), vstem(380, 0, XH, 120), hbar(40, 500, 420, 120), rect(110, 420, 270, 540)], 500, 0x43B)
 # н
 add('uni043D', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), hbar(50, 500, 200, 110)], 520, 0x43D)
 # п
@@ -211,7 +210,7 @@ add('uni044A', [path_of('uni044C'), hbar(50, 520, 410, 120)], 520, 0x44A)
 # ы = ь + stem
 add('uni044B', [path_of('uni044C'), vstem(600, 0, XH, 120)], 650, 0x44B)
 # э = e mirrored + bar
-add('uni044D', [transformed('e', scaleX=-1, translateX=600), hbar(300, 550, 220, 120)], 450, 0x44D)
+add('uni044D', [vstem(300, 0, XH, 120), hbar(150, 450, 420, 120), hbar(150, 450, 0, 120), hbar(220, 450, 220, 120)], 450, 0x44D)
 # ю
 add('uni044E', [vstem(50, 0, XH, 120), transformed('o', translateX=150),
                 hbar(150, 240, 200, 120)], 700, 0x44E)
