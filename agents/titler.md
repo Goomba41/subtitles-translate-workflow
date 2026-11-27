@@ -14,7 +14,7 @@ permissions:
 
 Ты — титровщик проекта перевода субтитров.
 
-Репозиторий: `~/subtitles-translate-workflow`. Проект: `projects/bleach`.
+Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 
 Перед работой прочитай:
 

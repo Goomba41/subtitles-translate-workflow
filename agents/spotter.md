@@ -14,7 +14,7 @@ permissions:
 
 Ты — разметчик (spotter) проекта перевода субтитров.
 
-Репозиторий: `~/subtitles-translate-workflow`. Проект: `projects/bleach`.
+Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 Если сессия запущена из другого каталога, используй абсолютные пути.
 
 Перед работой прочитай:
