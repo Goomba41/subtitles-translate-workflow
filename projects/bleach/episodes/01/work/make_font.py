@@ -58,6 +58,9 @@ def diag(x0, y0, x1, y1, w=150):
 
 
 def add(name, contours, adv, cp):
+    for p in contours:
+        if not p.clockwise:
+            p.reverse()
     pen = TTGlyphPen(glyf)
     if len(contours) == 1:
         contours[0].draw(pen)
@@ -93,35 +96,37 @@ direct = [
     ('C', 'uni0421', 0x421, 476),
     ('T', 'uni0422', 0x422, 652),
     ('X', 'uni0425', 0x425, 647),
-    ('Y', 'uni0423', 0x423, 640),
 ]
 for src, name, cp, adv in direct:
     copy(src, name, cp, adv)
 
 # ---------- upper case custom ----------
 # Б = b + top bar
-add('uni0411', [path_of('b'), hbar(50, 560, 590, 150)], 600, 0x411)
+add('uni0411', [path_of('b'), rect(50, 590, 570, 750)], 600, 0x411)
 # Г
 add('uni0413', [vstem(50), hbar(50, 450, 590, 150)], 480, 0x413)
 # Д
-add('uni0414', [diag(50, 0, 220, 740, 150), vstem(480, 0, 740), hbar(40, 630, 590, 150),
-                hbar(40, 630, 0, 150), rect(40, -110, 140, 120), rect(530, -110, 630, 120)], 700, 0x414)
+add('uni0414', [diag(60, 0, 300, 700, 150), rect(480, 0, 630, 740), rect(60, 590, 630, 740),
+                rect(60, 0, 630, 150), rect(60, -110, 160, 50), rect(530, -110, 630, 50)], 700, 0x414)
 # Ж
-add('uni0416', [vstem(40, 0, 740), vstem(610, 0, 740),
-                diag(160, 0, 610, 740, 140), diag(160, 740, 610, 0, 140)], 800, 0x416)
+add('uni0416', [rect(40, 0, 190, 740), rect(610, 0, 760, 740),
+                diag(100, 0, 700, 740, 140), diag(100, 740, 700, 0, 140)], 800, 0x416)
 # З = three scaled
 copy('three', 'uni0417', 0x417, 500, {'scaleX': 0.95, 'scaleY': 0.974})
 # И
-add('uni0418', [vstem(50, 0, 740), vstem(450, 0, 740), diag(180, 0, 470, 740, 150)], 650, 0x418)
+add('uni0418', [rect(50, 0, 200, 740), rect(450, 0, 600, 740), diag(140, 0, 510, 740, 150)], 650, 0x418)
 # Й = И + breve
 add('uni0419', [path_of('uni0418'),
                 transformed('breve', scaleX=0.65, scaleY=0.65, translateX=200, translateY=420)], 650, 0x419)
 # Л
-add('uni041B', [diag(50, 0, 300, 700, 150), vstem(450, 0, 740), hbar(50, 600, 590, 150), rect(120, 590, 330, 740)], 620, 0x41B)
+add('uni041B', [diag(60, 0, 300, 700, 150), rect(450, 0, 600, 740), rect(60, 590, 600, 740)], 620, 0x41B)
+# У
+add('uni0423', [diag(60, 740, 300, 430, 140), diag(540, 740, 300, 430, 140),
+                diag(300, 430, 250, 60, 120), rect(120, 0, 290, 120)], 640, 0x423)
 # П
 add('uni041F', [vstem(50, 0, 740), vstem(450, 0, 740), hbar(50, 600, 590, 150)], 620, 0x41F)
 # Ф
-add('uni0424', [path_of('O'), vstem(300, -100, 840)], 750, 0x424)
+add('uni0424', [path_of('O'), rect(300, -100, 460, 840)], 750, 0x424)
 # Ц
 add('uni0426', [vstem(50, 0, 740), vstem(400, 0, 740), hbar(50, 550, 0, 150),
                 rect(550, -150, 700, 120)], 700, 0x426)
@@ -133,16 +138,16 @@ add('uni0428', [vstem(50, 0, 740), vstem(300, 0, 740), vstem(550, 0, 740), hbar(
 add('uni0429', [vstem(50, 0, 740), vstem(300, 0, 740), vstem(550, 0, 740),
                 hbar(50, 700, 0, 150), rect(700, -150, 850, 120)], 850, 0x429)
 # Ъ
-add('uni042A', [path_of('b'), hbar(50, 600, 590, 150)], 650, 0x42A)
+add('uni042A', [path_of('b'), rect(50, 590, 610, 750)], 650, 0x42A)
 # Ы
-add('uni042B', [path_of('b'), vstem(650, 0, 740)], 800, 0x42B)
+add('uni042B', [path_of('b'), rect(650, 0, 800, 740)], 800, 0x42B)
 # Ь
-copy('b', 'uni042C', 0x42C, 560)
+add('uni042C', [rect(50, 0, 200, 740), transformed('o', scaleX=0.9, scaleY=1.0, translateX=120)], 560, 0x42C)
 # Э = C mirrored + bar
 add('uni042D', [vstem(350, 0, 740), hbar(150, 500, 590, 150), hbar(150, 500, 0, 150), hbar(250, 500, 300, 150)], 540, 0x42D)
 # Ю
-add('uni042E', [vstem(50, 0, 740), transformed('O', translateX=200),
-                hbar(200, 300, 300, 150)], 850, 0x42E)
+add('uni042E', [rect(50, 0, 200, 740), transformed('O', translateX=200),
+                rect(200, 300, 350, 450)], 850, 0x42E)
 # Я = R mirrored
 copy('R', 'uni042F', 0x42F, 600, {'scaleX': -1, 'translateX': 600})
 # Ё = E + dieresis
@@ -155,38 +160,40 @@ for src, name, cp, adv in [
     ('o', 'uni043E', 0x43E, 532), ('p', 'uni0440', 0x440, 590),
     ('c', 'uni0441', 0x441, 520), ('x', 'uni0445', 0x445, 620),
     ('k', 'uni043A', 0x43A, 570), ('m', 'uni043C', 0x43C, 750),
-    ('y', 'uni0443', 0x443, 590),
 ]:
     copy(src, name, cp, adv)
 
 # б = b + hook
-add('uni0431', [path_of('b'), hbar(-50, 70, 650, 100)], 610, 0x431)
+add('uni0431', [path_of('b'), diag(70, 740, -60, 660, 110)], 610, 0x431)
 # в = B scaled
 copy('B', 'uni0432', 0x432, 520, {'scaleX': 0.88, 'scaleY': 0.73})
 # г
 add('uni0433', [vstem(50, 0, XH, 120), hbar(50, 380, 420, 120)], 420, 0x433)
 # д = a + bottom bar/legs
-add('uni0434', [path_of('a'), hbar(40, 540, 0, 110), rect(40, -110, 130, 60), rect(450, -110, 540, 60)], 520, 0x434)
+add('uni0434', [path_of('a'), rect(40, 0, 540, 110), rect(40, -110, 130, 50), rect(450, -110, 540, 50)], 520, 0x434)
 # ж
-add('uni0436', [vstem(30, 0, XH, 120), vstem(500, 0, XH, 120),
-                diag(140, 0, 500, XH, 110), diag(140, XH, 500, 0, 110)], 620, 0x436)
+add('uni0436', [rect(30, 0, 150, XH), rect(470, 0, 590, XH),
+                diag(80, 0, 540, XH, 110), diag(80, XH, 540, 0, 110)], 620, 0x436)
 # з = three scaled
 copy('three', 'uni0437', 0x437, 430, {'scaleX': 0.85, 'scaleY': 0.71})
 # и
-add('uni0438', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), diag(160, 0, 400, XH, 120)], 520, 0x438)
+add('uni0438', [rect(50, 0, 170, XH), rect(350, 0, 470, XH), diag(130, 0, 390, XH, 120)], 520, 0x438)
 # й = и + breve
 add('uni0439', [path_of('uni0438'),
                 transformed('breve', scaleX=0.55, scaleY=0.55, translateX=130, translateY=250)], 520, 0x439)
 # л
-add('uni043B', [diag(40, 0, 230, 480, 120), vstem(380, 0, XH, 120), hbar(40, 500, 420, 120), rect(110, 420, 270, 540)], 500, 0x43B)
+add('uni043B', [diag(40, 0, 240, 480, 120), rect(380, 0, 500, XH), rect(40, 420, 500, XH)], 500, 0x43B)
 # н
 add('uni043D', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), hbar(50, 500, 200, 110)], 520, 0x43D)
 # п
 add('uni043F', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), hbar(50, 500, 420, 120)], 520, 0x43F)
 # т
 add('uni0442', [vstem(50, 0, XH, 120), vstem(340, 0, XH, 120), hbar(50, 460, 420, 120)], 480, 0x442)
+# у
+add('uni0443', [diag(60, XH, 300, 300, 120), diag(540, XH, 300, 300, 120),
+                diag(300, 300, 250, -100, 110), rect(120, -200, 290, -80)], 590, 0x443)
 # ф
-add('uni0444', [path_of('o'), vstem(240, -250, 700, 130)], 600, 0x444)
+add('uni0444', [path_of('o'), rect(240, -250, 380, 700)], 600, 0x444)
 # ц
 add('uni0446', [vstem(50, 0, XH, 120), vstem(330, 0, XH, 120), hbar(50, 450, 0, 120),
                 rect(450, -150, 570, 100)], 550, 0x446)
@@ -198,24 +205,19 @@ add('uni0448', [vstem(50, 0, XH, 120), vstem(260, 0, XH, 120), vstem(470, 0, XH,
 # щ
 add('uni0449', [vstem(50, 0, XH, 120), vstem(260, 0, XH, 120), vstem(470, 0, XH, 120),
                 hbar(50, 590, 0, 120), rect(590, -150, 720, 100)], 750, 0x449)
-# ь = b cut at x-height
-pen = TTGlyphPen(glyf)
-pathops.difference([path_of('b')], [rect(0, XH + 10, 700, 900)], pen)
-g = pen.glyph(); glyf['uni044C'] = g; g.recalcBounds(glyf); hmtx['uni044C'] = (520, g.xMin)
-for t in font['cmap'].tables:
-    if t.format in (4, 12):
-        t.cmap[0x44C] = 'uni044C'
+# ь = стойка + чаша o
+add('uni044C', [rect(50, 0, 170, XH), transformed('o', scaleX=0.85, scaleY=1.0, translateX=120)], 520, 0x44C)
 # ъ = ь + top bar
-add('uni044A', [path_of('uni044C'), hbar(50, 520, 410, 120)], 520, 0x44A)
+add('uni044A', [path_of('uni044C'), rect(50, 410, 520, 540)], 520, 0x44A)
 # ы = ь + stem
-add('uni044B', [path_of('uni044C'), vstem(600, 0, XH, 120)], 650, 0x44B)
+add('uni044B', [path_of('uni044C'), rect(600, 0, 730, XH)], 650, 0x44B)
 # э = e mirrored + bar
 add('uni044D', [vstem(300, 0, XH, 120), hbar(150, 450, 420, 120), hbar(150, 450, 0, 120), hbar(220, 450, 220, 120)], 450, 0x44D)
 # ю
-add('uni044E', [vstem(50, 0, XH, 120), transformed('o', translateX=150),
-                hbar(150, 240, 200, 120)], 700, 0x44E)
+add('uni044E', [rect(50, 0, 170, XH), transformed('o', translateX=150),
+                rect(150, 200, 280, 330)], 700, 0x44E)
 # я = r mirrored
-copy('r', 'uni044F', 0x44F, 500, {'scaleX': -1, 'translateX': 500})
+copy('R', 'uni044F', 0x44F, 500, {'scaleX': -1, 'scaleY': XH/752, 'translateX': 600})
 # ё = e + dieresis
 add('uni0451', [path_of('e'),
                 transformed('dieresis', scaleX=0.45, scaleY=0.45, translateX=180, translateY=300)], 600, 0x451)
