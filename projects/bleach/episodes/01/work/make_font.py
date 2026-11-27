@@ -109,8 +109,8 @@ add('uni0413', [vstem(50), hbar(50, 450, 590, 150)], 480, 0x413)
 add('uni0414', [diag(60, 0, 300, 700, 150), rect(480, 0, 630, 740), rect(60, 590, 630, 740),
                 rect(60, 0, 630, 150), rect(60, -110, 160, 50), rect(530, -110, 630, 50)], 700, 0x414)
 # Ж
-add('uni0416', [rect(40, 0, 190, 740), rect(610, 0, 760, 740),
-                diag(100, 0, 700, 740, 140), diag(100, 740, 700, 0, 140)], 800, 0x416)
+add('uni0416', [rect(300, 0, 450, 740),
+                diag(50, 0, 700, 740, 140), diag(50, 740, 700, 0, 140)], 800, 0x416)
 # З = three scaled
 copy('three', 'uni0417', 0x417, 500, {'scaleX': 0.95, 'scaleY': 0.974})
 # И
@@ -121,12 +121,12 @@ add('uni0419', [path_of('uni0418'),
 # Л
 add('uni041B', [diag(60, 0, 300, 700, 150), rect(450, 0, 600, 740), rect(60, 590, 600, 740)], 620, 0x41B)
 # У
-add('uni0423', [diag(60, 740, 300, 430, 140), diag(540, 740, 300, 430, 140),
-                diag(300, 430, 250, 60, 120), rect(120, 0, 290, 120)], 640, 0x423)
+tail = pathops.Path(); tail.moveTo(300, 430); tail.quadTo(300, 120, 140, 20); tail.stroke(120, 0, 0, 4)
+add('uni0423', [diag(60, 740, 300, 430, 140), diag(540, 740, 300, 430, 140), tail], 640, 0x423)
 # П
 add('uni041F', [vstem(50, 0, 740), vstem(450, 0, 740), hbar(50, 600, 590, 150)], 620, 0x41F)
 # Ф
-add('uni0424', [path_of('O'), rect(300, -100, 460, 840)], 750, 0x424)
+add('uni0424', [path_of('O'), rect(255, -100, 355, 840)], 750, 0x424)
 # Ц
 add('uni0426', [vstem(50, 0, 740), vstem(400, 0, 740), hbar(50, 550, 0, 150),
                 rect(550, -150, 700, 120)], 700, 0x426)
@@ -142,9 +142,9 @@ add('uni042A', [path_of('b'), rect(50, 590, 610, 750)], 650, 0x42A)
 # Ы
 add('uni042B', [path_of('b'), rect(650, 0, 800, 740)], 800, 0x42B)
 # Ь
-add('uni042C', [rect(50, 0, 200, 740), transformed('o', scaleX=0.9, scaleY=1.0, translateX=120)], 560, 0x42C)
+copy('b', 'uni042C', 0x42C, 560)
 # Э = C mirrored + bar
-add('uni042D', [vstem(350, 0, 740), hbar(150, 500, 590, 150), hbar(150, 500, 0, 150), hbar(250, 500, 300, 150)], 540, 0x42D)
+add('uni042D', [rect(400, 0, 500, 740), rect(150, 590, 500, 740), rect(150, 0, 500, 150), rect(250, 300, 500, 450)], 540, 0x42D)
 # Ю
 add('uni042E', [rect(50, 0, 200, 740), transformed('O', translateX=200),
                 rect(200, 300, 350, 450)], 850, 0x42E)
@@ -164,16 +164,17 @@ for src, name, cp, adv in [
     copy(src, name, cp, adv)
 
 # б = b + hook
-add('uni0431', [path_of('b'), diag(70, 740, -60, 660, 110)], 610, 0x431)
+hook = pathops.Path(); hook.moveTo(70, 700); hook.quadTo(-50, 700, -60, 600); hook.stroke(90, 0, 0, 4)
+add('uni0431', [path_of('b'), hook], 610, 0x431)
 # в = B scaled
 copy('B', 'uni0432', 0x432, 520, {'scaleX': 0.88, 'scaleY': 0.73})
 # г
 add('uni0433', [vstem(50, 0, XH, 120), hbar(50, 380, 420, 120)], 420, 0x433)
 # д = a + bottom bar/legs
-add('uni0434', [path_of('a'), rect(40, 0, 540, 110), rect(40, -110, 130, 50), rect(450, -110, 540, 50)], 520, 0x434)
+add('uni0434', [path_of('a'), rect(30, 0, 540, 120), rect(40, -110, 130, 20), rect(450, -110, 540, 20)], 520, 0x434)
 # ж
-add('uni0436', [rect(30, 0, 150, XH), rect(470, 0, 590, XH),
-                diag(80, 0, 540, XH, 110), diag(80, XH, 540, 0, 110)], 620, 0x436)
+add('uni0436', [rect(250, 0, 350, XH),
+                diag(50, 0, 550, XH, 110), diag(50, XH, 550, 0, 110)], 620, 0x436)
 # з = three scaled
 copy('three', 'uni0437', 0x437, 430, {'scaleX': 0.85, 'scaleY': 0.71})
 # и
@@ -188,12 +189,12 @@ add('uni043D', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), hbar(50, 500, 200
 # п
 add('uni043F', [vstem(50, 0, XH, 120), vstem(380, 0, XH, 120), hbar(50, 500, 420, 120)], 520, 0x43F)
 # т
-add('uni0442', [vstem(50, 0, XH, 120), vstem(340, 0, XH, 120), hbar(50, 460, 420, 120)], 480, 0x442)
+add('uni0442', [rect(50, 420, 460, 540), rect(210, 0, 330, 540)], 480, 0x442)
 # у
-add('uni0443', [diag(60, XH, 300, 300, 120), diag(540, XH, 300, 300, 120),
-                diag(300, 300, 250, -100, 110), rect(120, -200, 290, -80)], 590, 0x443)
+tail2 = pathops.Path(); tail2.moveTo(300, 300); tail2.quadTo(300, -30, 160, -170); tail2.stroke(110, 0, 0, 4)
+add('uni0443', [diag(60, XH, 300, 300, 120), diag(540, XH, 300, 300, 120), tail2], 590, 0x443)
 # ф
-add('uni0444', [path_of('o'), rect(240, -250, 380, 700)], 600, 0x444)
+add('uni0444', [path_of('o'), rect(215, -250, 305, 700)], 600, 0x444)
 # ц
 add('uni0446', [vstem(50, 0, XH, 120), vstem(330, 0, XH, 120), hbar(50, 450, 0, 120),
                 rect(450, -150, 570, 100)], 550, 0x446)
@@ -205,14 +206,25 @@ add('uni0448', [vstem(50, 0, XH, 120), vstem(260, 0, XH, 120), vstem(470, 0, XH,
 # щ
 add('uni0449', [vstem(50, 0, XH, 120), vstem(260, 0, XH, 120), vstem(470, 0, XH, 120),
                 hbar(50, 590, 0, 120), rect(590, -150, 720, 100)], 750, 0x449)
-# ь = стойка + чаша o
-add('uni044C', [rect(50, 0, 170, XH), transformed('o', scaleX=0.85, scaleY=1.0, translateX=120)], 520, 0x44C)
+# ь = b с обрезанным ascender
+b = path_of('b')
+if not b.clockwise:
+    b.reverse()
+clip = rect(0, XH, 700, 900)
+if not clip.clockwise:
+    clip.reverse()
+pen = TTGlyphPen(glyf)
+pathops.difference([b], [clip], pen)
+g = pen.glyph(); glyf['uni044C'] = g; g.recalcBounds(glyf); hmtx['uni044C'] = (520, g.xMin)
+for t in font['cmap'].tables:
+    if t.format in (4, 12):
+        t.cmap[0x44C] = 'uni044C'
 # ъ = ь + top bar
 add('uni044A', [path_of('uni044C'), rect(50, 410, 520, 540)], 520, 0x44A)
 # ы = ь + stem
 add('uni044B', [path_of('uni044C'), rect(600, 0, 730, XH)], 650, 0x44B)
 # э = e mirrored + bar
-add('uni044D', [vstem(300, 0, XH, 120), hbar(150, 450, 420, 120), hbar(150, 450, 0, 120), hbar(220, 450, 220, 120)], 450, 0x44D)
+add('uni044D', [rect(330, 0, 450, XH), rect(150, 420, 450, XH), rect(150, 0, 450, 120), rect(220, 220, 450, 340)], 450, 0x44D)
 # ю
 add('uni044E', [rect(50, 0, 170, XH), transformed('o', translateX=150),
                 rect(150, 200, 280, 330)], 700, 0x44E)
