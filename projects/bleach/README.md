@@ -1,0 +1,76 @@
+# Concentrated Bleach — русские субтитры
+
+Проект перевода фан-эдита «Concentrated Bleach» на русский язык.
+
+## Структура
+
+Общие материалы — в корне проекта, материалы серии — в `episodes/NN/`.
+
+- `style-guide.md` — правила языка, регистра, оформления.
+- `glossary.tsv` — термины и имена.
+- `characters.md` — голоса персонажей и хронология (append-only).
+- `decisions.md` — журнал решений.
+- `fonts.md` — карта шрифтов, реестр и процедура подбора.
+- `scripts/` — общие скрипты:
+  - `prepare_source.py` — извлекает полную английскую дорожку и строит `src.tsv` / `uniq.tsv`;
+  - `fetch_fonts.sh` — скачивает свободные шрифты;
+  - `mux_episode.sh` — собирает mkv через `mkvmerge`.
+- `fonts/` — локальные бинарники шрифтов (не в git; скачиваются/собираются).
+- `episodes/01/` — пилот:
+  - `translation.tsv` — таблица перевода (EN → RU, регистр, speaker/addressee);
+  - `dialogue-list.tsv` — диалоговый лист для разметчика;
+  - `scenes.md` — сцены и флаги;
+  - `changes.md` — редакторские правки;
+  - `dub-notes.md` — сравнение дорожек и whisper;
+  - `work/` — входные TSV и скрипты сборки ASS (см. `work/README.md`).
+
+## Быстрый старт
+
+```bash
+# из корня репозитория
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+
+cd projects/bleach
+./scripts/fetch_fonts.sh
+python scripts/prepare_source.py \
+  --mkv "/path/to/01 - Death and Strawberry.mkv" \
+  --work episodes/01/work
+
+cd episodes/01/work
+python build_table.py
+python build_dialogue_list.py
+python build_ru.py
+python build_ru.py --all
+```
+
+Сборка mkv — только `mkvmerge`, проверка — воспроизведением в mpv:
+
+```bash
+cd projects/bleach
+./scripts/mux_episode.sh \
+  "/path/to/01 - Death and Strawberry.mkv" \
+  episodes/01/work/rus_18.ass \
+  episodes/01/work/rus_all.ass \
+  "/path/to/01 - Death and Strawberry.rus.mkv"
+```
+
+## Что не хранится
+
+Медиа, извлечённые субтитры, ASS, превью и бинарники шрифтов в репозиторий не попадают.
+`prepare_source.py` восстанавливает `full.ass`, `src.tsv` и `uniq.tsv`;
+`fetch_fonts.sh` — свободные шрифты; кастомный `PaperJohnnyEinsRU.ttf`
+собирается локально из оригинала.
+
+## Статус
+
+- Пилот (эп. 01): перевод и редактура сделаны; актуальная сборка — `01 - Death and Strawberry.rus.v4.mkv` (18+ по умолчанию + all-ages; кастомный шрифт для опенинга).
+- Шрифтовая карта: см. `fonts.md`; кастомный шрифт — trial, требует доработки.
+- Отдельные агенты (разметчик, переводчик, редактор, титровщик, шрифтовик) — после фиксации правил.
+
+## Принципы
+
+- Смысл и интонация важнее буквы.
+- Современный разговорный русский без архаизмов и модного сленга.
+- Сила оригинала сохраняется; мат — только если он есть в оригинале.
+- Спорное — вопрос пользователю, а не молчаливое решение.

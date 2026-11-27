@@ -1,0 +1,33 @@
+# Медиа и субтитры — не храним
+*.mkv
+*.mp4
+*.wav
+*.ass
+
+# Изображения и превью
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Бинарники шрифтов: скачиваются или собираются локально
+projects/bleach/fonts/
+projects/bleach/episodes/*/work/fonts/
+projects/bleach/episodes/*/work/*.ttf
+projects/bleach/episodes/*/work/*.otf
+
+# Производные от медиа: пересобираются prepare_source.py
+projects/bleach/episodes/*/work/src.tsv
+projects/bleach/episodes/*/work/uniq.tsv
+
+# Инструменты
+*.AppImage
+squashfs-root/
+
+# ОС
+.DS_Store
