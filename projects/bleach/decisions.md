@@ -152,3 +152,12 @@
 - Следующий кандидат на кириллизацию — `ArnovaITC TT` (строка
   «Но поскольку мы бесформенны…»; в оригинале — Arnova, в переводе пока
   Marck Script).
+
+## 2026-11-27 — Arnova ITC RU и сборка v7
+
+- Arnova ITC TT кириллизирована: `ArnovaITCRU.ttf`, семейство `Arnova ITC RU`.
+  Строчные `ъ/ы/ь` приведены к x-height (405), чаши 0…310; `Ь` — 690.
+- В `build_ru.py` роль `intro` переведена с Marck Script на Arnova ITC RU;
+  `Poem` (длинный стих 18:03) оставлен на Marck Script.
+- `mux_episode.sh` вкладывает `ArnovaITCRU.ttf`; v7 собран `mkvmerge`.
+- Хранение видео: оригинал + предыдущая (v6) + актуальная (v7); v5 удалён.

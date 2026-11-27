@@ -9,7 +9,7 @@
 | Карточка Ичиго | FOT-Greco Std DB Strp | 90 | **есть** | узкий serif с разрядкой | оставить оригинал |
 | Опенинг | Paper Johnny Eins | 48 | нет | плотный display с надрезами | подбор для русского; ромадзи — оригинал |
 | Эндинг | olivier | 18 | нет | рукописный кистевой | подбор для русского; ромадзи — оригинал |
-| Вступление | ArnovaITC TT | 9 | нет | кистевой курсив | подбор |
+| Вступление | ArnovaITC TT | 9 | нет | кистевой курсив | Arnova ITC RU (custom), v7 |
 | «SOUL REAPER» | Subway Novella | 5 | нет | трафаретный serif | подбор |
 | Стих | A-OTF Kaisho MCBK1 Pro | 2 | нет | японская каллиграфия | подбор |
 | Не используются | Outfit Medium, Comic Sans, Georgia | 0 | Outfit — нет; остальные — да | — | резерв |
@@ -44,9 +44,9 @@
 | Диалоги | Qlassik Bold | PT Sans Bold | locked | Commissioner, Nunito Sans |
 | Вывески | International Playboy | Neucha | trial | Pangolin, Underdog |
 | Карточка | FOT-Greco | PT Sans 18 | fallback | FOT-Greco (не помещается), PT Serif 18–19 |
-| Опенинг | Paper Johnny Eins | Paper Johnny Eins RU (custom) | trial | Unbounded 600, Russo One; платные TT Travels Next, Druk Wide |
+| Опенинг | Paper Johnny Eins | Paper Johnny Eins RU (custom) | locked | Unbounded 600, Russo One; платные TT Travels Next, Druk Wide |
 | Эндинг | olivier | Pacifico | trial | Caveat, Marck Script |
-| Вступление | ArnovaITC | Marck Script | trial | Bad Script, Caveat |
+| Вступление | ArnovaITC | Arnova ITC RU (custom) | locked | Bad Script, Caveat |
 | SOUL REAPER | Subway Novella | Yeseva One | trial | Prata, Playfair Display SC |
 | Стих | A-OTF Kaisho | Marck Script | trial | Lobster, Ruslan Display, Bad Script; платный Bickham Script Pro 3 |
 
@@ -211,7 +211,12 @@
   этих двух строк, затем остальной алфавит.
 - Лицензия: ITC, коммерческий; производный шрифт — только локально.
 
-### Arnova ITC RU — итерация 2
+Итерация 3: высоты выровнены — строчные `ъ/ы/ь` опущены с 580 до 405
+(x-height), чаши оставлены 0…310; `Ь` подтянута до 690. Шрифт
+используется в v7 для вступления; оригинальный `ArnovaITC TT`
+остаётся в mkv как вложение.
+
+### Arnova ITC RU — итерации 2–3
 
 - Профиль: UPM 1000, cap ≈ 680, x-height ≈ 400, стойки 110–140,
   планки 90–100, кистевой дисплейный стиль.

@@ -7,7 +7,7 @@ OUT = 'rus_all.ass' if ALL else 'rus_18.ass'
 FONT = '../../../fonts/PTSans-Bold.ttf'
 ROLE = {
     'signs': '../../../fonts/Neucha.ttf',
-    'intro': '../../../fonts/MarckScript-Regular.ttf',
+    'intro': '../../../fonts/ArnovaITCRU.ttf',
     'soul': '../../../fonts/YesevaOne-Regular.ttf',
     'profile': '../../../fonts/FOT_Greco_Std_DB_Strp.otf',
     'poem': '../../../fonts/MarckScript-Regular.ttf',
@@ -28,7 +28,7 @@ def role_font(style, raw):
 
 def font_tag(style, raw):
     if '\\fnInternational Playboy' in raw: return '{\\fnNeucha}'
-    if '\\fnArnovaITC TT' in raw: return '{\\fnMarck Script}'
+    if '\\fnArnovaITC TT' in raw: return '{\\fnArnova ITC RU}'
     if '\\fnSubway Novella' in raw: return '{\\fnYeseva One}'
     if '\\fnFOT-Greco' in raw: return ''
     return ''

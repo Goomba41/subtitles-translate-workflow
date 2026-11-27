@@ -27,7 +27,8 @@ for f in \
   PaperJohnnyEinsRU.ttf \
   Pacifico-Regular.ttf \
   MarckScript-Regular.ttf \
-  YesevaOne-Regular.ttf
+  YesevaOne-Regular.ttf \
+  ArnovaITCRU.ttf
 do
   [ -f "$fonts/$f" ] && args+=(--attach-file "$fonts/$f")
 done

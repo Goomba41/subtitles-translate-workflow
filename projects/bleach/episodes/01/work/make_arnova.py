@@ -174,35 +174,29 @@ def copy(src, name, cp, adv=None, **tf):
 
 # ---------------- shared pieces ----------------
 Tbar = clip('T', -40, 570, 690, 680)
-tbar_low = clip('t', -20, 430, 610, 545)
 Hbar = clip('H', 140, 230, 620, 375)
-stemHl = clip('H', 20, -120, 240, 700)
-stemHr = clip('H', 530, -110, 740, 780)
+Hbar_mid = clip('H', 245, 230, 515, 375)
+# чистый кистевой торец перекладины T (для язычков э/Э), развёрнут влево
+Ttail = mirror(clip('T', 560, 540, 700, 690), 1400)
+# настоящая кистевая перекладина t (в старой версии срезался только её торец,
+# поэтому н и ч получали тонкую линейку)
+# стойки H: отрезаем короткий «сустав» перекладины и её кистевой вынос,
+# иначе на вертикали остаётся горизонтальная заусеница (Г, Д, Л, Ц, Ы, Ф, Ю, Ж)
+stemHl_raw = clip('H', 20, -120, 240, 700)
+stemHr_raw = clip('H', 470, -110, 740, 780)
+stemHl = cut(stemHl_raw, rect(184, 195, 400, 410))
+stemHr = cut(cut(stemHr_raw, rect(300, 245, 570, 400)),
+             rect(642, 250, 900, 390))
 stemN = clip('n', 40, -40, 215, 600)
 longstem = fit_y(stemN, -105, 690)
-
-# Чистая кистевая стойка из 'l' — без заусенцев от перекладин H.
-lstem = clip('l', 60, 30, 330, 760)  # без нижнего «фута»
-lstem_r = mirror(lstem, 63 + 324)
-
-
-def cbar(x0, x1, y0, y1, seed=0):
-    # чистая кистевая планка без тонких концов
-    h = y1 - y0
-    cy = (y0 + y1) / 2
-    pts = [(x0, cy), ((x0 + x1) / 2, cy + 1), (x1, cy)]
-    widths = [h * 0.9, h, h * 0.95]
-    return ribbon(pts, widths, seed=seed, jitter=2.5, cap_skew=6)
+# чистая высокая стойка b: без перекладин, 0..700, живой кистевой край
+bstem_raw = clip('b', 40, -120, 185, 720)
+# чаша: правая часть o, срезанная слева (срез закроет стойка)
+o_right = cut(path_of('o'), rect(-300, -400, 170, 700))
 
 
-def cstem(x, y0, y1, w=150, right=False):
-    # чистая кистевая стойка без «футов» и заусенцев
-    cx = x + w / 2
-    slant = -7 if right else 7
-    pts = [(cx - slant, y0), (cx, (y0 + y1) / 2), (cx + slant, y1)]
-    widths = [w * 0.9, w, w * 0.95]
-    return ribbon(pts, widths, seed=int(x * 7 + y0 * 3 + (1 if right else 0)),
-                  jitter=3.5, cap_skew=7)
+def bowl(b, t, l, r):
+    return fit_x(fit_y(o_right, b, t), l, r)
 
 # =====================================================================
 # UPPER
@@ -218,18 +212,18 @@ O = path_of('O')
 # Б
 add('uni0411', [b, bar_at(Tbar, 45, 640, 585, 672)], 0x411)
 # Г
-add('uni0413', [cstem(40, -100, 690), bar_at(Tbar, 40, 540, 585, 675)], 0x413)
+add('uni0413', [stemHl, bar_at(Tbar, 45, 540, 570, 660)], 0x413)
 # Д
 add('uni0414', [
     bar_at(Tbar, 25, 690, 585, 675),
-    cstem(540, -120, 690, 150, right=True),
+    place_right(fit_y(stemHr, -120, 690), 690),
     ribbon(qbez((185, 640), (135, 300), (70, -100), 14), [140] * 6 + [125] * 4 + [112] * 5, seed=31),
-    cbar(0, 720, -145, -45, seed=51),
-    cstem(10, -235, -120, 140),
-    cstem(580, -235, -120, 140, right=True),
+    bar_at(Hbar, 0, 720, -145, -45),
+    place_left(fit_y(clip('H', 530, -110, 740, 0), -235, -120), 10),
+    place_right(fit_y(clip('H', 530, -110, 740, 0), -235, -120), 710),
 ], 0x414)
 # Ж
-add('uni0416', [path_of('X'), cstem(325, 0, 680, 150)], 0x416)
+add('uni0416', [path_of('X'), align_center(fit_y(stemHr, 0, 680), 325)], 0x416)
 # З
 add('uni0417', [move(fit_y(path_of('three'), -5, 655), dy=5)], 0x417)
 # И
@@ -239,13 +233,14 @@ br = align_center(scale_about(fit_y(path_of('breve'), 705, 800), sx=0.9, sy=1.0,
 add('uni0419', [path_of('uni0418'), br], 0x419)
 # Л
 add('uni041B', [
-    cstem(560, -100, 690, 150, right=True),
-    bar_at(Tbar, 40, 610, 585, 675),
-    cstem(30, -100, 685, 160),
+    place_right(fit_y(stemHr, -100, 690), 610),
+    bar_at(Tbar, 40, 590, 585, 675),
+    place_left(fit_y(clip('l', 40, -70, 340, 700), 0, 685), 30),
 ], 0x41B)
 # П
-add('uni041F', [cstem(40, -100, 690), cstem(550, -100, 690, 150, right=True),
-                bar_at(Tbar, 20, 700, 585, 675)], 0x41F)
+add('uni041F', [place_left(fit_y(stemHl, -60, 660), 40),
+                place_right(fit_y(stemHr, -60, 660), 700),
+                bar_at(Hbar, 40, 700, 555, 660)], 0x41F)
 # У
 add('uni0423', [
     ribbon(qbez((40, 650), (160, 330), (305, 30), 16), [120] * 6 + [100] * 6 + [78] * 5, seed=11),
@@ -253,37 +248,41 @@ add('uni0423', [
     ribbon(qbez((305, 75), (300, -80), (150, -255), 16), [95] * 8 + [72] * 5 + [42] * 4, seed=13),
 ], 0x423)
 # Ф
-add('uni0424', [O, cstem(316, -105, 757, 150)], 0x424)
+add('uni0424', [O, align_center(fit_y(stemHr, -105, 757), 391)], 0x424)
 # Ц
 add('uni0426', [
-    cstem(40, -110, 690, 150),
-    cstem(530, -235, 690, 150, right=True),
-    cbar(10, 680, -55, 35, seed=52),
+    place_left(fit_y(stemHl, -45, 690), 40),
+    place_right(fit_y(stemHr, -235, 690), 680),
+    bar_at(Hbar_mid, 40, 680, -55, 35),
 ], 0x426)
 # Ч
-add('uni0427', [cstem(40, 225, 690, 150), cstem(530, -110, 690, 150, right=True),
-                bar_at(Hbar, 40, 560, 225, 355)], 0x427)
+add('uni0427', [cut(path_of('H'), rect(-200, -200, 235, 225))], 0x427)
 # Ш
-add('uni0428', [cstem(40, -105, 690, 150), cstem(340, -105, 690, 150),
-                cstem(650, -105, 690, 150, right=True),
-                cbar(20, 800, -55, 45, seed=53)], 0x428)
+sh1 = place_left(longstem, 40)
+sh2 = move(scale_about(place_left(longstem, 0), sx=0.96, cx=0), dx=340)
+sh3 = place_left(scale_about(longstem, sx=1.04, cx=0), 650)
+add('uni0428', [sh1, sh2, sh3, bar_at(Tbar, 20, 800, -55, 45)], 0x428)
 # Щ
-add('uni0429', [cstem(40, -105, 690, 150), cstem(340, -105, 690, 150),
-                cstem(650, -235, 690, 150, right=True),
-                cbar(20, 800, -55, 45, seed=53)], 0x429)
+add('uni0429', [
+    place_left(longstem, 40),
+    move(scale_about(place_left(longstem, 0), sx=0.96, cx=0), dx=340),
+    place_right(fit_y(stemN, -235, 690), 810),
+    bar_at(Tbar, 20, 800, -55, 45),
+], 0x429)
 # Ь
-add('uni042C', [scale_about(b, sx=1.08, sy=0.97, cy=0)], 0x42C)
+add('uni042C', [scale_about(b, sx=1.08, sy=690 / 700, cy=0)], 0x42C)
 # Ъ
 add('uni042A', [path_of('uni042C'), bar_at(Hbar, -160, 120, 600, 690)], 0x42A)
 # Ы
-add('uni042B', [path_of('uni042C'), cstem(600, -100, 690, 150, right=True)], 0x42B)
+add('uni042B', [path_of('uni042C'), place_left(fit_y(stemHr, -100, 690), 600)], 0x42B)
 # Э
-add('uni042D', [mirror(path_of('C'), 717), bar_at(Hbar, 240, 650, 280, 400)], 0x42D)
+add('uni042D', [mirror(path_of('C'), 723),
+                bar_at(Ttail, 300, 650, 280, 370)], 0x42D)
 # Ю
 add('uni042E', [
-    cstem(40, -105, 700, 150),
+    place_left(fit_y(stemHr, -105, 700), 40),
     place_left(scale_about(O, sx=0.86, sy=0.88, cx=391, cy=322), 250),
-    cbar(120, 320, 300, 400, seed=59),
+    bar_at(Hbar, 175, 345, 300, 400),
 ], 0x42E)
 # Я
 add('uni042F', [mirror(path_of('R'), 700)], 0x42F)
@@ -302,21 +301,25 @@ add('uni0431', [path_of('six')], 0x431)
 add('uni0443', [path_of('y')], 0x443)
 add('uni043F', [path_of('n')], 0x43F)
 
-b_low = cut(b, rect(-200, 320, 600, 950))
-add('uni044C', [b_low, cstem(41, -80, 400, 140)], 0x44C)
-add('uni044A', [b_low, cstem(41, -80, 400, 140), bar_at(Hbar, -130, 110, 320, 410)], 0x44A)
-add('uni044B', [b_low, cstem(41, -80, 400, 140), cstem(520, -30, 400, 140, right=True)], 0x44B)
+b_low = cut(b, rect(-200, 435, 600, 950))
+low_stem = place_left(fit_y(bstem_raw, -30, 405), 30)
+low_bowl = bowl(-25, 310, 120, 440)
+low_stem2 = place_left(scale_about(fit_y(bstem_raw, -30, 405), sx=0.96, cx=0), 540)
+add('uni044C', [low_stem, low_bowl], 0x44C)
+add('uni044A', [low_stem, low_bowl,
+                bar_at(Ttail, -60, 120, 325, 403)], 0x44A)
+add('uni044B', [low_stem, low_bowl, low_stem2], 0x44B)
 
 add('uni0432', [fit_y(scale_about(path_of('B'), sx=0.86, cx=305), -20, 405)], 0x432)
-add('uni0433', [cstem(40, -55, 410, 130),
+add('uni0433', [place_left(fit_y(stemHl, -55, 410), 40),
                 bar_at(Tbar, 40, 390, 335, 415)], 0x433)
 add('uni0434', [
     bar_at(Tbar, 20, 455, 325, 415),
-    cstem(390, -60, 410, 120, right=True),
+    place_right(fit_y(stemN, -60, 410), 450),
     ribbon(qbez((140, 395), (100, 180), (55, -75), 12), [115] * 5 + [105] * 4 + [92] * 4, seed=32),
-    cbar(0, 500, -95, -15, seed=54),
-    cstem(10, -160, -80, 110),
-    cstem(390, -160, -80, 110, right=True),
+    bar_at(Hbar, 0, 500, -95, -15),
+    place_left(fit_y(clip('H', 530, -110, 740, 0), -160, -80), 10),
+    place_right(fit_y(clip('H', 530, -110, 740, 0), -160, -80), 490),
 ], 0x434)
 add('uni0436', [scale_about(path_of('x'), sx=1.12, cx=230),
                 align_center(fit_y(stemN, -20, 410), 225)], 0x436)
@@ -333,25 +336,43 @@ add('uni043B', [
     bar_at(Tbar, 30, 430, 325, 410),
     place_left(fit_y(clip('l', 40, -70, 340, 600), -20, 410), 20),
 ], 0x43B)
-add('uni043D', [cstem(20, -30, 405, 130), cstem(500, -30, 405, 130, right=True),
-                cbar(140, 380, 150, 280, seed=57)], 0x43D)
+add('uni043D', [
+    place_left(fit_y(stemN, -30, 405), 20),
+    place_right(fit_y(stemN, -30, 405), 500),
+    bar_at(Hbar_mid, 110, 420, 170, 255),
+], 0x43D)
 add('uni0442', [bar_at(Tbar, 30, 430, 330, 410),
                 align_center(fit_y(clip('l', 40, -70, 340, 600), -25, 410), 240)], 0x442)
 add('uni0444', [path_of('o'), align_center(fit_y(clip('H', 530, -150, 740, 600), -140, 590), 258)], 0x444)
-add('uni0446', [cstem(20, -30, 405, 130), cstem(470, -175, 405, 130, right=True),
-                cbar(10, 480, -60, 20, seed=55)], 0x446)
-add('uni0447', [cstem(20, 170, 405, 130), cstem(480, -30, 405, 130, right=True),
-                cbar(10, 400, 140, 260, seed=58)], 0x447)
-add('uni0448', [cstem(20, -30, 405, 130), cstem(220, -30, 405, 130),
-                cstem(440, -30, 405, 130, right=True),
-                cbar(10, 590, -55, 20, seed=56)], 0x448)
-add('uni0449', [cstem(20, -30, 405, 130), cstem(220, -30, 405, 130),
-                cstem(440, -175, 405, 130, right=True),
-                cbar(10, 590, -55, 20, seed=56)], 0x449)
-add('uni044D', [mirror(path_of('e'), 560), bar_at(tbar_low, 300, 500, 150, 260)], 0x44D)
-add('uni044E', [cstem(30, -30, 405, 130),
-                place_left(scale_about(path_of('o'), sx=0.95, sy=0.95, cx=258, cy=185), 180),
-                cbar(100, 260, 150, 260, seed=60)], 0x44E)
+add('uni0446', [
+    place_left(fit_y(stemN, -30, 405), 20),
+    place_right(fit_y(stemN, -175, 405), 470),
+    bar_at(Hbar, 10, 480, -60, 20),
+], 0x446)
+add('uni0447', [
+    place_left(fit_y(clip('n', 40, -40, 180, 600), 225, 405), 20),
+    place_right(fit_y(stemN, -30, 405), 480),
+    bar_at(Hbar_mid, 28, 430, 150, 240),
+], 0x447)
+add('uni0448', [
+    place_left(stemN, 20),
+    move(place_left(stemN, 0), dx=220),
+    place_right(stemN, 570),
+    bar_at(Tbar, 10, 590, -55, 20),
+], 0x448)
+add('uni0449', [
+    place_left(stemN, 20),
+    move(place_left(stemN, 0), dx=220),
+    place_right(fit_y(stemN, -175, 400), 590),
+    bar_at(Tbar, 10, 590, -55, 20),
+], 0x449)
+add('uni044D', [mirror(path_of('c'), 552),
+                bar_at(Ttail, 230, 470, 165, 245)], 0x44D)
+add('uni044E', [
+    place_left(fit_y(stemN, -30, 405), 30),
+    place_left(scale_about(path_of('o'), sx=0.95, sy=0.95, cx=258, cy=185), 180),
+    bar_at(Hbar_mid, 60, 250, 165, 245),
+], 0x44E)
 add('uni044F', [fit_y(mirror(path_of('R'), 700), -25, 405)], 0x44F)
 add('uni0451', [path_of('e'),
                 align_center(fit_y(path_of('dieresis'), 430, 500), 285)], 0x451)
