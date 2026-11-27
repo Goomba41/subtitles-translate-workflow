@@ -31,10 +31,10 @@ def wobble(seed):
 
 def rect(x0, y0, x1, y1):
     """Прямоугольник в стиле оригинала: углы чуть «гуляют», срезы косые."""
-    a = wobble(int(x0) + int(y1) * 3)
-    b = wobble(int(x1) + int(y0) * 5)
-    c = wobble(int(x0) * 7 + int(y0))
-    d = wobble(int(x1) * 11 + int(y1))
+    a = wobble(int(x0) + int(y1) * 3) * 2
+    b = wobble(int(x1) + int(y0) * 5) * 2
+    c = wobble(int(x0) * 7 + int(y0)) * 2
+    d = wobble(int(x1) * 11 + int(y1)) * 2
     p = pathops.Path()
     p.moveTo(x0 + c, y0 - 7 + a)
     p.lineTo(x1 - d, y0 + 6 + b)
@@ -46,10 +46,10 @@ def rect(x0, y0, x1, y1):
 
 def vstem(x, y0=0, y1=CAP, w=150):
     """Стойка с наклоном и срезанным верхним правым углом."""
-    s = wobble(int(x) + int(y1))
-    t = wobble(int(x) * 3 + int(y0))
-    b = wobble(int(x) + int(y1) * 5)
-    c = 12 + abs(wobble(int(x) * 5 + int(y1)))
+    s = wobble(int(x) + int(y1)) * 2
+    t = wobble(int(x) * 3 + int(y0)) * 2
+    b = wobble(int(x) + int(y1) * 5) * 2
+    c = 22 + abs(wobble(int(x) * 5 + int(y1))) * 2
     p = pathops.Path()
     p.moveTo(x + b, y0 - 8)
     p.lineTo(x + w - t, y0 + 7)
@@ -62,8 +62,8 @@ def vstem(x, y0=0, y1=CAP, w=150):
 
 def hbar(x0, x1, y, h=150):
     """Планка с наклоном и срезанным нижним правым углом."""
-    r = wobble(int(x0) + int(y))
-    c = 12 + abs(wobble(int(x1) * 3 + int(y)))
+    r = wobble(int(x0) + int(y)) * 2
+    c = 22 + abs(wobble(int(x1) * 3 + int(y))) * 2
     p = pathops.Path()
     p.moveTo(x0 + c, y - 7)
     p.lineTo(x1, y + r - 5)
@@ -79,8 +79,8 @@ def diag(x0, y0, x1, y1, w=150):
     dx, dy = x1 - x0, y1 - y0
     L = math.hypot(dx, dy)
     nx, ny = -dy / L, dx / L
-    w0 = w / 2 + wobble(int(x0) + int(y0)) * 0.6
-    w1 = w / 2 + wobble(int(x1) + int(y1)) * 0.6
+    w0 = w / 2 + wobble(int(x0) + int(y0)) * 1.2
+    w1 = w / 2 + wobble(int(x1) + int(y1)) * 1.2
     p = pathops.Path()
     p.moveTo(x0 + nx * w0, y0 + ny * w0)
     p.lineTo(x1 + nx * w1, y1 + ny * w1)
