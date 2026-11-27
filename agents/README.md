@@ -10,7 +10,7 @@
 | **Переводчик** | `translator.md` | перевод по диалоговому листу, регистр, варианты | `translation.tsv` |
 | **Редактор** | `editor.md` | смысл, пол, голоса, термины, грамматика, стиль | правки, `changes.md` |
 | **Титровщик** | `titler.md` | ASS, переносы, шрифты, mux, QC | ASS, mkv, отчёт |
-| **Шрифтовик** | `font-maker.md` | добавление кириллицы в шрифт | локальный шрифт, превью |
+| **Дизайнер шрифтов** | `font-designer.md` | анатомия и метрики оригинала, перенос латиницы 1:1, анализ чужих гарнитур, дорисовка кириллицы | локальный шрифт, превью, профиль гарнитуры |
 
 ## Принципы
 
@@ -23,7 +23,7 @@
 
 ```bash
 mkdir -p ~/.config/opencode/agents
-for f in spotter translator editor titler font-maker; do
+for f in spotter translator editor titler font-designer; do
   ln -sfn "$PWD/agents/$f.md" ~/.config/opencode/agents/$f.md
 done
 ```
