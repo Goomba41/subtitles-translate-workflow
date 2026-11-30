@@ -8,10 +8,10 @@
 | Вывески (Wholes/Hollows) | International Playboy | 464 | нет | игривый рукописный, «маркер» | подбор |
 | Карточка Ичиго | FOT-Greco Std DB Strp | 90 | **есть** | узкий serif с разрядкой | оставить оригинал |
 | Опенинг | Paper Johnny Eins | 48 | нет | плотный display с надрезами | подбор для русского; ромадзи — оригинал |
-| Эндинг | olivier | 18 | нет | рукописный кистевой | подбор для русского; ромадзи — оригинал |
+| Эндинг | olivier | 18 | нет | рукописный кистевой | Caveat для всего эндинга (ромадзи + RU), v8 |
 | Вступление | ArnovaITC TT | 9 | нет | кистевой курсив | Arnova ITC RU (custom), v7 |
 | «SOUL REAPER» | Subway Novella | 5 | нет | трафаретный serif | подбор |
-| Стих | A-OTF Kaisho MCBK1 Pro | 2 | нет | японская каллиграфия | подбор |
+| Стих | A-OTF Kaisho MCBK1 Pro | 2 | нет | японская каллиграфия | Arnova ITC RU (custom), v8 |
 | Не используются | Outfit Medium, Comic Sans, Georgia | 0 | Outfit — нет; остальные — да | — | резерв |
 
 ## Правила
@@ -45,10 +45,10 @@
 | Вывески | International Playboy | Neucha | trial | Pangolin, Underdog |
 | Карточка | FOT-Greco | PT Sans 18 | fallback | FOT-Greco (не помещается), PT Serif 18–19 |
 | Опенинг | Paper Johnny Eins | Paper Johnny Eins RU (custom) | locked | Unbounded 600, Russo One; платные TT Travels Next, Druk Wide |
-| Эндинг | olivier | Pacifico | trial | Caveat, Marck Script |
+| Эндинг | olivier | Caveat (ромадзи + RU) | locked | Marck Script |
 | Вступление | ArnovaITC | Arnova ITC RU (custom) | locked | Bad Script, Caveat |
 | SOUL REAPER | Subway Novella | Yeseva One | trial | Prata, Playfair Display SC |
-| Стих | A-OTF Kaisho | Marck Script | trial | Lobster, Ruslan Display, Bad Script; платный Bickham Script Pro 3 |
+| Стих | A-OTF Kaisho | Arnova ITC RU (custom) | locked | Lobster, Ruslan Display, Bad Script; платный Bickham Script Pro 3 |
 
 ### Ссылки
 
@@ -230,3 +230,9 @@
 - Сборка: `episodes/01/work/make_arnova.py`;
   превью: `fonts/arnova-preview.png`.
 - Лицензия: ITC, коммерческий; производный шрифт — только локально.
+
+## olivier — попытка кириллизации (остановлена)
+
+- Пробная кириллица `Olivier RU` не передавала характер кисти; после нескольких итераций отказались.
+- Для эндинга выбран **Caveat** (OFL) и применён ко всему эндингу: ромадзи + русский, v8.
+- Оригинальный `olivier_demo.ttf` остаётся локально для справки; в git не входит.

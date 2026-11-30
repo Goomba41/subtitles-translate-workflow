@@ -17,6 +17,7 @@ get "$base/neucha/Neucha.ttf" "Neucha.ttf"
 get "$base/pacifico/Pacifico-Regular.ttf" "Pacifico-Regular.ttf"
 get "$base/marckscript/MarckScript-Regular.ttf" "MarckScript-Regular.ttf"
 get "$base/yesevaone/YesevaOne-Regular.ttf" "YesevaOne-Regular.ttf"
+get "$base/caveat/Caveat%5Bwght%5D.ttf" "Caveat.ttf"
 
 echo
 echo "Шрифты в: $dest"

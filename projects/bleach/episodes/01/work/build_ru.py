@@ -10,9 +10,9 @@ ROLE = {
     'intro': '../../../fonts/ArnovaITCRU.ttf',
     'soul': '../../../fonts/YesevaOne-Regular.ttf',
     'profile': '../../../fonts/FOT_Greco_Std_DB_Strp.otf',
-    'poem': '../../../fonts/MarckScript-Regular.ttf',
+    'poem': '../../../fonts/ArnovaITCRU.ttf',
     'op': '../../../fonts/PaperJohnnyEinsRU.ttf',
-    'ed': '../../../fonts/Pacifico-Regular.ttf',
+    'ed': '../../../fonts/Caveat.ttf',
     'dialogue': FONT,
 }
 
@@ -22,6 +22,7 @@ def role_font(style, raw):
     if '\\fnSubway Novella' in raw: return ROLE['soul']
     if '\\fnFOT-Greco' in raw: return FONT
     if style == 'Poem': return ROLE['poem']
+    if style.startswith('Bleach ED 01 - Romanji'): return ROLE['ed']
     if style.startswith('Bleach OP 01 - English'): return ROLE['op']
     if style.startswith('Bleach ED 01 - English'): return ROLE['ed']
     return ROLE['dialogue']
@@ -122,9 +123,10 @@ new_style = {
  'Thoughts':    ('PT Sans', 32, -1, 0),
  'Flashbacks':  ('PT Sans', 32, -1, 0),
  'Note':        ('PT Sans', 28, -1, 0),
- 'Poem':        ('Marck Script', 34, 0, -1),
+ 'Poem':        ('Arnova ITC RU', 34, 0, -1),
  'Bleach OP 01 - English': ('Paper Johnny Eins RU', 32, -1, 0),
- 'Bleach ED 01 - English': ('Pacifico', 28, -1, 0),
+ 'Bleach ED 01 - English': ('Caveat', 38, -1, 0),
+ 'Bleach ED 01 - Romanji': ('Caveat', 38, 0, 0),
 }
 
 lines = open(SRC, encoding='utf-8-sig').read().split('\n')
@@ -148,7 +150,7 @@ for ln in lines:
             if name == 'Thoughts':
                 d['PrimaryColour']='&H00D2D2D2'
             if name == 'Bleach ED 01 - English':
-                d['Fontsize']='32'
+                d['Fontsize']='38'
                 d['Outline']='2.4'
                 d['PrimaryColour']='&H00FFFFFF'
                 d['OutlineColour']='&H00000000'
@@ -252,7 +254,7 @@ for ln in out_styles:
     if style == 'Bleach ED 01 - Romanji' and key in text2ru:
         out_final.append(ln)
         lead2 = clean_lead(lead)
-        lines_ = wrap(text2ru[key], 688, 32, ROLE['ed'])
+        lines_ = wrap(text2ru[key], 688, 38, ROLE['ed'])
         newtext = lead2 + '{\\c&HFFFFFF&\\3c&H000000&\\bord2\\fs32\\pos(30,548)}' + '\\N'.join(lines_)
         out_final.append('Dialogue: ' + ','.join([layer,start,end,'Bleach ED 01 - English',name,ml,mr,mv,eff,newtext]))
         continue

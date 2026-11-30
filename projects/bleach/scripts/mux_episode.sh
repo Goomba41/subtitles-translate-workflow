@@ -28,7 +28,8 @@ for f in \
   Pacifico-Regular.ttf \
   MarckScript-Regular.ttf \
   YesevaOne-Regular.ttf \
-  ArnovaITCRU.ttf
+  ArnovaITCRU.ttf \
+  Caveat.ttf
 do
   [ -f "$fonts/$f" ] && args+=(--attach-file "$fonts/$f")
 done

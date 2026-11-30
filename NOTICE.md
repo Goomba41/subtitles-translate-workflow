@@ -15,7 +15,8 @@
 - Neucha;
 - Pacifico;
 - Marck Script;
-- Yeseva One.
+- Yeseva One;
+- Caveat.
 
 Шрифт **Paper Johnny Eins** (© Stefanie Koerner, 2006–2008) не распространяется:
 в нём нет явной лицензии. Локальная версия **Paper Johnny Eins RU** с добавленной
