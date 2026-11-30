@@ -16,7 +16,7 @@ __pycache__/
 venv/
 
 # Бинарники шрифтов: скачиваются или собираются локально
-projects/bleach/fonts/
+projects/bleach/materials/
 projects/bleach/episodes/*/work/fonts/
 projects/bleach/episodes/*/work/*.ttf
 projects/bleach/episodes/*/work/*.otf

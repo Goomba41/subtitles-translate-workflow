@@ -12,7 +12,7 @@ rusall="$3"
 out="$4"
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-fonts="$(cd "$here/.." && pwd)/fonts"
+fonts="$(cd "$here/.." && pwd)/materials/fonts"
 
 MKVMERGE="${MKVMERGE:-mkvmerge}"
 if ! command -v "$MKVMERGE" >/dev/null 2>&1; then
@@ -25,9 +25,7 @@ for f in \
   PTSans-Bold.ttf \
   Neucha.ttf \
   PaperJohnnyEinsRU.ttf \
-  Pacifico-Regular.ttf \
-  MarckScript-Regular.ttf \
-  YesevaOne-Regular.ttf \
+  SubwayNovellaRU.ttf \
   ArnovaITCRU.ttf \
   Caveat.ttf
 do

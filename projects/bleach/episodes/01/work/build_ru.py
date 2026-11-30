@@ -4,15 +4,15 @@ from PIL import ImageFont
 SRC = 'full.ass'
 ALL = '--all' in sys.argv
 OUT = 'rus_all.ass' if ALL else 'rus_18.ass'
-FONT = '../../../fonts/PTSans-Bold.ttf'
+FONT = '../../../materials/fonts/PTSans-Bold.ttf'
 ROLE = {
-    'signs': '../../../fonts/Neucha.ttf',
-    'intro': '../../../fonts/ArnovaITCRU.ttf',
-    'soul': '../../../fonts/YesevaOne-Regular.ttf',
-    'profile': '../../../fonts/FOT_Greco_Std_DB_Strp.otf',
-    'poem': '../../../fonts/ArnovaITCRU.ttf',
-    'op': '../../../fonts/PaperJohnnyEinsRU.ttf',
-    'ed': '../../../fonts/Caveat.ttf',
+    'signs': '../../../materials/fonts/Neucha.ttf',
+    'intro': '../../../materials/fonts/ArnovaITCRU.ttf',
+    'soul': '../../../materials/fonts/SubwayNovellaRU.ttf',
+    'profile': '../../../materials/fonts/FOT_Greco_Std_DB_Strp.otf',
+    'poem': '../../../materials/fonts/ArnovaITCRU.ttf',
+    'op': '../../../materials/fonts/PaperJohnnyEinsRU.ttf',
+    'ed': '../../../materials/fonts/Caveat.ttf',
     'dialogue': FONT,
 }
 
@@ -30,7 +30,7 @@ def role_font(style, raw):
 def font_tag(style, raw):
     if '\\fnInternational Playboy' in raw: return '{\\fnNeucha}'
     if '\\fnArnovaITC TT' in raw: return '{\\fnArnova ITC RU}'
-    if '\\fnSubway Novella' in raw: return '{\\fnYeseva One}'
+    if '\\fnSubway Novella' in raw: return '{\\fnSubway Novella RU}'
     if '\\fnFOT-Greco' in raw: return ''
     return ''
 

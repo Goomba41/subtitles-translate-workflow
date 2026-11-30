@@ -3,8 +3,8 @@ import pathops
 from fontTools.ttLib import TTFont
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
-SRC = '../../../fonts/Paper Johnny Eins.ttf'
-OUT = '../../../fonts/PaperJohnnyEinsRU.ttf'
+SRC = '../../../materials/fonts/Paper Johnny Eins.ttf'
+OUT = '../../../materials/fonts/PaperJohnnyEinsRU.ttf'
 CAP = 740
 XH = 540
 

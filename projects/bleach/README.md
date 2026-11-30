@@ -15,7 +15,7 @@
   - `prepare_source.py` — извлекает полную английскую дорожку и строит `src.tsv` / `uniq.tsv`;
   - `fetch_fonts.sh` — скачивает свободные шрифты;
   - `mux_episode.sh` — собирает mkv через `mkvmerge`.
-- `fonts/` — локальные бинарники шрифтов (не в git; скачиваются/собираются).
+- `materials/fonts/` — локальные бинарники шрифтов (не в git; скачиваются/собираются).
 - `episodes/01/` — пилот:
   - `translation.tsv` — таблица перевода (EN → RU, регистр, speaker/addressee);
   - `dialogue-list.tsv` — диалоговый лист для разметчика;

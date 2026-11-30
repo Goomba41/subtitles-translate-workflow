@@ -8,7 +8,7 @@
 | `src.tsv`, `uniq.tsv` | `prepare_source.py` |
 | `ru1.tsv`, `ru2.tsv`, `ru3.tsv` | перевод (хранятся в git) |
 | `soft.tsv` | мягкие варианты для all-ages (хранятся в git) |
-| `../../../fonts/*.ttf` | `../../../scripts/fetch_fonts.sh` + локальная сборка |
+| `../../../materials/fonts/*.ttf` | `../../../scripts/fetch_fonts.sh` + локальная сборка |
 
 `full.ass`, `src.tsv`, `uniq.tsv`, `rus_18.ass`, `rus_all.ass` в git не хранятся:
 они восстанавливаются из mkv и TSV перевода.
@@ -38,7 +38,7 @@ Paper Johnny Eins RU, Pacifico, Marck Script и Yeseva One. Для 18+ и all-ag
 ## Шрифты
 
 `make_font.py` — прототип сборки кириллической версии Paper Johnny Eins.
-Требует оригинальный `Paper Johnny Eins.ttf` в `projects/bleach/fonts/`
+Требует оригинальный `Paper Johnny Eins.ttf` в `projects/bleach/materials/fonts/`
 (в репозитории его нет). Результат — `PaperJohnnyEinsRU.ttf`, только для локального
 использования.
 

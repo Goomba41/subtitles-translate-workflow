@@ -13,15 +13,16 @@
 
 - PT Sans;
 - Neucha;
-- Pacifico;
-- Marck Script;
-- Yeseva One;
 - Caveat.
 
 Шрифт **Paper Johnny Eins** (© Stefanie Koerner, 2006–2008) не распространяется:
 в нём нет явной лицензии. Локальная версия **Paper Johnny Eins RU** с добавленной
 кириллицей — производная работа **только для личного использования**. Не выкладывать
 её в публичный доступ и не распространять mkv с ней.
+
+Шрифт **Subway Novella** (DEMO) — «For personal use only», `fsType=2`.
+Производная **Subway Novella RU** — только локально; не распространять и не встраивать
+в mkv для раздачи.
 
 ## Перевод
 

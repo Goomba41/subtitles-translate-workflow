@@ -11,6 +11,7 @@
 | **Редактор** | `editor.md` | смысл, пол, голоса, термины, грамматика, стиль | правки, `changes.md` |
 | **Титровщик** | `titler.md` | ASS, переносы, шрифты, mux, QC | ASS, mkv, отчёт |
 | **Дизайнер шрифтов** | `font-designer.md` | анатомия и метрики оригинала, перенос латиницы 1:1, анализ чужих гарнитур, дорисовка кириллицы | локальный шрифт, превью, профиль гарнитуры |
+| **Дизайнер обложек** | `cover-designer.md` | постер серии по стилю проекта (без привязки к конкретному проекту), встраивание cover.png в mkv | обложка, `cover.png` в mkv |
 
 ## Принципы
 
@@ -23,7 +24,7 @@
 
 ```bash
 mkdir -p ~/.config/opencode/agents
-for f in spotter translator editor titler font-designer; do
+for f in spotter translator editor titler font-designer cover-designer; do
   ln -sfn "$PWD/agents/$f.md" ~/.config/opencode/agents/$f.md
 done
 ```

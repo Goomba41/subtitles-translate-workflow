@@ -3,8 +3,8 @@ import pathops
 from fontTools.ttLib import TTFont
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
-SRC = '../../../fonts/ArnovaITC.ttf'
-OUT = '../../../fonts/ArnovaITCRU.ttf'
+SRC = '../../../materials/fonts/ArnovaITC.ttf'
+OUT = '../../../materials/fonts/ArnovaITCRU.ttf'
 font = TTFont(SRC)
 glyf = font['glyf']
 hmtx = font['hmtx']

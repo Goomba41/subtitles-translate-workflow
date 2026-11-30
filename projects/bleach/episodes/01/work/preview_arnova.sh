@@ -2,9 +2,9 @@
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
-SRC="../../../fonts/ArnovaITC.ttf"
-NEW="../../../fonts/ArnovaITCRU.ttf"
-OUT="../../../fonts/arnova-preview.png"
+SRC="../../../materials/fonts/ArnovaITC.ttf"
+NEW="../../../materials/fonts/ArnovaITCRU.ttf"
+OUT="../../../materials/fonts/arnova-preview.png"
 LBL="$(fc-match -f '%{file}' 'Liberation Sans')"
 
 magick -size 1900x1320 xc:'#101010' \
