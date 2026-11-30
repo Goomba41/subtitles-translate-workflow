@@ -1,0 +1,530 @@
+id	start	style	en	ru	register	ru_soft	speaker	addressee
+1	0:00:01.06	Bleach OP 01 - English	Look up at all the shooting stars in the night sky...	Взгляни на звёзды в ночном небе…	neutral		—	—
+2	0:00:32.09	Bleach OP 01 - English	Once, twice, the bell tolls...	Раз, два — звенит колокол…	neutral		—	—
+3	0:00:34.18	Bleach OP 01 - English	ringing out deep in my heart	отдаваясь глубоко в моём сердце	neutral		—	—
+4	0:00:35.85	Bleach OP 01 - English	At our feet, a shooting star falls apart	Под ногами рассыпается падающая звезда	neutral		—	—
+5	0:00:37.73	Bleach OP 01 - English	Look inside, a bunch of paths for a fresh start	Загляни внутрь — множество путей к новому началу	neutral		—	—
+6	0:00:39.81	Bleach OP 01 - English	Look back, time flashes everyone by	Оглянись — время проносится мимо всех	neutral		—	—
+7	0:00:41.73	Bleach OP 01 - English	Shooting stars always passed without a cry	Падающие звёзды всегда уходили беззвучно	neutral		—	—
+8	0:00:43.77	Bleach OP 01 - English	"But shut your eyes and listen close, they say ""Goodbye"""	Но закрой глаза и прислушайся — они говорят «прощай»	neutral		—	—
+9	0:00:47.53	Bleach OP 01 - English	Now that the light's shining, don't give in	Теперь, когда свет сияет, не сдавайся	neutral		—	—
+10	0:00:49.45	Bleach OP 01 - English	They won't stop 'till you can look within	Они не остановятся, пока ты не заглянешь в себя	neutral		—	—
+11	0:00:51.57	Bleach OP 01 - English	It's not hard to find that Light of Glory	Найти этот Свет Славы несложно	neutral		—	—
+12	0:00:53.49	Bleach OP 01 - English	We'll just have to weave a grand story	Нам остаётся лишь сплести великую историю	neutral		—	—
+13	0:01:01.33	Bleach OP 01 - English	All who saw the light cross the ages...	Все, кто видел свет, сквозь века…	neutral		—	—
+14	0:01:03.29	Bleach OP 01 - English	to impart their wishes to us	передают нам свои желания	neutral		—	—
+15	0:01:05.13	Bleach OP 01 - English	In your fiery eyes, voices long gone scream out:	В твоих пылающих глазах кричат давно ушедшие голоса:	neutral		—	—
+16	0:01:09.05	Bleach OP 01 - English	Stop doubting, speak your truth	Перестань сомневаться, говори свою правду	neutral		—	—
+17	0:01:10.80	Bleach OP 01 - English	Make sure you don't waste your youth	Смотри не растрать свою юность	neutral		—	—
+18	0:01:20.64	Bleach OP 01 - English	One day, our feelings will be heard near and far	Однажды наши чувства услышат повсюду	neutral		—	—
+19	0:01:24.48	Bleach OP 01 - English	Just keep shining on, like all those shooting stars	Просто сияй, как те падающие звёзды	neutral		—	—
+20	0:00:01.06	Bleach OP 01 - Romanji	miageta yozora no hoshi tachi no hikari		neutral			
+21	0:00:32.09	Bleach OP 01 - Romanji	hitotsu futatsu kane no ne wa hibiku		neutral			
+22	0:00:34.18	Bleach OP 01 - Romanji	kokoro no naka e to hiroku fukaku		neutral			
+23	0:00:35.85	Bleach OP 01 - Romanji	monogatari no youna hoshi no shizuku		neutral			
+24	0:00:37.73	Bleach OP 01 - Romanji	sono naka ni hosoi senro wo kizuku		neutral			
+25	0:00:39.81	Bleach OP 01 - Romanji	jikan to tomo ni jidai wa ugoku		neutral			
+26	0:00:41.73	Bleach OP 01 - Romanji	nagareru hoshi wa shizuka ni ugoku		neutral			
+27	0:00:43.77	Bleach OP 01 - Romanji	me wo tojite mimi wo sumaseba G-O-O-D BYE		neutral			
+28	0:00:47.53	Bleach OP 01 - Romanji	hanate hikari makezu ni shikkari		neutral			
+29	0:00:49.45	Bleach OP 01 - Romanji	ima tokihanate dareka ni todoku made		neutral			
+30	0:00:51.57	Bleach OP 01 - Romanji	eikou no hikari wa kono mukou ni		neutral			
+31	0:00:53.49	Bleach OP 01 - Romanji	kimitachi to tsukutteku STORY		neutral			
+32	0:01:01.33	Bleach OP 01 - Romanji	inishie no omoi negai ga jidai koe		neutral			
+33	0:01:03.29	Bleach OP 01 - Romanji	iroseru koto naku todoku		neutral			
+34	0:01:05.13	Bleach OP 01 - Romanji	kirari hitomi ni utsuru dareka no sakebi		neutral			
+35	0:01:09.05	Bleach OP 01 - Romanji	kaze ni omoi wo tsuki ni negai no		neutral			
+36	0:01:10.80	Bleach OP 01 - Romanji	chikara aru kagiri ikitekunda kyou mo		neutral			
+37	0:01:16.51	Bleach OP 01 - Romanji	inishie no omoi negai gajidai		neutral			
+38	0:01:18.52	Bleach OP 01 - Romanji	koe iroaseru koto naku todoku		neutral			
+39	0:01:20.64	Bleach OP 01 - Romanji	bokura no omoi mo itsuka dareka no mune ni		neutral			
+40	0:01:24.48	Bleach OP 01 - Romanji	hikari tsuzukeyou ano hoshi no you ni		neutral			
+41	0:31:36.71	Bleach ED 01 - Romanji	Nobody knows who I really am	Никто не знает, кто я на самом деле	neutral			
+42	0:31:41.50	Bleach ED 01 - Romanji	I never felt this empty before	Я никогда ещё не чувствовала такой пустоты	neutral			
+43	0:31:46.01	Bleach ED 01 - Romanji	And if I ever need someone to come along...	И если мне когда-нибудь понадобится кто-то рядом…	neutral			
+44	0:31:50.93	Bleach ED 01 - Romanji	who's gonna comfort me and keep me strong?	кто утешит меня и придаст мне сил?	neutral			
+45	0:31:55.81	Bleach ED 01 - Romanji	tabi wa mada tsudzuiteku		neutral			
+46	0:32:00.86	Bleach ED 01 - Romanji	odayakana hi mo		neutral			
+47	0:32:05.07	Bleach ED 01 - Romanji	tsuki wa mata atarashii shuuki		neutral			
+48	0:32:10.03	Bleach ED 01 - Romanji	de fune wo terashidesu		neutral			
+49	0:32:15.12	Bleach ED 01 - Romanji	inori wo sasagete		neutral			
+50	0:32:19.71	Bleach ED 01 - Romanji	atarashii hi wo matsu		neutral			
+51	0:32:24.71	Bleach ED 01 - Romanji	azayaka ni hikaru umi sono hate made		neutral			
+52	0:31:55.81	Bleach ED 01 - English	Though the voyage must continue on,	Пусть путь ещё не окончен	neutral			
+53	0:32:00.86	Bleach ED 01 - English	may the seas always be calm	Пусть моря всегда будут спокойны	neutral			
+54	0:32:05.07	Bleach ED 01 - English	As the moon enters a new phase,	Когда луна вступает в новую фазу,	neutral			
+55	0:32:10.03	Bleach ED 01 - English	it shines to guide our boat	она светит, направляя нашу лодку	neutral			
+56	0:32:15.12	Bleach ED 01 - English	I offer this voyage a prayer...	Я возношу молитву об этом пути…	neutral			
+57	0:32:19.71	Bleach ED 01 - English	hoping for our safe return...	надеясь на наше благополучное возвращение…	neutral			
+58	0:32:24.71	Bleach ED 01 - English	with each new day on these vividly shining seas	с каждым новым днём в этих ярко сияющих морях	neutral			
+59	0:01:31.40	Main	Good morning, Ichigo!	Доброе утро, Ичиго!	neutral		Иссин	Ичиго
+60	0:01:41.66	Main	You've got some guts attacking your son\Nfirst thing in the morning, jerk!	Смелости не занимать: напасть на родного сына с утра пораньше, придурок!	strong	Смелости не занимать: напасть на родного сына с утра пораньше, балбес!	Ичиго	Иссин
+61	0:01:46.46	Main	Well done, my son.	Молодец, сынок.	neutral		Иссин	Ичиго
+62	0:01:48.00	Main	I have nothing left to teach you.	Мне больше нечему тебя учить.	neutral		Иссин	Ичиго
+63	0:01:53.43	Main	It's tomorrow?! Are Yuzu and Karin okay?!	Уже утро?! С Юдзу и Карин всё в порядке?!	neutral		Ичиго	Иссин
+64	0:01:57.43	Main	Huh? What do you mean?	А? В смысле?	neutral		Иссин	Ичиго
+65	0:01:59.68	Main	What?	Что?	neutral		Ичиго	Иссин
+66	0:02:02.64	Main	Man, what a miracle.	Вот это чудо.	neutral		Иссин	Ичиго
+67	0:02:05.40	Main	A truck rammed that far into our house\Nand we all came out uninjured.	Грузовик вон как глубоко\Nвлетел в дом, а мы все целы.	neutral		Иссин	Ичиго
+68	0:02:09.90	Main	It's more of a miracle\Nthat none of us woke up.	Скорее уж чудо,\Nчто никто из нас не проснулся.	neutral		Иссин	Ичиго
+69	0:02:14.20	Secondary	Thanks to that, the truck driver escaped.	Из-за этого водитель грузовика и сбежал.	neutral		Юдзу	Иссин
+70	0:02:16.49	Secondary	It's alright. He'll probably\Ncome back to apologize.	Да ладно. Наверняка вернётся\Nи извинится.	neutral		Карин	Юдзу
+71	0:02:19.41	Secondary	There's no way he'd come back!	Да ни за что он не вернётся!	neutral		Иссин	Карин
+72	0:02:13.74	Thoughts	What's going on...? The girls' wounds\Nare gone like nothing happened.	Что происходит?.. У сестёр пропали раны,\Nбудто ничего и не было.	neutral		Ичиго	—
+73	0:02:18.45	Thoughts	And they all think the damage\Ncame from an accident.	И все уверены, что это просто\Nнесчастный случай.	neutral		Ичиго	—
+74	0:02:21.66	Thoughts	Is this some soul reaper cleanup service...?	Это что, у синигами есть служба уборки?..	neutral		Ичиго	—
+75	0:02:24.67	Main	Ichigo, if you don't eat soon, you'll be late.	Ичиго, поешь, а то опоздаешь.	neutral		Юдзу	Ичиго
+76	0:02:28.67	Main	Y-Yeah...	А-ага…	neutral		Ичиго	Юдзу
+77	0:02:33.67	Thoughts	Did she go back to that Soul Society place?	Она что, вернулась в это Общество душ?	neutral		Ичиго	—
+78	0:02:43.85	Main	Ichigo! I heard a truck\Ncrashed into your house.	Ичиго! Говорят, в ваш дом\Nвлетел грузовик.	neutral		Тацуки	Ичиго
+79	0:02:47.98	Main	Pretty much.	Типа того.	neutral		Ичиго	Тацуки
+80	0:02:49.48	Main	Did you finish cleaning up?	Уже всё убрали?	neutral		Тацуки	Ичиго
+81	0:02:50.98	Main	There's no way we could finish that fast.	Да за такое время не управиться.	neutral		Ичиго	Тацуки
+82	0:02:53.53	Main	Need help?	Помощь нужна?	neutral		Тацуки	Ичиго
+83	0:02:58.99	Main	Nah, that's okay.	Не, обойдёмся.	neutral		Ичиго	Тацуки
+84	0:03:00.87	Main	Chad, you'd just end up\Nbreaking the place even more.	Чад, ты только сильнее\Nвсё разнесёшь.	neutral		Ичиго	Садо
+85	0:03:03.95	Main	What's the next class?	Какой сейчас урок?	neutral		Ичиго	Тацуки
+86	0:03:05.33	Main	Modern Nations.	Обществознание.	neutral		Тацуки	Ичиго
+87	0:03:06.29	Main	Oh, are you Kurosaki?	О, ты Куросаки?	neutral		Рукия	Ичиго
+88	0:03:10.75	Main	I will be sitting next to you from now on.	Теперь я буду сидеть рядом с тобой.	neutral		Рукия	Ичиго
+89	0:03:13.01	Main	I'm Kuchiki.	Я Кучики.	neutral		Рукия	Ичиго
+90	0:03:15.63	Main	Y-You!	Т-ты!	neutral		Ичиго	Рукия
+91	0:03:17.18	Main	Wh-What? What's wrong, Ichigo?	Ч-что? Ичиго, ты чего?	neutral		Тацуки	Ичиго
+92	0:03:19.05	Main	You know her?	Ты её знаешь?	neutral		Тацуки	Ичиго
+93	0:03:20.64	Main	Oh, no, this is our first meeting.	Ой, нет, мы впервые видимся.	neutral		Рукия	Тацуки
+94	0:03:22.81	Main	Is it not, Kurosaki?	Правда, Куросаки?	neutral		Рукия	Ичиго
+95	0:03:24.23	Main	Wha...?	Что?..	neutral		Ичиго	Рукия
+96	0:03:25.23	Main	Kuchiki just transfered in today.	Кучики перевелась к нам сегодня.	neutral		учитель	класс
+97	0:03:27.35	Main	Right, Rukia?	Верно, Рукия?	neutral		учитель	Рукия
+98	0:03:29.19	Main	Nice to meet you.	Приятно познакомиться.	neutral		Рукия	класс
+99	0:03:35.78	Main	Listen, you!	Слушай, ты!	neutral		Ичиго	Рукия
+100	0:03:37.15	Main	What the hell are you thinking?!	Какого чёрта ты вообще творишь?!	strong	Что ты вообще творишь?!	Ичиго	Рукия
+101	0:03:39.11	Main	Oh my, how scary. What ever is the matter?	Ой, как страшно. Что же случилось?	neutral		Рукия	Ичиго
+102	0:03:41.74	Main	You're not going to do\Nsomething to me, are you?	Ты же не собираешься\Nсо мной что-то сделать?	neutral		Рукия	Ичиго
+103	0:03:44.45	Main	First of all, quit talking\Nlike that! It's disgusting.	Для начала хватит так\Nговорить! Противно слушать.	neutral		Ичиго	Рукия
+104	0:03:48.08	Main	Isn't it impressive that I learned\Nyour world's vocabulary so fast?	Ну как, впечатляет? Я так быстро выучила\Nслова из вашего мира.	neutral		Рукия	Ичиго
+105	0:03:51.46	Main	Oh, forget it!	Да брось ты!	neutral		Ичиго	Рукия
+106	0:03:53.21	Main	More importantly, what are you doing here?	Важнее другое: что ты здесь делаешь?	neutral		Ичиго	Рукия
+107	0:03:55.46	Main	I thought you went home\Nto that Soul Society place.	Я думал, ты вернулась домой,\Nв это Общество душ.	neutral		Ичиго	Рукия
+108	0:03:59.47	Main	Of course not. I would have\Nto be a soul reaper to return.	Конечно нет. Чтобы вернуться,\Nнужно быть синигами.	neutral		Рукия	Ичиго
+109	0:04:03.18	Main	I no longer have that ability.	Этой силы у меня больше нет.	neutral		Рукия	Ичиго
+110	0:04:05.93	Main	Why not?	Почему?	neutral		Ичиго	Рукия
+111	0:04:07.06	Main	Last night, you took\Nall of my soul reaper powers.	Прошлой ночью ты забрал\Nвсе мои силы синигами.	neutral		Рукия	Ичиго
+112	0:04:13.02	Main	Huh? I don't know anything about that.	А? Я ничего такого не знаю.	neutral		Ичиго	Рукия
+113	0:04:15.57	Main	Thanks to you, I am forced\Nto use this faux body.	Из-за тебя я вынуждена\Nпользоваться этим гигаем.	neutral		Рукия	Ичиго
+114	0:04:19.70	Main	Faux body? What's that?	Гигай? Что это?	neutral		Ичиго	Рукия
+115	0:04:22.32	Main	It is a temporary body\Nwe use in emergencies.	Это временное тело\Nна экстренный случай.	neutral		Рукия	Ичиго
+116	0:04:26.29	Main	Disempowered soul reapers can inhabit\Nthem until their powers return.	Синигами без сил могут вселиться в такое тело, пока их силы не вернутся.	neutral		Рукия	Ичиго
+117	0:04:31.88	Main	That explains how\Nmy classmates can see you.	Теперь понятно, почему\Nодноклассники тебя видят.	neutral		Ичиго	Рукия
+118	0:04:35.67	Main	Correct.	Верно.	neutral		Рукия	Ичиго
+119	0:04:37.46	Main	And so...	И поэтому…	neutral		Рукия	Ичиго
+120	0:04:38.47	Main	until my powers return to me...	пока мои силы не вернутся…	neutral		Рукия	Ичиго
+121	0:04:41.97	Main	you will have to do\Nthe work of a soul reaper.	ты будешь выполнять\Nработу синигами.	neutral		Рукия	Ичиго
+122	0:04:44.47	Main	Huh?!	А?!	neutral		Ичиго	Рукия
+123	0:04:45.51	Main	It's only natural.	Это же естественно.	neutral		Рукия	Ичиго
+124	0:04:47.06	Main	You are the only soul reaper\Nhere at the moment.	Сейчас здесь из синигами\Nтолько ты.	neutral		Рукия	Ичиго
+125	0:04:50.27	Main	You have no choice in th–	У тебя нет выбора, так что—	neutral		Рукия	Ичиго
+126	0:04:51.48	Main	No way!	Да ни за что!	neutral		Ичиго	Рукия
+127	0:04:52.73	Main	What?!	Что?!	neutral		Рукия	Ичиго
+128	0:04:53.94	Main	I never wanna fight\Na monster like that again!	Я никогда больше не хочу\Nсражаться с таким монстром!	neutral		Ичиго	Рукия
+129	0:04:56.90	Main	That's absurd.	Глупости.	neutral		Рукия	Ичиго
+130	0:04:57.90	Main	You fought magnificently last night!	Вчера ты дрался великолепно!	neutral		Рукия	Ичиго
+131	0:05:01.24	Main	That's because my family was in danger.	Потому что моя семья была в опасности.	neutral		Ичиго	Рукия
+132	0:05:04.41	Main	To be blunt, I'm not about\Nto do all that for total strangers.	Если честно, я не собираюсь\Nвсё это делать ради чужих людей.	neutral		Ичиго	Рукия
+133	0:05:08.12	Main	Sorry to disappoint.	Извини, если разочаровал.	neutral		Ичиго	Рукия
+134	0:05:11.75	Main	Very well.	Что ж.	neutral		Рукия	Ичиго
+135	0:05:13.58	Main	Then you leave me no choice.	Тогда у меня нет другого выхода.	neutral		Рукия	Ичиго
+136	0:05:15.71	Main	Hey!	Эй!	neutral		Ичиго	Рукия
+137	0:05:16.46	Main	Huh?	А?	neutral		Рукия	Ичиго
+138	0:05:25.85	Main	M-My body!	М-моё тело!	neutral		Ичиго	Рукия
+139	0:05:27.97	Main	Hey, what'd you do to me?!	Эй, что ты со мной сделала?!	neutral		Ичиго	Рукия
+140	0:05:30.18	Main	Come with me.	Идём со мной.	neutral		Рукия	Ичиго
+141	0:05:34.56	Main	How far are you gonna take me?	И далеко ты меня поведёшь?	neutral		Ичиго	Рукия
+142	0:05:38.07	Main	It's near here.	Тут недалеко.	neutral		Рукия	Ичиго
+143	0:05:39.69	Main	What is?	Что недалеко?	neutral		Ичиго	Рукия
+144	0:05:40.82	Main	Our orders from the Soul Society.	Наш приказ из Общества душ.	neutral		Рукия	Ичиго
+145	0:05:44.37	Main	Most likely, a whole inhabiting\Nthis park will be attacked.	Скорее всего, скоро нападут на целого,\Nчто живёт в этом парке.	neutral		Рукия	Ичиго
+146	0:05:58.96	Main	Help!	Помогите!	neutral		ребёнок	Ичиго
+147	0:06:01.42	Main	Wait!	Подожди!	neutral		Ичиго	ребёнок
+148	0:06:03.68	Main	Why are you helping him?	Зачем ты ему помогаешь?	neutral		Рукия	Ичиго
+149	0:06:04.93	Main	That child is a stranger, is he not?	Этот мальчик тебе чужой, разве нет?	neutral		Рукия	Ичиго
+150	0:06:08.26	Main	That doesn't mean I'm gonna\Nlet him die right in front of me!	Это не значит, что я дам ему\Nумереть прямо у меня на глазах!	neutral		Ичиго	Рукия
+151	0:06:13.23	Main	Don't be naive!	Не будь наивным!	neutral		Рукия	Ичиго
+152	0:06:14.56	Main	What...?	Что?..	neutral		Ичиго	Рукия
+153	0:06:15.73	Main	Soul reapers must be fair towards all souls.	Для синигами все души равны.	neutral		Рукия	Ичиго
+154	0:06:19.94	Main	Wanting to save only those nearby,\Nonly those who you can see...	Желание спасать только тех, кто рядом,\Nтолько тех, кого видишь…	neutral		Рукия	Ичиго
+155	0:06:23.70	Main	This work is not that convenient.	Эта работа так не устроена.	neutral		Рукия	Ичиго
+156	0:06:25.82	Main	Do not save him!	Не спасай его!	neutral		Рукия	Ичиго
+157	0:06:27.57	Main	If you intend to save that child, you must\Nbe prepared to save all other spirits as well!	Если хочешь спасти этого мальчика,\Nбудь готов спасать и всех остальных духов!	neutral		Рукия	Ичиго
+158	0:06:33.33	Main	You must be committed to go anywhere\Nand even sacrifice your life for them!	Ты должен быть готов идти куда угодно\Nи даже отдать за них жизнь!	neutral		Рукия	Ичиго
+159	0:06:55.39	Main	Have you decided, Ichigo?	Ты решил, Ичиго?	neutral		Рукия	Ичиго
+160	0:06:58.90	Main	No, I haven't.	Нет, не решил.	neutral		Ичиго	Рукия
+161	0:07:01.02	Main	Who cares about commitment!	Плевать мне на обязательства!	neutral		Ичиго	Рукия
+162	0:07:04.15	Main	I saved this kid because I wanted to.	Я спас мальчишку, потому что сам захотел.	neutral		Ичиго	Рукия
+163	0:07:08.16	Main	Are you any different?	А ты чем лучше?	neutral		Ичиго	Рукия
+164	0:07:11.66	Main	You risked your life to save me last night.	Вчера ты рискнула жизнью, чтобы спасти меня.	neutral		Ичиго	Рукия
+165	0:07:17.00	Main	At that moment, were you thinking\Nabout your duty as a soul reaper?	В тот момент ты думала\Nо долге синигами?	neutral		Ичиго	Рукия
+166	0:07:22.88	Main	When you're risking your life,\Nnone of that matters.	Когда рискуешь жизнью,\Nвсё это уже неважно.	neutral		Ичиго	Рукия
+167	0:07:30.60	Main	At least not...	По крайней мере, не…	neutral		Ичиго	—
+168	0:07:35.60	Main	to me!	для меня!	neutral		Ичиго	—
+169	0:07:55.00	Main	You okay?	Ты как?	neutral		Ичиго	ребёнок
+170	0:07:58.58	Main	Hey, kid...	Эй, пацан…	neutral		Ичиго	ребёнок
+171	0:08:00.04	Main	If you don't wanna be scared like that\Nagain, hurry up and pass on already.	Если не хочешь снова так перепугаться,\Nпоторопись и отправляйся дальше.	neutral		Ичиго	ребёнок
+172	0:08:15.35	Main	That was an excellent soul burial.	Погребение души получилось отличным.	neutral		Рукия	Ичиго
+173	0:08:20.60	Main	I'm going back.	Я возвращаюсь.	neutral		Рукия	Ичиго
+174	0:08:31.66	Main	Oh, hear me, God...	О Господь, услышь меня…	neutral		дух ребёнка	—
+175	0:08:33.58	Main	Why was I born unto this world?	Зачем я был рождён в этот мир?	neutral		дух ребёнка	—
+176	0:08:37.08	Main	I entreat thee, please suffer me\Nto return unto thee once mor–	Молю тебя, позволь мне\Nвернуться к тебе ещё раз—	neutral		дух ребёнка	—
+177	0:08:41.88	Main	Shut up already!	Да замолчи ты уже!	neutral		Ичиго	дух ребёнка
+178	0:08:44.04	Main	What's wrong with you? I'm trying\Nto study contemporary language!	Что с тобой? Я пытаюсь\Nизучать современный язык!	neutral		Рукия	Ичиго
+179	0:08:47.51	Main	No one talks like that anymore!	Так уже никто не говорит!	neutral		Ичиго	Рукия
+180	0:08:49.38	Main	And how long are you going\Nto keep following me?!	И сколько ты ещё собираешься\Nза мной ходить?!	neutral		Ичиго	Рукия
+181	0:08:51.89	Main	Until you accept your duty as a soul reaper.	Пока ты не примешь на себя долг синигами.	neutral		Рукия	Ичиго
+182	0:08:55.51	Main	Whatever.	Да ну тебя.	neutral		Ичиго	Рукия
+183	0:09:05.07	Main	Ow...	Ой…	neutral		Орихиме	Ичиго
+184	0:09:06.86	Main	Inoue?!	Иноуэ?!	neutral		Ичиго	Орихиме
+185	0:09:08.82	Main	Kurosaki!	Куросаки!	neutral		Орихиме	Ичиго
+186	0:09:10.20	Main	Did that car just hit you?	Тебя что, машина сбила?	neutral		Ичиго	Орихиме
+187	0:09:12.07	Main	Uh, yeah, I think so.	Эм, да, похоже.	neutral		Орихиме	Ичиго
+188	0:09:14.07	Main	"You ""think""?"	«Похоже»?	neutral		Ичиго	Орихиме
+189	0:09:15.20	Main	Are you okay?	Ты в порядке?	neutral		Ичиго	Орихиме
+190	0:09:16.87	Main	Yup. It was just a little bump.	Ага. Просто немного стукнулась.	neutral		Орихиме	Ичиго
+191	0:09:19.16	Main	I'm revived now, totally revived.	Я ожила. Полностью ожила.	neutral		Орихиме	Ичиго
+192	0:09:21.25	Main	Revived...?	Ожила?..	neutral		Ичиго	Орихиме
+193	0:09:23.13	Main	What about the car?	А машина?	neutral		Ичиго	Орихиме
+194	0:09:26.00	Main	It left.	Уехала.	neutral		Орихиме	Ичиго
+195	0:09:27.00	Main	Inoue!	Иноуэ!	neutral		Ичиго	Орихиме
+196	0:09:29.09	Main	I-I'm sorry.	П-прости.	neutral		Орихиме	Ичиго
+197	0:09:33.18	Main	Well, as long as you're okay.	Ну, главное, что ты цела.	neutral		Ичиго	Орихиме
+198	0:09:37.64	Main	Kuchiki?	Кучики?	neutral		Орихиме	Рукия
+199	0:09:39.22	Main	Who are you?	Ты кто?	neutral		Рукия	Орихиме
+200	0:09:40.64	Main	Stupid! She's in our class!	Дура! Она из нашего класса!	neutral		Ичиго	Рукия
+201	0:09:43.10	Main	Her name's Inoue. Orihime Inoue.	Её зовут Иноуэ. Орихиме Иноуэ.	neutral		Ичиго	Рукия
+202	0:09:46.40	Main	I hope the day has been\Nfaring you well, Inoue!	Надеюсь, день проходит для тебя хорошо, Иноуэ!	neutral		Рукия	Орихиме
+203	0:09:49.57	Main	I hope the same for you!	И тебе того же!	neutral		Орихиме	Рукия
+204	0:09:50.99	Main	Were you out to market?	Ты ходила на рынок?	neutral		Рукия	Орихиме
+205	0:09:53.36	Main	Oh, yeah, my dinner!	Ой, да, мой ужин!	neutral		Орихиме	Рукия
+206	0:09:56.03	Main	My leeks, butter, bananas,\Nand sweetbean jelly are all a-okay!	Порей, масло, бананы\Nи сладкое бобовое желе — всё в порядке!	neutral		Орихиме	Рукия
+207	0:10:00.50	Thoughts	What the hell is she trying to make...?	Что она вообще собирается из этого готовить?..	neutral		Ичиго	—
+208	0:10:06.63	Main	What is that bruise on your leg?	Что это за синяк у тебя на ноге?	neutral		Рукия	Орихиме
+209	0:10:09.84	Main	Did I just get that?	Это у меня только что появилось?	neutral		Орихиме	—
+210	0:10:11.67	Main	Maybe it's from the car?	Может, это от машины?	neutral		Орихиме	—
+211	0:10:13.59	Main	Looks terrible. It must hurt.	Выглядит жутко. Наверное, болит.	neutral		Рукия	Орихиме
+212	0:10:15.39	Main	A little. But I'm okay.	Немножко. Но я в порядке.	neutral		Орихиме	Рукия
+213	0:10:17.51	Main	You sure?	Точно?	neutral		Рукия	Орихиме
+214	0:10:21.18	Main	Um, what's wrong, Kuchiki?	Эм, Кучики, что случилось?	neutral		Орихиме	Рукия
+215	0:10:23.94	Main	You look so serious...	У тебя такое серьёзное лицо…	neutral		Орихиме	Рукия
+216	0:10:26.19	Main	Uh, nothing...	Да нет, ничего…	neutral		Рукия	Орихиме
+217	0:10:27.94	Main	Take care.	Береги себя.	neutral		Рукия	Орихиме
+218	0:10:28.90	Main	Thanks!	Спасибо!	neutral		Орихиме	Рукия
+219	0:10:30.40	Main	Want me to walk you home?	Тебя проводить до дома?	neutral		Ичиго	Орихиме
+220	0:10:31.99	Main	That's okay.	Не надо.	neutral		Орихиме	Ичиго
+221	0:10:33.74	Main	Really.	Правда, не надо.	neutral		Орихиме	Ичиго
+222	0:10:34.86	Main	See you.	Пока.	neutral		Орихиме	Ичиго
+223	0:10:40.54	Main	Man...	Блин…	neutral		Ичиго	—
+224	0:10:41.79	Main	She makes me worry.	С ней только и волнуйся.	neutral		Ичиго	Рукия
+225	0:10:58.80	Main	That girl...	Эта девушка…	neutral		Рукия	Ичиго
+226	0:11:00.01	Main	Huh? You talking about Inoue?	А? Ты про Иноуэ?	neutral		Ичиго	Рукия
+227	0:11:02.27	Main	Are you close to her?	Ты с ней близко знаком?	neutral		Рукия	Ичиго
+228	0:11:03.77	Main	Not really.	Не особо.	neutral		Ичиго	Рукия
+229	0:11:05.39	Main	I don't talk to her that much.	Мы почти не общаемся.	neutral		Ичиго	Рукия
+230	0:11:08.15	Main	She's close to a friend of mine\Nin the neighborhood.	Она дружит с одной моей знакомой\Nиз нашего района.	neutral		Ичиго	Рукия
+231	0:11:12.03	Main	Though...	Хотя…	neutral		Ичиго	Рукия
+232	0:11:14.53	Main	Three years ago...	Три года назад…	neutral		Ичиго	Рукия
+233	0:11:16.78	Main	her big brother died at our clinic.	её старший брат умер в нашей клинике.	neutral		Ичиго	Рукия
+234	0:11:25.66	Main	Apparently, he was her only blood family.	Говорят, он был её единственным родным.	neutral		Ичиго	Рукия
+235	0:11:29.38	Main	It was a car accident.	Это была авария.	neutral		Ичиго	Рукия
+236	0:11:31.84	Flashbacks	Sora! Sora!	Сора! Сора!	neutral		Орихиме	—
+237	0:11:35.38	Flashbacks	Don't die!	Не умирай!	neutral		Орихиме	—
+238	0:11:37.22	Flashbacks	Don't leave me alone!	Не оставляй меня одну!	neutral		Орихиме	—
+239	0:11:40.39	Main	But I only found out recently that she...	Но я только недавно узнал, что она…	neutral		Ичиго	Рукия
+240	0:11:44.39	Main	was that crying girl.	та самая девочка, что плакала.	neutral		Ичиго	Рукия
+241	0:11:46.98	Thoughts	I knew it...	Я так и знал…	neutral		Ичиго	—
+242	0:11:48.06	Main	What's with all the questions?	Что за допрос?	neutral		Ичиго	Рукия
+243	0:11:50.69	Main	Nothing.	Ничего.	neutral		Рукия	Ичиго
+244	0:11:52.57	Main	See you tomorrow.	До завтра.	neutral		Рукия	Ичиго
+245	0:11:56.53	Main	Where are you going?	Ты куда?	neutral		Ичиго	Рукия
+246	0:11:59.28	Main	Home.	Домой.	neutral		Рукия	Ичиго
+247	0:12:00.41	Main	You have a home here?	У тебя здесь есть дом?	neutral		Ичиго	Рукия
+248	0:12:02.12	Main	Are you curious?	Любопытно?	neutral		Рукия	Ичиго
+249	0:12:03.74	Main	Not really...	Не особо…	neutral		Ичиго	Рукия
+250	0:12:04.75	Main	Then don't ask.	Тогда не спрашивай.	neutral		Рукия	Ичиго
+251	0:12:08.87	Main	That little...	Вот малявка…	neutral		Ичиго	—
+252	0:12:13.80	Main	Coming!	Иду!	neutral		Орихиме	—
+253	0:12:15.71	Main	Hey, Tatsuki.	Привет, Тацуки.	neutral		Орихиме	Тацуки
+254	0:12:17.22	Main	My mom wanted to give you\Nsome of our leftovers.	Мама просила тебе передать\Nкое-что из еды.	neutral		Тацуки	Орихиме
+255	0:12:19.84	Main	It's beef stew.	Это тушёная говядина.	neutral		Тацуки	Орихиме
+256	0:12:21.09	Main	Really?!	Правда?!	neutral		Орихиме	Тацуки
+257	0:12:22.64	Main	Yay! Your mom's cooking is the best!	Ура! Твоя мама готовит лучше всех!	neutral		Орихиме	—
+258	0:12:26.18	Main	This is so good!	Как вкусно!	neutral		Орихиме	—
+259	0:12:28.77	Main	Whenever we don't give you food,\Nyou cook up some abomination.	Стоит нам не принести тебе еды —\Nты сразу готовишь какую-то гадость.	neutral		Тацуки	Орихиме
+260	0:12:33.15	Main	Are they really that weird?	Они правда такие странные?	neutral		Орихиме	Тацуки
+261	0:12:35.03	Main	Yeah, they are! Like, what is all this stuff?	Ага, ещё как! Что это вообще такое?	neutral		Тацуки	Орихиме
+262	0:12:41.07	Main	Hey, Ichigo...	Ичиго…	neutral		Юдзу	Ичиго
+263	0:12:42.95	Main	Have you seen my pajamas?	Ты не видел мою пижаму?	neutral		Юдзу	Ичиго
+264	0:12:45.08	Main	Hey, at least knock before entering.	Эй, сначала стучаться надо.	neutral		Ичиго	Юдзу
+265	0:12:47.91	Main	Geez, you've gotten mean\Nsince you started high school.	Ну и вредный ты стал,\Nкак в старшую школу пошёл.	neutral		Юдзу	Ичиго
+266	0:12:52.92	Main	No I haven't. And I don't know\Nwhere your pajamas are.	Ничего я не вредный. И откуда мне знать,\Nгде твоя пижама.	neutral		Ичиго	Юдзу
+267	0:12:55.88	Main	That's weird.	Странно.	neutral		Юдзу	Ичиго
+268	0:12:57.55	Main	I'm missing a dress too.	У меня ещё и платье пропало.	neutral		Юдзу	Ичиго
+269	0:12:59.88	Main	Why do you ask me about every little thing?!	Почему ты спрашиваешь меня о каждой мелочи?!	neutral		Ичиго	Юдзу
+270	0:13:03.76	Main	Good night.	Спокойной ночи.	neutral		Юдзу	Ичиго
+271	0:13:09.77	Thoughts	Orders?	Приказ?	neutral		Ичиго	—
+272	0:13:12.60	Main	What the heck? Huh? Wha...?	Что за дела? А? Что?..	neutral		Ичиго	—
+273	0:13:16.78	Main	Ichigo!	Ичиго!	neutral		Рукия	Ичиго
+274	0:13:18.11	Main	Wh-Wh-What the hell\Nare you doing in there?!	Д-да какого чёрта\Nты там делаешь?!	strong	Д-да что ты там делаешь?!	Ичиго	Рукия
+275	0:13:20.74	Main	And those pajamas are...?!	А пижама — это ещё что?!	neutral		Ичиго	Рукия
+276	0:13:22.49	Main	Talk later! We have orders!	Потом поговорим! У нас приказ!	neutral		Рукия	Ичиго
+277	0:13:25.83	Main	It's here.	Оно здесь.	neutral		Рукия	Ичиго
+278	0:13:26.54	Main	H-Hey, wai–	Э-эй, подожди—	neutral		Ичиго	Рукия
+279	0:13:40.88	Main	Stay focused! It's coming!	Соберись! Оно идёт!	neutral		Рукия	Ичиго
+280	0:13:46.60	Main	Aim for the head!	Целься в голову!	neutral		Рукия	Ичиго
+281	0:13:55.06	Main	Too shallow.	Недостаточно глубоко.	neutral		Рукия	—
+282	0:14:15.92	Main	It got away.	Оно ушло.	neutral		Рукия	—
+283	0:14:17.17	Main	Let's go!	За ним!	neutral		Рукия	Ичиго
+284	0:14:21.34	Main	That face just now...	Это лицо…	neutral		Ичиго	—
+285	0:14:25.72	Main	That was Inoue's brother!	Это же брат Иноуэ!	neutral		Ичиго	Рукия
+286	0:14:28.43	Main	I will say one thing.	Скажу одно.	neutral		Рукия	Ичиго
+287	0:14:31.77	Main	Crack its skull from behind\Nwith a single attack.	Расколи ему череп со спины\Nодним ударом	neutral		Рукия	—
+288	0:14:34.64	Main	That is the main rule of reaping hollows.	Это главное правило упокоения Пустых.	neutral		Рукия	Ичиго
+289	0:14:37.44	Main	Do not forget it.	Не забывай.	neutral		Рукия	Ичиго
+290	0:14:39.40	Main	What's the point of that?	И какой в этом смысл?	neutral		Ичиго	Рукия
+291	0:14:41.19	Main	To reduce damage from fighting...	Чтобы меньше пострадать в бою…	neutral		Рукия	Ичиго
+292	0:14:44.95	Main	and to keep from learning\Nthe hollow's identity.	и чтобы не узнать,\Nкем был этот Пустой.	neutral		Рукия	Ичиго
+293	0:14:49.16	Main	"What do you mean by\N""the hollow's identity?"""	То есть как это —\Nне узнать, кем он был?	neutral		Ичиго	Рукия
+294	0:14:53.16	Main	You saw it too, did you not?	Ты ведь тоже это видел?	neutral		Рукия	Ичиго
+295	0:14:56.12	Main	All hollows... were once normal people.	Все Пустые… когда-то были обычными людьми.	neutral		Рукия	Ичиго
+296	0:15:04.30	Main	You never told me that!	Ты мне об этом не говорила!	neutral		Ичиго	Рукия
+297	0:15:07.26	Main	Aren't they all just monsters?!	Разве они не просто монстры?!	neutral		Ичиго	Рукия
+298	0:15:10.39	Main	He's just a monster we gotta kill, right?!	Он же просто монстр, которого надо убить, да?!	neutral		Ичиго	Рукия
+299	0:15:12.93	Main	Correct. He is just a monster now.	Верно. Теперь он просто монстр.	neutral		Рукия	Ичиго
+300	0:15:16.10	Main	You have to reap his soul.	Ты должен его упокоить.	neutral		Рукия	Ичиго
+301	0:15:18.90	Main	But... why would Inoue's\Nbrother be after me?	Но… почему брат Иноуэ\Nохотится на меня?	neutral		Ичиго	Рукия
+302	0:15:24.03	Main	What the hell am I supposed to do then?!	И что мне теперь, чёрт возьми, делать?!	strong	И что мне теперь делать?!	Ичиго	—
+303	0:15:26.91	Main	I can't kill Inoue's brothe–	Я не могу убить брата Иноуэ—	neutral		Ичиго	—
+304	0:15:28.16	Main	Don't lose your head!	Не горячись!	neutral		Рукия	Ичиго
+305	0:15:29.53	Main	If you don't reap his soul,\Nhe can never be saved.	Если не упокоишь его,\Nон уже никогда не спасётся.	neutral		Рукия	Ичиго
+306	0:15:35.54	Main	Besides, he will most definitely\Nreturn and attack you again.	К тому же он точно вернётся\Nи снова на тебя нападёт.	neutral		Рукия	Ичиго
+307	0:15:40.29	Main	Wait! We may not have time\Nto worry about that.	Стой! У нас нет времени\Nэто обсуждать.	neutral		Рукия	Ичиго
+308	0:15:43.55	Main	What do you mean?	В смысле?	neutral		Ичиго	Рукия
+309	0:15:45.72	Main	That girl is in danger.	Эта девушка в опасности.	neutral		Рукия	Ичиго
+310	0:15:48.76	Main	What?! Ichigo was with her?!	Что?! Ичиго был с ней?!	neutral		Тацуки	Орихиме
+311	0:15:51.05	Main	Yeah.	Ага.	neutral		Орихиме	Тацуки
+312	0:15:52.18	Main	Oh, but they were just walking together.	Ой, но они просто шли вместе.	neutral		Орихиме	Тацуки
+313	0:15:55.31	Main	What's wrong?	Что такое?	neutral		Орихиме	Тацуки
+314	0:15:56.73	Main	Geez, that Ichigo! He's so quick with the gir–	Ну Ичиго! Такой шустрый по части девчонок—	neutral		Тацуки	Орихиме
+315	0:16:00.31	Main	I mean, how could he not walk\Nan injured girl home?!	В смысле, как можно не проводить\Nдо дома раненую девушку?!	neutral		Тацуки	Орихиме
+316	0:16:05.28	Main	Oh, no, he offered to walk me.	Ой, нет, он предлагал меня проводить.	neutral		Орихиме	Тацуки
+317	0:16:10.28	Main	But...	Но…	neutral		Орихиме	Тацуки
+318	0:16:14.20	Main	Look out!	Берегись!	neutral		Орихиме	—
+319	0:16:15.33	Main	I'll cut you! No, karate chop!	Сейчас как рубану! Нет, удар каратэ!	neutral		Орихиме	—
+320	0:16:17.87	Main	What are you imagining...?	Что ты там себе представляешь?..	neutral		Тацуки	Орихиме
+321	0:16:20.50	Main	A right! Uppercut! There!\NLook out! He has a gun!	Правый! Апперкот! Вот так!\NБерегись! У него пистолет!	neutral		Орихиме	—
+322	0:16:25.59	Main	What was that?	Что это было?	neutral		Тацуки	—
+323	0:16:26.72	Main	Oh no, Enraku...	О нет, Энраку…	neutral		Орихиме	Энраку
+324	0:16:29.68	Main	This is horrible.	Кошмар.	neutral		Тацуки	—
+325	0:16:31.05	Main	How did you get torn?	Как тебя угораздило порваться?	neutral		Тацуки	Энраку
+326	0:16:34.72	Main	What's that?!	Это ещё что?!	neutral		Тацуки	—
+327	0:16:41.81	Main	Hollows attack their relatives?	Пустые нападают на своих родных?	neutral		Ичиго	Рукия
+328	0:16:43.86	Main	Sometimes.	Бывает.	neutral		Рукия	Ичиго
+329	0:16:45.86	Main	Why would they do that?!	Зачем им это?!	neutral		Ичиго	Рукия
+330	0:16:47.61	Main	Hollows are fallen souls.	Пустые — падшие души.	neutral		Рукия	Ичиго
+331	0:16:50.07	Main	Souls that weren't led to\Nthe Soul Society by soul reapers—	Души, которых синигами\Nне отправили в Общество душ…	neutral		Рукия	Ичиго
+332	0:16:54.08	Main	souls that no one defended from hollows—	души, что никто не защитил от Пустых…	neutral		Рукия	Ичиго
+333	0:16:57.25	Main	lose their hearts and become\Nhollows themselves.	теряют сердце и сами\Nстановятся Пустыми.	neutral		Рукия	Ичиго
+334	0:17:00.54	Main	Now that this hollow failed to eat you...	Раз этот Пустой не смог тебя съесть…	neutral		Рукия	Ичиго
+335	0:17:05.13	Main	he will seek out the soul\Nof the one he loved most in life.	он пойдёт искать душу того,\Nкого сильнее всех любил при жизни.	neutral		Рукия	Ичиго
+336	0:17:11.80	Main	Do you remember the large bruise\Non Inoue's leg this afternoon?	Помнишь большой синяк\Nу Иноуэ на ноге днём?	neutral		Рукия	Ичиго
+337	0:17:16.85	Main	That was the mark of a hollow's touch.	Это след от прикосновения Пустого.	neutral		Рукия	Ичиго
+338	0:17:19.98	Main	Then that accident was caused\Nby Inoue's brother too?	Значит, ту аварию тоже\Nустроил брат Иноуэ?	neutral		Ичиго	Рукия
+339	0:17:24.15	Main	Possibly.	Возможно.	neutral		Рукия	Ичиго
+340	0:17:50.34	Main	What...	Что…	neutral		Орихиме	—
+341	0:17:52.09	Main	is this?	это такое?	neutral		Орихиме	—
+342	0:18:00.52	Main	Orihime!	Орихиме!	neutral		Тацуки	Орихиме
+343	0:18:07.86	Main	What?! Why am I bleeding?!	Что?! Почему у меня кровь?!	neutral		Орихиме	—
+344	0:18:22.75	Main	What's going on?	Что происходит?	neutral		Тацуки	—
+345	0:18:39.06	Main	Wh-What's happening?	Ч-что случилось?	neutral		Орихиме	—
+346	0:18:41.31	Main	What in the world is going on?	Да что вообще происходит?	neutral		Тацуки	—
+347	0:18:44.06	Main	What is that monster-looking thing?	Что это за чудище?	neutral		Орихиме	—
+348	0:18:47.77	Main	That's...	Это…	neutral		Орихиме	—
+349	0:18:49.69	Main	me?	я?	neutral		Орихиме	—
+350	0:18:51.69	Main	Why?	Почему?	neutral		Орихиме	—
+351	0:18:55.70	Main	What is this chain?	Что это за цепь?	neutral		Орихиме	—
+352	0:18:58.16	Main	It really hurts.	Как же больно.	neutral		Орихиме	—
+353	0:19:01.66	Main	Tatsuki!	Тацуки!	neutral		Орихиме	Тацуки
+354	0:19:02.95	Main	Right. What am I zoning out for?	Точно. Чего это я задумалась?	neutral		Тацуки	—
+355	0:19:12.88	Main	Tatsuki.	Тацуки.	neutral		Сора	Тацуки
+356	0:19:16.43	Main	Get away from me!	Не подходи ко мне!	neutral		Тацуки	Сора
+357	0:19:19.39	Main	What's wrong, Tatsuki?	Тацуки, что с тобой?	neutral		Орихиме	Тацуки
+358	0:19:24.02	Main	It's useless, Orihime.	Бесполезно, Орихиме.	neutral		Рукия	Орихиме
+359	0:19:26.85	Main	Forget about hearing our voices,\Nshe can't even see us.	Она не только не слышит нас —\Nона нас даже не видит.	neutral		Рукия	Орихиме
+360	0:19:37.11	Main	How do you know my name?	Откуда ты знаешь моё имя?	neutral		Тацуки	Сора
+361	0:19:41.83	Main	You wound me, Orihime.	Ты меня обижаешь, Орихиме.	neutral		Сора	Орихиме
+362	0:19:45.79	Main	Have you forgotten my voice?	Ты забыла мой голос?	neutral		Сора	Орихиме
+363	0:19:48.08	Main	It's me! Can't you tell?	Это я! Разве не узнаёшь?	neutral		Сора	Орихиме
+364	0:19:49.54	Main	Stay away!	Не подходи!	neutral		Тацуки	Сора
+365	0:19:51.25	Main	I'm sad! So sad!	Мне грустно! Так грустно!	neutral		Сора	Орихиме
+366	0:19:53.76	Main	So very sad!	Очень-очень грустно!	neutral		Сора	Орихиме
+367	0:19:59.97	Main	I thought the one you were after...	Я думал, ты охотишься…	neutral		Ичиго	Сора
+368	0:20:02.60	Main	was me!	за мной!	neutral		Ичиго	—
+369	0:20:15.78	Thoughts	Damn, Tatsuki got caught in the crossfire...	Чёрт, Тацуки попала под удар…	strong	Только не это, Тацуки попала под удар…	Ичиго	—
+370	0:20:19.03	Main	Kurosaki?	Куросаки?	neutral		Орихиме	Ичиго
+371	0:20:20.70	Main	It really is you.	Это правда ты.	neutral		Орихиме	Ичиго
+372	0:20:22.33	Main	But how?	Но как?	neutral		Орихиме	Ичиго
+373	0:20:23.70	Main	Inoue? Right back at you.\NHow come you can see me?	Иноуэ? Взаимно.\NКак ты меня видишь?	neutral		Ичиго	Орихиме
+374	0:20:33.13	Flashbacks	Soul reapers are spirits.	Синигами — духи.	neutral		Рукия	Ичиго
+375	0:20:35.05	Flashbacks	They can only be seen by other spirits.	Их видят только другие духи.	neutral		Рукия	Ичиго
+376	0:20:38.51	Flashbacks	Normal people cannot see you.	Обычные люди тебя не видят.	neutral		Рукия	Ичиго
+377	0:20:42.47	Main	You're a spirit?	Ты дух?	neutral		Ичиго	Орихиме
+378	0:20:43.81	Main	That's right.	Верно.	neutral		Орихиме	Ичиго
+379	0:20:45.97	Main	She's currently just a soul.	Сейчас она просто душа.	neutral		Рукия	Ичиго
+380	0:20:50.14	Main	Orihime is dead!	Орихиме мертва!	neutral		Рукия	Ичиго
+381	0:21:07.45	Main	Crap!	Чёрт!	strong	Блин!	Ичиго	—
+382	0:21:08.04	Main	Don't move!	Не двигайся!	neutral		Ичиго	Орихиме
+383	0:21:15.92	Main	Let go! Let me go!	Отпусти! Отпусти меня!	neutral		Тацуки	—
+384	0:21:18.05	Main	Kurosaki...	Куросаки…	neutral		Орихиме	Ичиго
+385	0:21:19.55	Main	Let go!	Отпусти!	neutral		Тацуки	—
+386	0:21:21.05	Main	Orihime...	Орихиме…	neutral		Сора	Орихиме
+387	0:21:23.51	Main	Have you really forgotten me?	Ты правда меня забыла?	neutral		Сора	Орихиме
+388	0:21:28.98	Main	S-Sora?	С-Сора?	neutral		Орихиме	Сора
+389	0:21:33.44	Main	Get up, Ichigo!	Вставай, Ичиго!	neutral		Рукия	Ичиго
+390	0:21:36.15	Main	Shut up...	Да замолчи…	neutral		Ичиго	Рукия
+391	0:21:37.40	Main	Don't talk to me like that.	Не говори со мной так.	neutral		Рукия	Ичиго
+392	0:21:40.03	Main	Where are you injured?	Куда тебя ранило?	neutral		Рукия	Ичиго
+393	0:21:41.20	Main	Nowhere.	Никуда.	neutral		Ичиго	Рукия
+394	0:21:43.24	Main	I'm fine.	Я в порядке.	neutral		Ичиго	Рукия
+395	0:21:44.37	Main	I see. Good.	Понятно. Хорошо.	neutral		Рукия	Ичиго
+396	0:21:46.20	Main	Don't forget: That isn't\Nher brother anymore.	Не забывай: это уже\Nне её брат.	neutral		Рукия	Ичиго
+397	0:21:50.00	Main	He's just a hollow.	Это просто Пустой.	neutral		Рукия	Ичиго
+398	0:21:51.46	Main	He lacks a human heart.	У него нет человеческого сердца.	neutral		Рукия	Ичиго
+399	0:21:55.04	Main	You must reap his soul.	Ты должен его упокоить.	neutral		Рукия	Ичиго
+400	0:21:58.42	Main	Is it really you, Sora?	Сора, это правда ты?	neutral		Орихиме	Сора
+401	0:22:02.72	Main	It's me, Orihime.	Это я, Орихиме.	neutral		Сора	Орихиме
+402	0:22:04.64	Main	No way...	Не может быть…	neutral		Орихиме	Сора
+403	0:22:06.68	Main	My brother wouldn't do something like this.	Мой брат никогда бы так не поступил.	neutral		Орихиме	Сора
+404	0:22:09.64	Main	I was lonely.	Мне было одиноко.	neutral		Сора	Орихиме
+405	0:22:13.56	Main	I had to watch you\Ngradually forget about me...	Мне пришлось смотреть,\Nкак ты постепенно меня забываешь…	neutral		Сора	Орихиме
+406	0:22:21.40	Main	After I died, you used to pray\Nat my shrine everyday.	После моей смерти ты каждый день\Nмолилась у моего алтаря.	neutral		Сора	Орихиме
+407	0:22:28.20	Main	I was watching the whole time.	Я всё это время наблюдал.	neutral		Сора	Орихиме
+408	0:22:30.45	Main	Your prayers made me feel at peace.	От твоих молитв мне становилось спокойно.	neutral		Сора	Орихиме
+409	0:22:37.00	Main	But a year later...	Но через год…	neutral		Сора	Орихиме
+410	0:22:40.05	Main	you became friends with that girl.	ты подружилась с той девочкой.	neutral		Сора	Орихиме
+411	0:22:44.22	Main	After that, you started to pray less often.	После этого ты стала молиться реже.	neutral		Сора	Орихиме
+412	0:22:51.77	Main	Then when you started high school,\Nyou stopped praying completely.	А когда пошла в старшую школу,\Nперестала молиться совсем.	neutral		Сора	Орихиме
+413	0:22:59.40	Main	It left me feeling...	И мне стало…	neutral		Сора	Орихиме
+414	0:23:02.03	Main	so lonely... oh, so lonely.	так одиноко… ох, как одиноко.	neutral		Сора	Орихиме
+415	0:23:06.57	Main	Sora, that's not wh–	Сора, это не так—	neutral		Орихиме	Сора
+416	0:23:07.70	Main	Listen to me, Orihime!	Послушай меня, Орихиме!	neutral		Сора	Орихиме
+417	0:23:10.16	Main	If you love me even a little,\Ndon't betray me anymore!	Если ты хоть немного меня любишь,\Nбольше меня не предавай!	neutral		Сора	Орихиме
+418	0:23:16.29	Main	You should do as I say.	Ты должна делать, как я скажу.	neutral		Сора	Орихиме
+419	0:23:20.25	Main	Don't worry. It won't be much longer now.	Не волнуйся. Осталось недолго.	neutral		Сора	Орихиме
+420	0:23:22.71	Main	I'll eat that soul reaper\Nand put an end to this right now.	Я съем этого синигами\Nи покончу со всем прямо сейчас.	neutral		Сора	Орихиме
+421	0:23:27.89	Main	Kurosaki has nothing to do with this.	Куросаки здесь ни при чём.	neutral		Орихиме	Сора
+422	0:23:29.97	Main	Stop, Sora.	Сора, остановись.	neutral		Орихиме	Сора
+423	0:23:31.72	Main	Don't hurt him anymore!	Хватит его мучить!	neutral		Орихиме	Сора
+424	0:23:33.98	Main	Be quiet!	Молчи!	neutral		Сора	Орихиме
+425	0:23:35.18	Main	Whose fault do you think\Nthis whole thing is?!	Как думаешь, кто во всём\Nэтом виноват?!	neutral		Сора	Орихиме
+426	0:23:37.48	Main	Yours!	Ты!	neutral		Сора	Орихиме
+427	0:23:39.15	Main	You will listen to me!	Ты будешь меня слушаться!	neutral		Сора	Орихиме
+428	0:23:42.02	Main	If you don't...	А если нет…	neutral		Сора	Орихиме
+429	0:23:44.65	Main	I'll kill you!	Я тебя убью!	neutral		Сора	Орихиме
+430	0:23:48.11	Main	Stop!	Прекрати!	neutral		Орихиме	Сора
+431	0:24:03.84	Main	Listen, you...	Слушай, ты…	neutral		Ичиго	Сора
+432	0:24:06.84	Main	Do you know why\Nbig brothers are born first?	Знаешь, почему старшие братья\Nрождаются первыми?	neutral		Ичиго	Сора
+433	0:24:13.72	Main	It's so they can defend the younger\Nsiblings that come after them.	Чтобы защищать младших,\Nкоторые родились после них.	neutral		Ичиго	Сора
+434	0:24:19.06	Main	A big brother should never\Nthreaten their siblings' lives...	Старший брат никогда не должен\Nугрожать жизни младших…	neutral		Ичиго	Сора
+435	0:24:24.40	Main	even if it costs him his own!	даже если ценой будет его собственная жизнь!	neutral		Ичиго	Сора
+436	0:24:26.74	Main	Shut up! Orihime belongs to me!	Заткнись! Орихиме принадлежит мне!	strong	Замолчи! Орихиме принадлежит мне!	Сора	Ичиго
+437	0:24:30.03	Main	I raised her after our parents abandoned us!	Я вырастил её после того, как родители нас бросили!	neutral		Сора	Ичиго
+438	0:24:34.87	Main	Ever since they left when she was three,\NI've defended her all by myself!	С тех пор как они ушли, когда ей было три,\Nя защищал её один!	neutral		Сора	Ичиго
+439	0:24:40.67	Main	So she belongs to me!	Значит, она принадлежит мне!	neutral		Сора	Ичиго
+440	0:24:43.63	Main	Like hell!	Чёрта с два!	strong	Да ничего подобного!	Ичиго	Сора
+441	0:24:45.25	Main	Inoue's her own person!	Иноуэ — не твоя собственность!	neutral		Ичиго	Сора
+442	0:24:47.51	Main	She doesn't belong... to anyone!	Она не принадлежит… никому!	neutral		Ичиго	Сора
+443	0:25:16.95	Main	Inoue...	Иноуэ…	neutral		Ичиго	Орихиме
+444	0:25:26.30	Main	I'm sorry...	Прости…	neutral		Орихиме	Сора
+445	0:25:28.63	Main	Sora...	Сора…	neutral		Орихиме	Сора
+446	0:25:30.76	Main	It's my fault.	Это я виновата.	neutral		Орихиме	—
+447	0:25:33.26	Main	It's all because I begged you\Nnot to leave me alone that day...	Это всё потому, что я умоляла тебя\Nне оставлять меня одну в тот день…	neutral		Орихиме	Сора
+448	0:25:38.77	Flashbacks	Sora!	Сора!	neutral		Орихиме	—
+449	0:25:39.98	Flashbacks	Sora, don't die!	Сора, не умирай!	neutral		Орихиме	—
+450	0:25:47.36	Main	That was why...	Вот почему…	neutral		Орихиме	Сора
+451	0:25:49.24	Main	you couldn't... pass on.	ты не смог… уйти.	neutral		Орихиме	Сора
+452	0:25:53.20	Main	I knew...	Я знала…	neutral		Орихиме	Сора
+453	0:25:55.83	Main	that you were always nearby.	что ты всегда рядом.	neutral		Орихиме	Сора
+454	0:26:00.54	Main	Even yesterday, when I\Nwas about to get hit by that car...	Даже вчера, когда меня\Nчуть не сбила та машина…	neutral		Орихиме	Сора
+455	0:26:04.71	Main	you defended me.	ты меня защитил.	neutral		Орихиме	Сора
+456	0:26:07.50	Main	You called out and pulled my leg.	Ты крикнул и дёрнул меня за ногу.	neutral		Орихиме	Сора
+457	0:26:11.92	Main	But you can't pass on\Nif you think I still needed you...	Но ты не можешь уйти, если думаешь, что я всё ещё в тебе нуждаюсь…	neutral		Орихиме	Сора
+458	0:26:19.02	Main	So I wanted to show you...	И я хотела показать тебе…	neutral		Орихиме	Сора
+459	0:26:23.52	Main	that I was happy...	что я счастлива…	neutral		Орихиме	Сора
+460	0:26:25.90	Main	that you didn't need to worry...	что тебе больше не о чем волноваться…	neutral		Орихиме	Сора
+461	0:26:29.19	Main	But that just made you...	Но от этого тебе стало…	neutral		Орихиме	Сора
+462	0:26:32.95	Main	lone...ly.	так одиноко.	neutral		Орихиме	Сора
+463	0:26:35.95	Main	No, it... I-It's not your...	Нет, это… э-это не твоя…	neutral		Сора	Орихиме
+464	0:26:50.76	Main	Orihi–	Орихи—	neutral		Ичиго	Орихиме
+465	0:26:52.92	Main	Calm down!	Успокойся!	neutral		Рукия	Ичиго
+466	0:26:54.88	Main	The chain of fate is still\Nattached to her chest.	Цепь судьбы всё ещё\Nприкреплена к её груди.	neutral		Рукия	Ичиго
+467	0:26:57.97	Main	As long as that's connected, she won't die.	Пока она на месте, Орихиме не умрёт.	neutral		Рукия	Ичиго
+468	0:27:01.85	Main	You're in the way. Get back.	Ты мешаешь. Отойди.	neutral		Рукия	Ичиго
+469	0:27:04.48	Main	I can still save her with a demon art.	Я ещё могу её спасти искусством демонов.	neutral		Рукия	Ичиго
+470	0:27:13.11	Main	I heard that was a present from you.	Я слышал, это твой подарок.	neutral		Сора	Ичиго
+471	0:27:17.32	Main	She told me a while back.	Она давно мне рассказала.	neutral		Сора	Ичиго
+472	0:27:19.83	Main	She said that's why\Nshe wears them everyday.	Сказала, что поэтому\Nносит их каждый день.	neutral		Сора	Ичиго
+473	0:27:40.39	Main	What're you...?	Ты что…?	neutral		Ичиго	Сора
+474	0:27:41.89	Main	If I stay around like this...	Если я останусь так…	neutral		Сора	—
+475	0:27:43.64	Main	I'll eventually become a monster again.	я в конце концов снова стану монстром.	neutral		Сора	—
+476	0:27:46.81	Main	So now...	Поэтому сейчас…	neutral		Сора	—
+477	0:27:48.65	Main	while my mind is still clear...	пока мой разум ещё ясен…	neutral		Сора	—
+478	0:27:52.07	Main	I want to pass on.	я хочу уйти.	neutral		Сора	—
+479	0:27:53.65	Main	But, that's–	Но это же—	neutral		Ичиго	Сора
+480	0:27:56.95	Main	That is the correct choice.	Это правильный выбор.	neutral		Рукия	Ичиго
+481	0:27:59.66	Main	Once you become a hollow,\Nyou can never go back to what you were.	Кто стал Пустым,\Nуже никогда не вернётся к прежнему.	neutral		Рукия	Ичиго
+482	0:28:03.83	Main	Let him pass on.	Позволь ему уйти.	neutral		Рукия	Ичиго
+483	0:28:05.96	Main	Rukia!	Рукия!	neutral		Ичиго	Рукия
+484	0:28:06.79	Main	Do not worry.	Не волнуйся.	neutral		Рукия	Ичиго
+485	0:28:08.42	Main	Reaping a hollow's soul does not kill them.	Упокоить Пустого — не значит убить его.	neutral		Рукия	Ичиго
+486	0:28:13.63	Main	It cleanses them of sin so they can pass on.	Это очищает его от греха, чтобы он смог уйти.	neutral		Рукия	Ичиго
+487	0:28:17.26	Main	Then it can enter the home\Nof all souls, the Soul Society.	И тогда он сможет попасть в дом\Nвсех душ — Общество душ.	neutral		Рукия	Ичиго
+488	0:28:21.01	Main	In fact...	Более того…	neutral		Рукия	—
+489	0:28:22.76	Main	that is the reason soul reapers exist.	именно для этого и существуют синигами.	neutral		Рукия	—
+490	0:28:30.10	Main	Wait, Sora!	Сора, подожди!	neutral		Орихиме	Сора
+491	0:28:34.02	Main	That day...	В тот день…	neutral		Орихиме	—
+492	0:28:36.03	Main	when you bought me this hairpin...	когда ты купил мне эту заколку…	neutral		Орихиме	Сора
+493	0:28:40.41	Main	I fought with you because\NI thought they were childish.	я поссорилась с тобой,\Nпотому что решила, что она детская.	neutral		Орихиме	Сора
+494	0:28:44.70	Main	I didn't say anything to you\Nas you went to work...	Я ничего тебе не сказала,\Nкогда ты уходил на работу…	neutral		Орихиме	Сора
+495	0:28:49.62	Main	And that was our goodbye.	И это было наше прощание.	neutral		Орихиме	—
+496	0:28:56.05	Main	So now... let me say it properly.	Так что теперь… позволь сказать как надо.	neutral		Орихиме	—
+497	0:29:08.52	Main	have a nice day.	хорошего дня.	neutral		Орихиме	Сора
+498	0:29:11.73	Main	Yeah...	Да…	neutral		Сора	Орихиме
+499	0:29:13.23	Main	See you later.	До встречи.	neutral		Сора	Орихиме
+500	0:29:54.40	Main	It's true, I'm telling you!	Это правда, говорю вам!	neutral		Орихиме	класс
+501	0:29:56.57	Main	A sumo champion came to my apartment\Nand blew a hole in the wall with a gun!	Ко мне в квартиру пришёл чемпион по сумо\Nи прострелил стену из пистолета!	neutral		Орихиме	класс
+502	0:30:02.66	Main	You and your stories.	Опять твои истории.	neutral		одноклассник	Орихиме
+503	0:30:04.28	Main	Try something a bit more believable.	Придумай что-нибудь поубедительнее.	neutral		одноклассник	Орихиме
+504	0:30:06.66	Main	"Like ""a pro-wrestler came and had\Nan out-of-ring grudge match."""	Скажи лучше, что рестлер пришёл\Nи устроил разборку вне ринга.	neutral		одноклассник	Орихиме
+505	0:30:10.25	Main	Well, I really like that mischievous\Nmind of yours, Hime.	А мне нравится эта твоя озорная\Nфантазия, Химе.	neutral		Тидзуру	Орихиме
+506	0:30:15.00	Main	It's really true!	Это правда!	neutral		Орихиме	класс
+507	0:30:16.67	Main	Right, Tatsuki?	Правда, Тацуки?	neutral		Орихиме	Тацуки
+508	0:30:19.46	Main	Wow!	Ого!	neutral		Тидзуру	—
+509	0:30:20.51	Main	You're selling the same story, Tatsuki?!	Ты ту же байку толкаешь, Тацуки?!	neutral		одноклассник	Тацуки
+510	0:30:22.76	Main	I mean, it's like...	Ну, это как бы…	neutral		Тацуки	—
+511	0:30:21.88	Main	Is this 'cause of what you did last night?	Это из-за того, что ты сделала ночью?	neutral		Ичиго	Рукия
+512	0:30:24.43	Main	Yes.	Да.	neutral		Рукия	Ичиго
+513	0:30:26.35	Flashbacks	Hey, Kurosaki, what was all of th–	Эй, Куросаки, что это вообще бы—	neutral		Тацуки	Ичиго
+514	0:30:33.39	Flashbacks	A memory modifier.	Модификатор памяти.	neutral		Рукия	Ичиго
+515	0:30:34.90	Flashbacks	I erased her memory of tonight\Nand put in a replacement.	Я стёрла ей память о сегодняшнем вечере\Nи подменила другими.	neutral		Рукия	Ичиго
+516	0:30:38.65	Flashbacks	Memory modifier?!	Модификатор памяти?!	neutral		Тацуки	Рукия
+517	0:30:40.61	Flashbacks	The only downside is that we can't\Nchoose the replacement memories.	Единственный минус — мы не можем\Nвыбирать, какие воспоминания вложить.	neutral		Рукия	Ичиго
+518	0:30:45.11	Flashbacks	If you don't understand,\Njust wait until tomorrow.	Если не понимаешь,\Nпросто подожди до завтра.	neutral		Рукия	Ичиго
+519	0:30:49.03	Main	You used that on my family too, didn't you?	Ты и к моей семье это применила, да?	neutral		Ичиго	Рукия
+520	0:30:52.20	Main	Yeah, I did.	Да, применила.	neutral		Рукия	Ичиго
+521	0:30:57.25	Main	I still can't say I'm committed to this stuff.	Не могу сказать,\Nчто уже готов на это подписаться.	neutral		Ичиго	Рукия
+522	0:31:01.26	Main	I'm not some saint that can\Npromise to risk his life for strangers.	Я не святой, чтобы обещать\Nрисковать жизнью ради чужих людей.	neutral		Ичиго	Рукия
+523	0:31:09.05	Main	I'm also not some asshole who'd sit around\Nwhile people get hurt right in front of me.	И я не такой ублюдок, чтобы сидеть сложа руки, когда у меня на глазах кому-то делают больно.	strong	И я не такой человек, чтобы сидеть сложа руки, когда у меня на глазах кому-то делают больно.	Ичиго	Рукия
+524	0:31:16.35	Main	So I'll help you.	Так что я тебе помогу.	neutral		Ичиго	Рукия
+525	0:31:18.44	Main	With that soul reaper work.	С этой работой синигами.	neutral		Ичиго	Рукия
+526	0:31:28.32	Main	Okay. I'm looking forward to it.	Ладно. Жду с нетерпением.	neutral		Рукия	Ичиго
+527	0:03:31.07	Note	Make a scene and you're dead!	Устроишь сцену — ты труп!	neutral			
+528	0:05:42.03	Note	Karakura Town Sector 3; 01:00 P.M.; +- 15 min	Каракура, район 3; 13:00; ±15 минут	neutral			
+529	0:32:39.40	Poem	I promised to never use my fists\N\Nfor my own sake.	Я поклялся никогда не поднимать кулаки\N\Nради самого себя.	neutral			

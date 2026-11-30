@@ -85,8 +85,9 @@ cd projects/bleach
 ## 7. Обложка
 
 `cover-designer` делает постер 16:9 по стилю проекта, читает языки из дорожек
-и встраивает `cover.png` (без sidecar). Файл — `materials/covers/episode-NN.png`,
-рабочая копия — `materials/cover.png`.
+и встраивает `cover.png` (без sidecar). Файл — `materials/covers/episode-NN.png`;
+путь передаётся в `mux_episode.sh` пятым аргументом. Обложки других серий
+не перезаписываются.
 
 ## Подводные камни
 
