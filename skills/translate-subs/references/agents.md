@@ -2,12 +2,13 @@
 
 | Этап | Агент | Вход | Выход |
 |---|---|---|---|
-| 0 | оркестратор | mkv, номер эпизода | пути, проверка дорожек |
+| 0 | главная сессия (оркестратор) | mkv, номер эпизода | пути, проверка дорожек |
 | 1 | `spotter` | mkv, `uniq.tsv`, общие документы | `dialogue-list.tsv`, `scenes.md` |
 | 2 | `translator` | `dialogue-list.tsv`, EN, общие документы | `translation.tsv` |
 | 3 | `editor` | EN + RU + `dialogue-list.tsv` | правки, `changes.md` |
 | 4 | `titler` | `translation.tsv`, `fonts.md` | ASS, mkv, отчёт |
-| 5 | пользователь | mkv | замечания одним сообщением |
+| 5 | `cover-designer` | mkv, `materials/logo.png`, `materials/fonts` | `cover.png` в mkv |
+| 6 | пользователь | mkv | замечания одним сообщением |
 
 ## Правила передачи
 

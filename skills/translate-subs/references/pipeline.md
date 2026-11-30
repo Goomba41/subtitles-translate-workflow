@@ -5,10 +5,16 @@
 ```bash
 cd projects/bleach
 ./scripts/fetch_fonts.sh
+mkdir -p episodes/NN/work
 python scripts/prepare_source.py \
   --mkv "/path/to/episode.mkv" \
   --work episodes/NN/work
+cp episodes/01/work/{apply_translation.py,build_table.py,build_dialogue_list.py,build_ru.py} \
+   episodes/NN/work/
 ```
+
+Шрифты лежат в `materials/fonts/`; пути в `build_ru.py` относительные и
+сохраняются на той же глубине.
 
 `prepare_source.py` извлекает `full.ass`, `dub.ass`, `src.tsv`, `uniq.tsv`.
 Идентификаторы `uniq.tsv` должны совпадать с `translation.tsv`.
@@ -59,8 +65,13 @@ cd projects/bleach
   "/path/to/episode.mkv" \
   episodes/NN/work/rus_18.ass \
   episodes/NN/work/rus_all.ass \
-  "/path/to/episode.rus.mkv"
+  "/path/to/episode.rus.mkv" \
+  materials/cover.png
 ```
+
+`mux_episode.sh` использует `--no-attachments`: оригинальные шрифты и обложка
+из источника не переносятся. В mkv попадают только используемые шрифты и
+`cover.png`.
 
 Если `mkvmerge` не в PATH: `MKVMERGE=/path/to/mkvmerge ./scripts/mux_episode.sh ...`
 
@@ -69,6 +80,13 @@ cd projects/bleach
 - `ffprobe`: дорожки, языки, default/forced, вложения.
 - `mpv`: ключевые кадры — диалог, мысли, вывеска, опенинг, эндинг, стих.
 - Проверять именно воспроизведение, а не только рендер ffmpeg.
+- Проверить вложения: только используемые шрифты + `cover.png`.
+
+## 7. Обложка
+
+`cover-designer` делает постер 16:9 по стилю проекта, читает языки из дорожек
+и встраивает `cover.png` (без sidecar). Файл — `materials/covers/episode-NN.png`,
+рабочая копия — `materials/cover.png`.
 
 ## Подводные камни
 
