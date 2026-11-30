@@ -13,8 +13,8 @@ get() {
 }
 
 get "$base/ptsans/PT_Sans-Web-Bold.ttf" "PTSans-Bold.ttf"
-get "$base/neucha/Neucha.ttf" "Neucha.ttf"
 get "$base/caveat/Caveat%5Bwght%5D.ttf" "Caveat.ttf"
+get "$base/shantellsans/ShantellSans%5BBNCE,INFM,SPAC,wght%5D.ttf" "ShantellSans-Variable.ttf"
 
 echo
 echo "Шрифты в: $dest"

@@ -12,7 +12,7 @@
 скачивает свободные шрифты под лицензией SIL Open Font License:
 
 - PT Sans;
-- Neucha;
+- Shantell Sans;
 - Caveat.
 
 Шрифт **Paper Johnny Eins** (© Stefanie Koerner, 2006–2008) не распространяется:

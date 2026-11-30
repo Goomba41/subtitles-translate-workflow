@@ -170,3 +170,11 @@
 - Длинный стих (`Poem`, Kaisho) переведён с Marck Script на **Arnova ITC RU**.
 - v8 собран `mkvmerge`; проверены кадры 17:22 (Caveat), 18:06 (Arnova),
   0:45 (Paper Johnny Eins RU). Хранение: оригинал + v7 + v8; v6 удалён.
+
+## 2026-11-30 — Shantell Sans для вывесок, v9
+
+- Перерисовка Playboy остановлена: характер не передавался.
+- Выбран **Shantell Sans** (OFL) для вывесок; заменяет и латиницу, и русский перевод.
+- v9: Paper Johnny Eins RU для опенинга (ромадзи + RU), Arnova ITC RU, Caveat,
+  Subway Novella RU, Shantell Sans, PT Sans; `cover.png`.
+- `mux_episode.sh` с `--no-attachments`: только используемые шрифты + обложка.

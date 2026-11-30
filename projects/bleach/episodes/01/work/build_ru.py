@@ -6,7 +6,7 @@ ALL = '--all' in sys.argv
 OUT = 'rus_all.ass' if ALL else 'rus_18.ass'
 FONT = '../../../materials/fonts/PTSans-Bold.ttf'
 ROLE = {
-    'signs': '../../../materials/fonts/Neucha.ttf',
+    'signs': '../../../materials/fonts/ShantellSans-Bold.ttf',
     'intro': '../../../materials/fonts/ArnovaITCRU.ttf',
     'soul': '../../../materials/fonts/SubwayNovellaRU.ttf',
     'profile': '../../../materials/fonts/FOT_Greco_Std_DB_Strp.otf',
@@ -24,11 +24,12 @@ def role_font(style, raw):
     if style == 'Poem': return ROLE['poem']
     if style.startswith('Bleach ED 01 - Romanji'): return ROLE['ed']
     if style.startswith('Bleach OP 01 - English'): return ROLE['op']
+    if style.startswith('Bleach OP 01 - Romanji'): return ROLE['op']
     if style.startswith('Bleach ED 01 - English'): return ROLE['ed']
     return ROLE['dialogue']
 
 def font_tag(style, raw):
-    if '\\fnInternational Playboy' in raw: return '{\\fnNeucha}'
+    if '\\fnInternational Playboy' in raw: return '{\\fnShantell Sans}'
     if '\\fnArnovaITC TT' in raw: return '{\\fnArnova ITC RU}'
     if '\\fnSubway Novella' in raw: return '{\\fnSubway Novella RU}'
     if '\\fnFOT-Greco' in raw: return ''
@@ -125,6 +126,7 @@ new_style = {
  'Note':        ('PT Sans', 28, -1, 0),
  'Poem':        ('Arnova ITC RU', 34, 0, -1),
  'Bleach OP 01 - English': ('Paper Johnny Eins RU', 32, -1, 0),
+ 'Bleach OP 01 - Romanji': ('Paper Johnny Eins RU', 36, 0, 0),
  'Bleach ED 01 - English': ('Caveat', 38, -1, 0),
  'Bleach ED 01 - Romanji': ('Caveat', 38, 0, 0),
 }

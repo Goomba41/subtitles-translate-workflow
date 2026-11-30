@@ -25,7 +25,7 @@ fi
 args=()
 for f in \
   PTSans-Bold.ttf \
-  Neucha.ttf \
+  ShantellSans-Bold.ttf \
   PaperJohnnyEinsRU.ttf \
   SubwayNovellaRU.ttf \
   ArnovaITCRU.ttf \
@@ -43,7 +43,7 @@ fi
 # --no-attachments: не тащить оригинальные шрифты/обложку из источника;
 # в mkv попадают только используемые шрифты + cover.png.
 "$MKVMERGE" -o "$out" \
-  --no-attachments "$orig" \
+  --no-attachments --default-track-flag 3:no "$orig" \
   --language 0:rus --track-name "0:Russian [18+]" --default-track-flag 0:yes "$rus18" \
   --language 0:rus --track-name "0:Russian [All ages]" --default-track-flag 0:no "$rusall" \
   "${args[@]}" "${cover_args[@]}"
