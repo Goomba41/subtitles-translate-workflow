@@ -1,7 +1,7 @@
 ---
 description: Переводчик субтитров. Переводит с английской полной дорожки, ведёт регистр, пол и термины; заполняет translation.tsv и синхронизирует входные TSV.
 mode: subagent
-steps: 40
+steps: 50
 color: "#2ecc71"
 permissions:
   - action: "*"

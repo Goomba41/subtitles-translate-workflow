@@ -1,7 +1,7 @@
 ---
 description: Разметчик субтитров. Определяет, кто кому говорит, пол, сцены и одновременную речь; готовит dialogue-list.tsv и scenes.md. Не переводит.
 mode: subagent
-steps: 30
+steps: 45
 color: "#4c9aff"
 permissions:
   - action: "*"

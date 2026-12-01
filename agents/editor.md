@@ -1,7 +1,7 @@
 ---
 description: Редактор субтитров. Проверяет грамматику, пол, регистр, голоса, термины и стиль; правит translation.tsv и ведёт changes.md.
 mode: subagent
-steps: 30
+steps: 45
 color: "#f1c40f"
 permissions:
   - action: "*"

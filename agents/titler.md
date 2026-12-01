@@ -1,7 +1,7 @@
 ---
 description: Титровщик. Собирает ASS и mkv, следит за переносами, шрифтами, дорожками и проверкой в mpv. Не меняет смысл перевода.
 mode: subagent
-steps: 40
+steps: 45
 color: "#9b59b6"
 permissions:
   - action: "*"
