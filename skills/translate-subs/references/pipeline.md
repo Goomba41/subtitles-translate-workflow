@@ -30,6 +30,9 @@ cd episodes/NN/work
 python ../../../scripts/build_dialogue_skeleton.py \
   --full full.ass --uniq uniq.tsv --out skeleton.tsv
 # spotter заполняет ../dialogue-list.tsv и ../scenes.md
+# если разметка разбита на части:
+python ../../../scripts/merge_dialogue_parts.py \
+  --out ../dialogue-list.tsv ../dialogue-list.part1.tsv ../dialogue-list.part2.tsv
 ```
 
 Колонки `dialogue-list.tsv`:

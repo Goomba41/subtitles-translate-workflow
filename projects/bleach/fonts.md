@@ -12,6 +12,9 @@
 | Вступление | ArnovaITC TT | Arnova ITC RU | перерисовка (custom) | locked | оригинал — локальный источник |
 | «SOUL REAPER» | Subway Novella | Subway Novella RU | перерисовка (custom) | locked | заголовок «СИНИГАМИ»; латиница 1:1 |
 | Стих | A-OTF Kaisho | Arnova ITC RU | замена | locked | Kaisho — японская каллиграфия |
+| «Way, Way Older» (эп. 03) | DFGGanShinKei-W7 | Shantell Sans Bold | замена | locked | маркерная реплика в облачке; эп. 03 |
+| Схема мира (эп. 03) | Vademecum | Shantell Sans Light | замена | locked | Living World / Hollows / Soul Society |
+| «Undetectable/Detectable» (эп. 03) | SML FAT MARKER | Shantell Sans Bold | замена | locked | подписи на схеме |
 
 ## Правила
 
@@ -39,8 +42,9 @@
 Используются в сборке:
 
 - `PTSans-Bold.ttf` — диалоги;
-- `ShantellSans-Bold.ttf` — вывески;
-- `ShantellSans-Variable.ttf` — исходник для статического инстанса;
+- `ShantellSans-Bold.ttf` — вывески и маркерные подписи;
+- `ShantellSans-Light.ttf` — тонкие подписи схемы (эп. 03);
+- `ShantellSans-Variable.ttf` — исходник для статических инстансов;
 - `PaperJohnnyEinsRU.ttf` — опенинг;
 - `ArnovaITCRU.ttf` — вступление и стих;
 - `Caveat.ttf` — эндинг;
@@ -49,6 +53,8 @@
 Источники для пересборки (локально, не в git):
 
 - `Paper Johnny Eins.ttf` — исходник для `PaperJohnnyEinsRU.ttf`;
+- `ShantellSans-Variable.ttf` — исходник; статические Bold/Light собирает
+  `scripts/make_shantell_instances.py`.
 - `ArnovaITC.ttf` — исходник для `ArnovaITCRU.ttf`.
 
 ## Удалено (подтверждённые замены)

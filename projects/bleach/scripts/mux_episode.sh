@@ -27,6 +27,7 @@ args=()
 for pair in \
   "PT Sans:PTSans-Bold.ttf" \
   "Shantell Sans:ShantellSans-Bold.ttf" \
+  "Shantell Sans Light:ShantellSans-Light.ttf" \
   "Paper Johnny Eins RU:PaperJohnnyEinsRU.ttf" \
   "Subway Novella RU:SubwayNovellaRU.ttf" \
   "Arnova ITC RU:ArnovaITCRU.ttf" \

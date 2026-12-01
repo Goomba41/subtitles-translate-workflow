@@ -14,9 +14,11 @@
 - `scripts/` — общие скрипты:
   - `prepare_source.py` — извлекает полную английскую дорожку и строит `src.tsv` / `uniq.tsv`;
   - `build_dialogue_skeleton.py` — скелет `dialogue-list` из `full.ass` + `uniq.tsv`;
+  - `merge_dialogue_parts.py` — склейка `dialogue-list.part*.tsv`;
   - `check_translation.py`, `check_dialogue.py`, `check_gender.py`, `check_length.py` — проверки;
   - `contact_sheet.sh` — сетка кадров для визуальной проверки;
   - `make_cover.py` — обложка эпизода по параметрам;
+  - `make_shantell_instances.py` — сборка Bold/Light из variable-шрифта;
   - `fetch_fonts.sh` — скачивает свободные шрифты;
   - `mux_episode.sh` — собирает mkv через `mkvmerge`.
 - `materials/fonts/` — локальные бинарники шрифтов (не в git; скачиваются/собираются).
@@ -41,6 +43,9 @@ pip install -r requirements.txt
 
 cd projects/bleach
 ./scripts/fetch_fonts.sh
+python scripts/make_shantell_instances.py \
+  --variable materials/fonts/ShantellSans-Variable.ttf \
+  --out-dir materials/fonts
 python scripts/prepare_source.py \
   --mkv "/path/to/01 - Death and Strawberry.mkv" \
   --work episodes/01/work
@@ -77,6 +82,9 @@ cd projects/bleach
 - Пилот (эп. 01): перевод и редактура сделаны; актуальная сборка — `01 - Death and Strawberry.rus.v9.mkv` (v8 оставлен как предыдущая) (18+ по умолчанию + all-ages; кастомный шрифт для опенинга).
 - Эп. 02 «Starter»: перевод и редактура сделаны; сборка — `02 - Starter.rus.v1.mkv`
   (`Russian [16+/18+]` по умолчанию + all-ages; обложка `materials/covers/episode-02.png`).
+- Эп. 03 «Розовощёкий попугай»: перевод и редактура сделаны; сборка —
+  `03 - The Pink-Cheeked Cockatiel.rus.mkv`; вывески — Shantell Sans Light/Bold,
+  обложка — `materials/covers/episode-03.png`.
 - Шрифтовая карта: см. `fonts.md`; `Paper Johnny Eins RU` — итерация 8 (геометрия, апроши, «рука» оригинала), `Arnova ITC RU` — вступление и стих; эндинг — `Caveat`; вывески — `Shantell Sans`; опенинг — `Paper Johnny Eins RU` для латиницы и русского. Всё это в v9.
 - Отдельные агенты: разметчик, переводчик, редактор, титровщик, дизайнер шрифтов.
 
