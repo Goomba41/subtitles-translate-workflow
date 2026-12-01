@@ -115,7 +115,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 114	0:04:06.06	Main	I still haven't introduced myself, have I?	Я ведь ещё не представился, да?	neutral		Мидзуиро	Рукия
 115	0:04:08.56	Main	Mizuiro Kojima, fifteen. My hobby is...	Мидзуиро Кодзима, пятнадцать. Моё хобби…	neutral		Мидзуиро	Рукия
 116	0:04:10.69	Main	...picking up girls.	…клеить девчонок.	neutral		Мидзуиро	Рукия
-117	0:04:11.94	Main	What?! No, it's not! That's mean.	Что?! Неправда! Это подло.	neutral		Кейго	Мидзуиро
+117	0:04:11.94	Main	What?! No, it's not! That's mean.	Что?! Неправда! Это подло.	neutral		Мидзуиро	Ичиго
 118	0:04:14.40	Main	He looks innocent, but he's\Nan incurable womanizer.	Выглядит невинно, а на самом деле\Nотпетый бабник.	neutral		Ичиго	Рукия
 119	0:04:17.07	Main	Be careful.	Осторожнее.	neutral		Ичиго	Рукия
 120	0:04:18.40	Main	Quit that!	Прекрати!	neutral		Мидзуиро	Ичиго
@@ -216,12 +216,12 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 215	0:08:53.60	Main	Get a bed ready.	Приготовьте койку.	neutral		Иссин	Юдзу, Карин
 216	0:08:54.93	Main	Okay!	Хорошо!	neutral		Юдзу	Иссин
 217	0:08:55.76	Main	Be good and go to bed, okay?	Будь умницей и ложись, ладно?	neutral		Иссин	Чад
-218	0:09:00.23	Main	Did you feel it?	Почувствовал?	neutral		Рукия	Ичиго
-219	0:09:01.85	Main	Of course.	Конечно.	neutral		Ичиго	Рукия
-220	0:09:03.11	Main	I noticed it even from here.	Я и отсюда заметил.	neutral		Ичиго	Рукия
-221	0:09:05.86	Main	I didn't feel anything from the cockatiel...	От попугая вообще ничего не почувствовал…	neutral		Ичиго	Рукия
-222	0:09:08.36	Main	but his wound...	а вот его рана…	neutral		Ичиго	Рукия
-223	0:09:11.11	Main	smells like a hollow.	пахнет Пустым.	neutral		Ичиго	Рукия
+218	0:09:00.23	Main	Did you feel it?	Почувствовала?	neutral		Ичиго	Рукия
+219	0:09:01.85	Main	Of course.	Конечно.	neutral		Рукия	Ичиго
+220	0:09:03.11	Main	I noticed it even from here.	Я и отсюда заметила.	neutral		Рукия	Ичиго
+221	0:09:05.86	Main	I didn't feel anything from the cockatiel...	От попугая вообще ничего не почувствовала…	neutral		Рукия	Ичиго
+222	0:09:08.36	Main	but his wound...	а вот его рана…	neutral		Рукия	Ичиго
+223	0:09:11.11	Main	smells like a hollow.	пахнет Пустым.	neutral		Рукия	Ичиго
 224	0:09:24.75	Main	Good morning!	Доброе утро!	neutral		Юдзу	Ичиго
 225	0:09:26.13	Main	Ichigo, breakfast is ready.	Ичиго, завтрак готов.	neutral		Юдзу	Ичиго
 226	0:09:29.38	Main	Where's Karin?	А где Карин?	neutral		Ичиго	Юдзу
@@ -231,10 +231,10 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 230	0:09:38.56	Main	That's not like her...	Это на неё не похоже…	neutral		Ичиго	Юдзу
 231	0:09:39.85	Main	Ichigo!	Ичиго!	neutral		Юдзу	Ичиго
 232	0:09:41.06	Main	Bad news! Chad's not in his room!	Плохие новости! Чада нет в палате!	neutral		Юдзу	Ичиго
-233	0:09:49.65	Main	Rukia!	Рукия!	neutral		Ичиго	Рукия
-234	0:09:51.53	Main	How's it going? Have you found anything?	Как дела? Что-нибудь нашла?	neutral		Ичиго	Рукия
-235	0:09:53.66	Main	No, how about you?	Нет, а ты?	neutral		Рукия	Ичиго
-236	0:09:55.49	Main	I've got nothing, too.	У меня тоже ничего.	neutral		Ичиго	Рукия
+233	0:09:49.65	Main	Rukia!	Рукия!	neutral		Рукия	Ичиго
+234	0:09:51.53	Main	How's it going? Have you found anything?	Как дела? Что-нибудь нашёл?	neutral		Рукия	Ичиго
+235	0:09:53.66	Main	No, how about you?	Нет, а ты?	neutral		Ичиго	Рукия
+236	0:09:55.49	Main	I've got nothing, too.	У меня тоже ничего.	neutral		Рукия	Ичиго
 237	0:09:57.03	Main	The Soul Society hasn't said anything yet.	Из Общества душ пока ничего не сообщили.	neutral		Рукия	Ичиго
 238	0:10:00.08	Main	Nothing on the radar either.	И на радаре пусто.	neutral		Рукия	Ичиго
 239	0:10:02.21	Main	When hollows aren't chasing souls out here,	Когда Пустые не гоняются здесь за душами,	neutral		Рукия	Ичиго
@@ -388,9 +388,9 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 387	0:18:48.36	Main	We can't possibly reach him from here...	Отсюда мы до него никак не достанем…	neutral		Рукия	Чад
 388	0:18:50.28	Main	Where is it?	Где он?	neutral		Чад	Рукия
 389	0:18:52.57	Main	It's flying, right?	Он же летает?	neutral		Чад	Рукия
-390	0:18:53.95	Main	Which direction?	В какую сторону?	neutral		Чад	Рукия
+390	0:18:53.95	Main	Which direction?	Куда он полетел?	neutral		Чад	Рукия
 391	0:18:55.49	Main	Why do you ask that?	Зачем тебе?	neutral		Рукия	Чад
-392	0:18:59.28	Main	So I can do this.	Чтобы вот так.	neutral		Чад	Рукия
+392	0:18:59.28	Main	So I can do this.	Сейчас увидишь.	neutral		Чад	Рукия
 393	0:19:04.00	Main	Well, what should I do now?	Ну и что мне теперь делать?	neutral		Пустой-убийца	—
 394	0:19:06.37	Main	Maybe I'll swoop down\Nlike a falcon to finish you...	Может, спикировать, как сокол,\Nи прикончить тебя…	neutral		Пустой-убийца	—
 395	0:19:19.10	Main	Now, where is it?	Так, где он?	neutral		Чад	Рукия
@@ -474,7 +474,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 473	0:24:05.92	Main	Take one step and\Nhe'll blow up the birdcage.	Шагнёшь — и он взорвёт клетку.	neutral		Рукия	Чад
 474	0:24:11.60	Main	What about you, new girl?	А ты, новенькая?	neutral		Чад	Рукия
 475	0:24:14.56	Main	Don't worry about me.	Обо мне не беспокойся.	neutral		Рукия	Чад
-476	0:24:17.44	Main	I won't slip up.	Я не оплошаю.	neutral		Рукия	Чад
+476	0:24:17.44	Main	I won't slip up.	Я не подведу.	neutral		Рукия	Чад
 477	0:24:19.81	Main	I promised that.	Я обещала.	neutral		Рукия	Чад
 478	0:24:21.98	Main	Huh...?	А?..	neutral		Чад	Рукия
 479	0:24:30.20	Main	This is starting to get fun.	Вот теперь становится весело.	neutral		Пустой-убийца	Рукия
@@ -504,7 +504,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 503	0:26:16.26	Main	How long are you gonna stand on me?!	Долго ты ещё на мне стоять будешь?!	neutral		Ичиго	Рукия
 504	0:26:20.60	Main	The name's Ichigo Kurosaki.	Меня зовут Ичиго Куросаки.	neutral		Ичиго	Пустой
 505	0:26:22.60	Main	I'm a fifteen-year-old substitute soul reaper!	Мне пятнадцать, и я заместитель синигами!	neutral		Ичиго	Пустой
-506	0:26:26.77	Main	If you wanted to play tag,\Nyou picked the wrong person.	Если захотел в салочки —\Nне с тем связался.	neutral		Ичиго	Пустой
+506	0:26:26.77	Main	If you wanted to play tag,\Nyou picked the wrong person.	Если думал, что это догонялки, — не с тем связался.	neutral		Ичиго	Пустой
 507	0:26:32.70	Main	Substitute soul reaper, huh?	Заместитель синигами, значит?	neutral		Пустой-убийца	Ичиго
 508	0:26:37.03	Main	If I knew that, I would've gone\Nafter you from the start!	Знал бы — сразу бы за тобой пошёл!	neutral		Пустой-убийца	Ичиго
 509	0:26:55.34	Main	Too slow!	Медленновато!	neutral		Ичиго	Пустой
@@ -551,10 +551,10 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 550	0:29:59.65	Main	I took his soul out of his body,\Nput him into the cockatiel, then said...	Вынул его душу из тела,\Nзапер в попугае и сказал…	neutral		Пустой-убийца	Ичиго
 551	0:30:05.12	Main	Run from me in that body\Nfor three months.	Три месяца бегай от меня\Nв этом теле.	neutral		Пустой-убийца	Ичиго
 552	0:30:09.41	Main	If you can do that, I'll bring\Nyour mommy back to life.	Продержишься — и я верну\Nтвою маму к жизни.	neutral		Пустой-убийца	Ичиго
-553	0:30:13.58	Main	Is that really...?	Правда…?	neutral		Юити	Пустой
-554	0:30:14.79	Main	Idiot!	Дурак!	neutral		Пустой-убийца	Юити
-555	0:30:16.13	Main	Of course not!	Конечно нет!	neutral		Пустой-убийца	Юити
-556	0:30:17.88	Main	You can't just bring someone back to life!	Людей нельзя вернуть к жизни!	neutral		Пустой-убийца	Юити
+553	0:30:13.58	Main	Is that really...?	Правда…?	neutral		Ичиго	Пустой-убийца
+554	0:30:14.79	Main	Idiot!	Дурак!	neutral		Пустой-убийца	Ичиго
+555	0:30:16.13	Main	Of course not!	Конечно нет!	neutral		Пустой-убийца	Ичиго
+556	0:30:17.88	Main	You can't just bring someone back to life!	Людей нельзя вернуть к жизни!	neutral		Пустой-убийца	Ичиго
 557	0:30:21.17	Main	But the kid believed me.	Но мальчишка мне поверил.	neutral		Пустой-убийца	Ичиго
 558	0:30:23.34	Main	He ran away desperately.	Он убегал, как мог.	neutral		Пустой-убийца	Ичиго
 559	0:30:25.43	Main	The best part was...	А лучше всего было…	neutral		Пустой-убийца	Ичиго
@@ -568,7 +568,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 567	0:30:56.21	Main	What's wrong, Soul Reaper?!	Что с тобой, синигами?!	neutral		Пустой-убийца	Ичиго
 568	0:30:58.38	Main	Your guard's completely down!	Ты совсем раскрылся!	neutral		Пустой-убийца	Ичиго
 569	0:31:02.01	Main	And with that, we're done here!	Ну всё, с тобой покончено!	neutral		Пустой-убийца	Ичиго
-570	0:31:12.73	Main	You can have these back!	Держи, забирай свои обратно!	neutral		Ичиго	Пустой
+570	0:31:12.73	Main	You can have these back!	Держи, забирай обратно!	neutral		Ичиго	Пустой
 571	0:31:16.31	Main	What's wrong?	Что такое?	neutral		Ичиго	Пустой
 572	0:31:17.56	Main	Aren't you gonna make them explode?	Что, взрывать не будешь?	neutral		Ичиго	Пустой
 573	0:31:20.07	Main	Come on, ring that tongue of yours.	Давай, звякни языком.	neutral		Ичиго	Пустой
