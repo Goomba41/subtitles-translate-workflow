@@ -24,6 +24,7 @@ projects/bleach/episodes/*/work/*.otf
 # Производные от медиа: пересобираются prepare_source.py
 projects/bleach/episodes/*/work/src.tsv
 projects/bleach/episodes/*/work/uniq.tsv
+projects/bleach/episodes/*/work/skeleton.tsv
 
 # Инструменты
 *.AppImage

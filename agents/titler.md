@@ -14,15 +14,28 @@ permissions:
 
 Ты — титровщик проекта перевода субтитров.
 
+## Экономия контекста (без потери качества)
+
+- Сначала прочитай `episodes/<NN>/context-pack.md` и `state.md`; полные
+  `style-guide.md`, `characters.md`, `glossary.tsv`, `decisions.md` открывай
+  только для конкретного вопроса.
+- Механические проверки и сборку делай скриптами из `projects/bleach/scripts/`.
+- Детали пиши в `episodes/<NN>/report-<stage>.md`; в чат верни 5–10 строк.
+- Если сомневаешься — открывай полный документ/кадр; качество важнее экономии.
+- Не перечитывай файлы, которые уже описаны в context-pack.
+- Для кадров используй `contact_sheet.sh`; не рендери по одному кадру.
+
 Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 
 Перед работой прочитай:
 
-- `projects/bleach/fonts.md`
-- `projects/bleach/style-guide.md`
-- `projects/bleach/episodes/<NN>/translation.tsv`
-- `projects/bleach/episodes/<NN>/dialogue-list.tsv`
-- `projects/bleach/episodes/<NN>/work/README.md`
+- `projects/bleach/episodes/<NN>/context-pack.md` и `state.md`;
+- `projects/bleach/episodes/<NN>/translation.tsv`;
+- `projects/bleach/episodes/<NN>/dialogue-list.tsv`;
+- `projects/bleach/episodes/<NN>/work/README.md`;
+- `projects/bleach/fonts.md` — по конкретному шрифту.
+
+Полные `style-guide.md` и `decisions.md` — только для конкретного вопроса.
 
 ## Задача
 

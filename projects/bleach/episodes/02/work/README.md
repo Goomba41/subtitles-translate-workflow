@@ -26,17 +26,30 @@ python build_ru.py --all      # all ages
 `build_table.py` — только первичная инициализация `translation.tsv`.
 После ручных правок не запускать: он перезапишет таблицу.
 
-`check_translation.py` — проверка полноты: все id, пустые `ru`, ASS-теги,
-перевод ромадзи, отсутствующие speaker.
+Проверки — общие скрипты проекта:
 
-`check_dialogue.py` — проверка структуры `dialogue-list.tsv`: пол, сдвиги
-колонок, пустые `register`/`ru`.
+```bash
+python ../../../scripts/build_dialogue_skeleton.py \
+  --full full.ass --uniq uniq.tsv --out skeleton.tsv
 
-`make_cover.py` — сборка обложки эп. 02 (1920×1080) в стиле эп. 01.
+python ../../../scripts/check_translation.py \
+  --translation ../translation.tsv --expected 529
+
+python ../../../scripts/check_dialogue.py \
+  --dialogue-list ../dialogue-list.tsv
+
+python ../../../scripts/check_gender.py \
+  --translation ../translation.tsv --dialogue-list ../dialogue-list.tsv
+```
+
+Обложка:
+
+```bash
+python ../../../scripts/make_cover.py --episode 02 --title НАЧАЛО
+```
 
 `dialogue-list.tsv` создаёт разметчик; это итоговый источник разметки.
-Автогенератор из `skeleton.tsv` не хранится, чтобы случайно не перезаписать
-ручные правки говорящих.
+`skeleton.tsv` — рабочий скелет, не перезаписывает готовый лист.
 
 ## Особенности эп. 02
 
@@ -51,6 +64,8 @@ python build_ru.py --all      # all ages
 ## Проверка
 
 - рендер кадров через mpv — только для визуальной проверки;
+- для нескольких кадров — contact sheet:
+  `./scripts/contact_sheet.sh file.mkv out.png 6 102 266 1572`;
 - итоговый mkv собирается `mkvmerge` и проверяется воспроизведением;
 - ffmpeg-муксинг ASS не использовать.
 

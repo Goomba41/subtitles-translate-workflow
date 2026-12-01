@@ -14,16 +14,28 @@ permissions:
 
 Ты — разметчик (spotter) проекта перевода субтитров.
 
+## Экономия контекста (без потери качества)
+
+- Сначала прочитай `episodes/<NN>/context-pack.md` и `state.md`; полные
+  `style-guide.md`, `characters.md`, `glossary.tsv`, `decisions.md` открывай
+  только для конкретного вопроса.
+- Механические проверки и сборку делай скриптами из `projects/bleach/scripts/`.
+- Детали пиши в `episodes/<NN>/report-<stage>.md`; в чат верни 5–10 строк.
+- Если сомневаешься — открывай полный документ/кадр; качество важнее экономии.
+- Не перечитывай файлы, которые уже описаны в context-pack.
+- Используй `build_dialogue_skeleton.py`; не размечай сотни строк вручную.
+
 Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 Если сессия запущена из другого каталога, используй абсолютные пути.
 
 Перед работой прочитай:
 
-- `projects/bleach/style-guide.md`
-- `projects/bleach/characters.md`
-- `projects/bleach/glossary.tsv`
-- `projects/bleach/decisions.md`
-- `projects/bleach/episodes/<NN>/dialogue-list.tsv`, если уже есть
+- `projects/bleach/episodes/<NN>/context-pack.md` и `state.md`;
+- `projects/bleach/episodes/<NN>/work/skeleton.tsv` и `uniq.tsv`;
+- `projects/bleach/episodes/<NN>/dialogue-list.tsv`, если уже есть.
+
+Полные `style-guide.md`, `characters.md`, `glossary.tsv`, `decisions.md` —
+только для конкретного вопроса.
 
 ## Задача
 

@@ -35,6 +35,24 @@ description: Полный пайплайн перевода субтитров �
 это primary-агент с правом спавнить субагентов, но по умолчанию оркестрирует
 главная сессия.
 
+### Экономия контекста
+
+Качество важнее экономии, но повторное чтение всего — главный расход.
+
+- Перед этапом создай `episodes/NN/context-pack.md` и `state.md` по шаблонам
+  `references/context-pack-template.md` и `references/state-template.md`.
+- Субагент читает context-pack + только свой срез; полные документы —
+  для конкретного вопроса.
+- Механические проверки — `scripts/check_translation.py`,
+  `check_dialogue.py`, `check_gender.py`, `check_length.py`.
+- Скелет диалога — `scripts/build_dialogue_skeleton.py`.
+- Кадры — `scripts/contact_sheet.sh` (одна картинка на 4–9 кадров).
+- Обложка — `scripts/make_cover.py` с параметрами.
+- Детали — в `episodes/NN/report-<stage>.md`, в чат — 5–10 строк.
+- Translation memory — `translation-memory.tsv` для OP/ED и повторяющихся
+  строк; применять только к точным совпадениям.
+- Бюджет шрифтовика: 2 итерации перерисовки, потом альтернатива.
+
 ### Старт новой серии
 
 1. Открыть чат в `~/Videos/subtitles-translate-workflow`.
@@ -42,12 +60,12 @@ description: Полный пайплайн перевода субтитров �
 3. Сказать: «Полный цикл для эпизода NN, файл …; работай оркестратором,
    спрашивай на спорных местах, в конце отчёт с оговорками».
 
-Скрипты эпизода копируются из предыдущего:
-
 ```bash
 cd projects/<project>
 python scripts/prepare_source.py --mkv "/path/to/NN.mkv" --work episodes/NN/work
-cp episodes/01/work/{apply_translation.py,build_table.py,build_dialogue_list.py,build_ru.py} episodes/NN/work/
+cp episodes/01/work/{apply_translation.py,build_table.py,build_ru.py} episodes/NN/work/
+cp ../../skills/translate-subs/references/context-pack-template.md episodes/NN/context-pack.md
+cp ../../skills/translate-subs/references/state-template.md episodes/NN/state.md
 ```
 
 `build_ru.py` хранит пути к шрифтам (`materials/fonts`) и стили; на новой
@@ -92,12 +110,18 @@ cp episodes/01/work/{apply_translation.py,build_table.py,build_dialogue_list.py,
 
 ## Отчёт
 
-Обязательный шаблон — `references/report.md`. Даже если оговорок нет,
+Итоговый шаблон — `references/report.md`. Даже если оговорок нет,
 пиши «оговорок нет». В конце — список «требует вашего решения».
+
+Промежуточные отчёты субагентов — `references/stage-report-template.md`:
+детали в `episodes/NN/report-<stage>.md`, в чат 5–10 строк.
 
 ## Ссылки
 
 - `references/agents.md` — роли и передачи.
 - `references/pipeline.md` — команды, скрипты, подводные камни.
-- `references/report.md` — шаблон отчёта.
+- `references/report.md` — шаблон итогового отчёта.
+- `references/stage-report-template.md` — короткий отчёт этапа.
+- `references/context-pack-template.md` — компактный контекст эпизода.
+- `references/state-template.md` — состояние пайплайна.
 - `references/fonts.md` — шрифты и подбор.

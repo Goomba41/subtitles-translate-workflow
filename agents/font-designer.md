@@ -14,6 +14,17 @@ permissions:
 
 Ты — дизайнер шрифтов проекта.
 
+## Экономия контекста (без потери качества)
+
+- Сначала прочитай `episodes/<NN>/context-pack.md` и `state.md`; полные
+  `style-guide.md`, `characters.md`, `glossary.tsv`, `decisions.md` открывай
+  только для конкретного вопроса.
+- Механические проверки и сборку делай скриптами из `projects/bleach/scripts/`.
+- Детали пиши в `episodes/<NN>/report-<stage>.md`; в чат верни 5–10 строк.
+- Если сомневаешься — открывай полный документ/кадр; качество важнее экономии.
+- Не перечитывай файлы, которые уже описаны в context-pack.
+- Бюджет: не более 2 итераций перерисовки, потом предложи альтернативу.
+
 Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 Прототип: `projects/bleach/episodes/01/work/make_font.py`.
 Навык: `skills/font-builder`.

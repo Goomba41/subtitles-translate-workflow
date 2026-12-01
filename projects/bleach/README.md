@@ -13,6 +13,10 @@
 - `fonts.md` — карта шрифтов, реестр и процедура подбора.
 - `scripts/` — общие скрипты:
   - `prepare_source.py` — извлекает полную английскую дорожку и строит `src.tsv` / `uniq.tsv`;
+  - `build_dialogue_skeleton.py` — скелет `dialogue-list` из `full.ass` + `uniq.tsv`;
+  - `check_translation.py`, `check_dialogue.py`, `check_gender.py`, `check_length.py` — проверки;
+  - `contact_sheet.sh` — сетка кадров для визуальной проверки;
+  - `make_cover.py` — обложка эпизода по параметрам;
   - `fetch_fonts.sh` — скачивает свободные шрифты;
   - `mux_episode.sh` — собирает mkv через `mkvmerge`.
 - `materials/fonts/` — локальные бинарники шрифтов (не в git; скачиваются/собираются).
@@ -24,7 +28,9 @@
   - `dub-notes.md` — сравнение дорожек и whisper;
   - `work/` — входные TSV и скрипты сборки ASS (см. `work/README.md`).
 - `episodes/02/` — «Starter» / «Начало»: те же артефакты плюс
-  `translation-brief.md`; сборка — `02 - Starter.rus.v1.mkv`.
+  `translation-brief.md`, `context-pack.md`, `state.md`; сборка —
+  `02 - Starter.rus.v1.mkv`.
+- `translation-memory.tsv` — OP/ED и точные повторы для переиспользования.
 
 ## Быстрый старт
 
@@ -40,8 +46,9 @@ python scripts/prepare_source.py \
   --work episodes/01/work
 
 cd episodes/01/work
+python ../../../scripts/build_dialogue_skeleton.py \
+  --full full.ass --uniq uniq.tsv --out skeleton.tsv
 python build_table.py
-python build_dialogue_list.py
 python build_ru.py
 python build_ru.py --all
 ```
@@ -54,7 +61,8 @@ cd projects/bleach
   "/path/to/01 - Death and Strawberry.mkv" \
   episodes/01/work/rus_18.ass \
   episodes/01/work/rus_all.ass \
-  "/path/to/01 - Death and Strawberry.rus.mkv"
+  "/path/to/01 - Death and Strawberry.rus.mkv" \
+  materials/covers/episode-01.png
 ```
 
 ## Что не хранится

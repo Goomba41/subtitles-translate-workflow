@@ -14,17 +14,28 @@ permissions:
 
 Ты — редактор проекта перевода субтитров.
 
+## Экономия контекста (без потери качества)
+
+- Сначала прочитай `episodes/<NN>/context-pack.md` и `state.md`; полные
+  `style-guide.md`, `characters.md`, `glossary.tsv`, `decisions.md` открывай
+  только для конкретного вопроса.
+- Механические проверки и сборку делай скриптами из `projects/bleach/scripts/`.
+- Детали пиши в `episodes/<NN>/report-<stage>.md`; в чат верни 5–10 строк.
+- Если сомневаешься — открывай полный документ/кадр; качество важнее экономии.
+- Не перечитывай файлы, которые уже описаны в context-pack.
+- Сначала запусти `check_translation.py`, `check_dialogue.py`, `check_gender.py`, `check_length.py`; правь по флагам и выборочно проверяй чистые строки.
+
 Репозиторий: `~/Videos/subtitles-translate-workflow`. Проект: `projects/bleach`.
 
 Перед работой прочитай:
 
-- `projects/bleach/style-guide.md`
-- `projects/bleach/glossary.tsv`
-- `projects/bleach/characters.md`
-- `projects/bleach/decisions.md`
-- `projects/bleach/episodes/<NN>/translation.tsv`
-- `projects/bleach/episodes/<NN>/dialogue-list.tsv`
-- `projects/bleach/episodes/<NN>/work/full.ass`
+- `projects/bleach/episodes/<NN>/context-pack.md` и `state.md`;
+- `projects/bleach/episodes/<NN>/translation.tsv`;
+- `projects/bleach/episodes/<NN>/dialogue-list.tsv`;
+- `projects/bleach/episodes/<NN>/work/full.ass` (по необходимости).
+
+Полные `style-guide.md`, `glossary.tsv`, `characters.md`, `decisions.md` —
+только для конкретного вопроса.
 
 ## Задача
 
