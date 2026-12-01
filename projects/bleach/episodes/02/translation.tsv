@@ -67,9 +67,9 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 66	0:02:02.64	Main	Man, what a miracle.	Вот это чудо.	neutral		Иссин	Ичиго
 67	0:02:05.40	Main	A truck rammed that far into our house\Nand we all came out uninjured.	Грузовик вон как глубоко\Nвлетел в дом, а мы все целы.	neutral		Иссин	Ичиго
 68	0:02:09.90	Main	It's more of a miracle\Nthat none of us woke up.	Скорее уж чудо,\Nчто никто из нас не проснулся.	neutral		Иссин	Ичиго
-69	0:02:14.20	Secondary	Thanks to that, the truck driver escaped.	Из-за этого водитель грузовика и сбежал.	neutral		Юдзу	Иссин
-70	0:02:16.49	Secondary	It's alright. He'll probably\Ncome back to apologize.	Да ладно. Наверняка вернётся\Nи извинится.	neutral		Карин	Юдзу
-71	0:02:19.41	Secondary	There's no way he'd come back!	Да ни за что он не вернётся!	neutral		Иссин	Карин
+69	0:02:14.20	Secondary	Thanks to that, the truck driver escaped.	Из-за этого водитель грузовика и сбежал.	neutral		Юдзу	—
+70	0:02:16.49	Secondary	It's alright. He'll probably\Ncome back to apologize.	Да ладно. Наверняка вернётся\Nи извинится.	neutral		Иссин	—
+71	0:02:19.41	Secondary	There's no way he'd come back!	Да ни за что он не вернётся!	neutral		Юдзу	—
 72	0:02:13.74	Thoughts	What's going on...? The girls' wounds\Nare gone like nothing happened.	Что происходит?.. У сестёр пропали раны,\Nбудто ничего и не было.	neutral		Ичиго	—
 73	0:02:18.45	Thoughts	And they all think the damage\Ncame from an accident.	И все уверены, что это просто\Nнесчастный случай.	neutral		Ичиго	—
 74	0:02:21.66	Thoughts	Is this some soul reaper cleanup service...?	Это что, у синигами есть служба уборки?..	neutral		Ичиго	—
@@ -84,7 +84,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 83	0:02:58.99	Main	Nah, that's okay.	Не, обойдёмся.	neutral		Ичиго	Тацуки
 84	0:03:00.87	Main	Chad, you'd just end up\Nbreaking the place even more.	Чад, ты только сильнее\Nвсё разнесёшь.	neutral		Ичиго	Садо
 85	0:03:03.95	Main	What's the next class?	Какой сейчас урок?	neutral		Ичиго	Тацуки
-86	0:03:05.33	Main	Modern Nations.	Обществознание.	neutral		Тацуки	Ичиго
+86	0:03:05.33	Main	Modern Nations.	Обществознание.	neutral		одноклассник	Ичиго
 87	0:03:06.29	Main	Oh, are you Kurosaki?	О, ты Куросаки?	neutral		Рукия	Ичиго
 88	0:03:10.75	Main	I will be sitting next to you from now on.	Теперь я буду сидеть рядом с тобой.	neutral		Рукия	Ичиго
 89	0:03:13.01	Main	I'm Kuchiki.	Я Кучики.	neutral		Рукия	Ичиго
@@ -134,8 +134,8 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 133	0:05:08.12	Main	Sorry to disappoint.	Извини, если разочаровал.	neutral		Ичиго	Рукия
 134	0:05:11.75	Main	Very well.	Что ж.	neutral		Рукия	Ичиго
 135	0:05:13.58	Main	Then you leave me no choice.	Тогда у меня нет другого выхода.	neutral		Рукия	Ичиго
-136	0:05:15.71	Main	Hey!	Эй!	neutral		Ичиго	Рукия
-137	0:05:16.46	Main	Huh?	А?	neutral		Рукия	Ичиго
+136	0:05:15.71	Main	Hey!	Эй!	neutral		Рукия	Ичиго
+137	0:05:16.46	Main	Huh?	А?	neutral		Ичиго	Рукия
 138	0:05:25.85	Main	M-My body!	М-моё тело!	neutral		Ичиго	Рукия
 139	0:05:27.97	Main	Hey, what'd you do to me?!	Эй, что ты со мной сделала?!	neutral		Ичиго	Рукия
 140	0:05:30.18	Main	Come with me.	Идём со мной.	neutral		Рукия	Ичиго
@@ -172,9 +172,9 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 171	0:08:00.04	Main	If you don't wanna be scared like that\Nagain, hurry up and pass on already.	Если не хочешь снова так перепугаться,\Nпоторопись и отправляйся дальше.	neutral		Ичиго	ребёнок
 172	0:08:15.35	Main	That was an excellent soul burial.	Погребение души получилось отличным.	neutral		Рукия	Ичиго
 173	0:08:20.60	Main	I'm going back.	Я возвращаюсь.	neutral		Рукия	Ичиго
-174	0:08:31.66	Main	Oh, hear me, God...	О Господь, услышь меня…	neutral		дух ребёнка	—
-175	0:08:33.58	Main	Why was I born unto this world?	Зачем я был рождён в этот мир?	neutral		дух ребёнка	—
-176	0:08:37.08	Main	I entreat thee, please suffer me\Nto return unto thee once mor–	Молю тебя, позволь мне\Nвернуться к тебе ещё раз—	neutral		дух ребёнка	—
+174	0:08:31.66	Main	Oh, hear me, God...	О Господь, услышь меня…	neutral		Рукия	ребёнок
+175	0:08:33.58	Main	Why was I born unto this world?	Зачем я был рождён в этот мир?	neutral		Рукия	ребёнок
+176	0:08:37.08	Main	I entreat thee, please suffer me\Nto return unto thee once mor–	Молю тебя, позволь мне\Nвернуться к тебе ещё раз—	neutral		Рукия	ребёнок
 177	0:08:41.88	Main	Shut up already!	Да замолчи ты уже!	neutral		Ичиго	дух ребёнка
 178	0:08:44.04	Main	What's wrong with you? I'm trying\Nto study contemporary language!	Что с тобой? Я пытаюсь\Nизучать современный язык!	neutral		Рукия	Ичиго
 179	0:08:47.51	Main	No one talks like that anymore!	Так уже никто не говорит!	neutral		Ичиго	Рукия
@@ -380,7 +380,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 379	0:20:45.97	Main	She's currently just a soul.	Сейчас она просто душа.	neutral		Рукия	Ичиго
 380	0:20:50.14	Main	Orihime is dead!	Орихиме мертва!	neutral		Рукия	Ичиго
 381	0:21:07.45	Main	Crap!	Чёрт!	strong	Блин!	Ичиго	—
-382	0:21:08.04	Main	Don't move!	Не двигайся!	neutral		Ичиго	Орихиме
+382	0:21:08.04	Main	Don't move!	Не двигайся!	neutral		Сора	Ичиго
 383	0:21:15.92	Main	Let go! Let me go!	Отпусти! Отпусти меня!	neutral		Тацуки	—
 384	0:21:18.05	Main	Kurosaki...	Куросаки…	neutral		Орихиме	Ичиго
 385	0:21:19.55	Main	Let go!	Отпусти!	neutral		Тацуки	—
@@ -500,14 +500,14 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 499	0:29:13.23	Main	See you later.	До встречи.	neutral		Сора	Орихиме
 500	0:29:54.40	Main	It's true, I'm telling you!	Это правда, говорю вам!	neutral		Орихиме	класс
 501	0:29:56.57	Main	A sumo champion came to my apartment\Nand blew a hole in the wall with a gun!	Ко мне в квартиру пришёл чемпион по сумо\Nи прострелил стену из пистолета!	neutral		Орихиме	класс
-502	0:30:02.66	Main	You and your stories.	Опять твои истории.	neutral		одноклассник	Орихиме
-503	0:30:04.28	Main	Try something a bit more believable.	Придумай что-нибудь поубедительнее.	neutral		одноклассник	Орихиме
-504	0:30:06.66	Main	"Like ""a pro-wrestler came and had\Nan out-of-ring grudge match."""	Скажи лучше, что рестлер пришёл\Nи устроил разборку вне ринга.	neutral		одноклассник	Орихиме
-505	0:30:10.25	Main	Well, I really like that mischievous\Nmind of yours, Hime.	А мне нравится эта твоя озорная\Nфантазия, Химе.	neutral		Тидзуру	Орихиме
+502	0:30:02.66	Main	You and your stories.	Опять твои истории.	neutral		Махана	Орихиме
+503	0:30:04.28	Main	Try something a bit more believable.	Придумай что-нибудь поубедительнее.	neutral		Махана	Орихиме
+504	0:30:06.66	Main	"Like ""a pro-wrestler came and had\Nan out-of-ring grudge match."""	Скажи лучше, что рестлер пришёл\Nи устроил разборку вне ринга.	neutral		Махана	Орихиме
+505	0:30:10.25	Main	Well, I really like that mischievous\Nmind of yours, Hime.	А мне нравится эта твоя озорная\Nфантазия, Химе.	neutral		Чизуру	Орихиме
 506	0:30:15.00	Main	It's really true!	Это правда!	neutral		Орихиме	класс
 507	0:30:16.67	Main	Right, Tatsuki?	Правда, Тацуки?	neutral		Орихиме	Тацуки
-508	0:30:19.46	Main	Wow!	Ого!	neutral		Тидзуру	—
-509	0:30:20.51	Main	You're selling the same story, Tatsuki?!	Ты ту же байку толкаешь, Тацуки?!	neutral		одноклассник	Тацуки
+508	0:30:19.46	Main	Wow!	Ого!	neutral		Чизуру	—
+509	0:30:20.51	Main	You're selling the same story, Tatsuki?!	Ты ту же байку толкаешь, Тацуки?!	neutral		Махана	Тацуки
 510	0:30:22.76	Main	I mean, it's like...	Ну, это как бы…	neutral		Тацуки	—
 511	0:30:21.88	Main	Is this 'cause of what you did last night?	Это из-за того, что ты сделала ночью?	neutral		Ичиго	Рукия
 512	0:30:24.43	Main	Yes.	Да.	neutral		Рукия	Ичиго
