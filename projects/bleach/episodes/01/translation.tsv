@@ -6,7 +6,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 5	0:01:19.85	Bleach OP 01 - English	Look inside, a bunch of paths for a fresh start	Загляни внутрь — множество путей к новому началу	neutral			
 6	0:01:21.94	Bleach OP 01 - English	Look back, time flashes everyone by	Оглянись — время проносится мимо всех	neutral			
 7	0:01:23.85	Bleach OP 01 - English	Shooting stars always passed without a cry	Падающие звёзды всегда уходили беззвучно	neutral			
-8	0:01:25.90	Bleach OP 01 - English	But shut your eyes and listen close, they say "Goodbye"	Но закрой глаза и прислушайся — они говорят «прощай»	neutral			
+8	0:01:25.90	Bleach OP 01 - English	"But shut your eyes and listen close, they say ""Goodbye"""	Но закрой глаза и прислушайся — они говорят «прощай»	neutral			
 9	0:01:29.65	Bleach OP 01 - English	Now that the light's shining, don't give in	Теперь, когда свет сияет, не сдавайся	neutral			
 10	0:01:31.57	Bleach OP 01 - English	They won't stop 'till you can look within	Они не остановятся, пока ты не заглянешь в себя	neutral			
 11	0:01:33.70	Bleach OP 01 - English	It's not hard to find that Light of Glory	Найти этот Свет Славы несложно	neutral			
@@ -110,7 +110,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 109	0:04:48.39	Main	When did you get here?!	Когда ты успел прийти?!	neutral		Ичиго	призрак
 110	0:04:50.06	Main	I help them all the time\Nand more keep coming, damn it!	Я им помогаю постоянно, а их всё больше, твою мать!	strong	Я им помогаю постоянно, а их всё больше, вот беда!	Ичиго	призрак
 111	0:04:52.81	Main	Thanks for the food.	Спасибо за еду.	neutral		Ичиго	семья
-112	0:04:55.36	Main	Ichigo sure has it rough being so popular.	Тяжко Ичиго с такой популярностью.	neutral		Юдзу	Карин
+112	0:04:55.36	Main	Ichigo sure has it rough being so popular.	Тяжко братцу Ичиго с такой популярностью.	neutral		Карин	Юдзу
 113	0:04:58.74	Main	But you know, I'm kind of jealous.	Но знаешь, я даже завидую.	neutral		Карин	Юдзу
 114	0:05:01.49	Main	I can sense presences\Nbut almost never see them.	Я чувствую, когда они рядом, но почти никогда их не вижу.	neutral		Карин	Юдзу
 115	0:05:05.49	Main	Well, I don't believe in ghosts and stuff, so...	Ну, я не верю во всяких призраков, так что…	neutral		Карин	Юдзу
@@ -154,8 +154,8 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 153	0:07:25.63	Main	Very well, I shall tell you.	Хорошо, я тебе расскажу.	neutral		Рукия	Ичиго
 154	0:07:28.84	Main	I... am a soul reaper.	Я… синигами.	neutral		Рукия	Ичиго
 155	0:07:38.94	Main	I got it.	Понял.	neutral		Ичиго	Рукия
-156	0:07:40.06	Main	So, you're a "soul reaper"...	Значит, ты «синигами»…	neutral		Ичиго	Рукия
-157	0:07:42.73	Main	and you came all the way from this\N"Soul Society" place to deal with evil spirits?	и пришла сюда из самого «Общества душ», чтобы разбираться со злыми духами?	neutral		Ичиго	Рукия
+156	0:07:40.06	Main	"So, you're a ""soul reaper""..."	Значит, ты «синигами»…	neutral		Ичиго	Рукия
+157	0:07:42.73	Main	"and you came all the way from this\N""Soul Society"" place to deal with evil spirits?"	и пришла сюда из самого «Общества душ», чтобы разбираться со злыми духами?	neutral		Ичиго	Рукия
 158	0:07:49.24	Main	Okay, makes sense to...	Ладно, это объясняет…	neutral		Ичиго	Рукия
 159	0:07:51.16	Main	Who would ever believe that, idiot!	Кто в это поверит, дура!	neutral	Кто в это поверит?!	Ичиго	Рукия
 160	0:07:54.12	Main	You can see spirits yet refuse\Nto believe in soul reapers?!	Ты видишь духов, но отказываешься верить в синигами?!	neutral		Рукия	Ичиго
@@ -176,7 +176,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 175	0:08:32.87	Main	That was one of the demon arts.	Это одно из искусств демонов.	neutral		Рукия	Ичиго
 176	0:08:35.12	Main	A high-level magic that can\Nonly be used by soul reapers.	Магия высокого уровня, доступная только синигами.	neutral		Рукия	Ичиго
 177	0:08:38.21	Main	Despite my appearance, I've lived\Nnearly ten times as long as you.	Несмотря на мою внешность, я живу почти в десять раз дольше тебя.	neutral		Рукия	Ичиго
-178	0:08:42.33	Main	Yet you dare call me a "pipsqueak"?	И ты смеешь называть меня «малявкой»?	neutral		Рукия	Ичиго
+178	0:08:42.33	Main	"Yet you dare call me a ""pipsqueak""?"	И ты смеешь называть меня «малявкой»?	neutral		Рукия	Ичиго
 179	0:08:44.67	Main	I would kill insolent fools like you,	Я бы убила таких наглых идиотов, как ты,	neutral		Рукия	Ичиго
 180	0:08:46.88	Main	but it just so happens that I am forbidden\Nto harm humans without orders.	но так вышло, что мне запрещено вредить людям без приказа.	neutral		Рукия	Ичиго
 181	0:08:51.55	Main	Be grateful, pipsqueak.	Скажи спасибо, сопляк.	strong	Скажи спасибо, мелкий.	Рукия	Ичиго
@@ -190,19 +190,19 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 189	0:09:15.49	Main	Unlike Hell, it is a restful place.	Это не ад. Там тихо и спокойно.	neutral		Рукия	призрак
 190	0:09:27.71	Main	What happened to that guy?	Что случилось с тем парнем?	neutral		Ичиго	Рукия
 191	0:09:32.05	Main	I sent him to the Soul Society.	Я отправила его в Общество душ.	neutral		Рукия	Ичиго
-192	0:09:34.55	Main	You humans call it "passing on."	Вы, люди, называете это «упокоением».	neutral		Рукия	Ичиго
+192	0:09:34.55	Main	"You humans call it ""passing on."""	Вы, люди, называете это «упокоением».	neutral		Рукия	Ичиго
 193	0:09:38.22	Main	It is one of the duties of a soul reaper.	Это одна из обязанностей синигами.	neutral		Рукия	Ичиго
 194	0:09:41.10	Main	I will explain in a way that even a brat\Nlike you will understand and believe.	Я объясню так, чтобы даже такой сопляк, как ты, понял и поверил.	strong	…чтобы даже такой мальчишка, как ты, понял и поверил.	Рукия	Ичиго
 195	0:09:47.44	Main	Listen closely.	Слушай внимательно.	neutral		Рукия	Ичиго
 196	0:09:48.61	Main	In this world, there are two types of souls.	В этом мире есть два вида душ.	neutral		Рукия	Ичиго
-197	0:09:51.53	Main	The first are "wholes," the ordinary spirits.	Первые — «целые», обычные духи.	neutral		Рукия	Ичиго
+197	0:09:51.53	Main	"The first are ""wholes,"" the ordinary spirits."	Первые — «целые», обычные духи.	neutral		Рукия	Ичиго
 198	0:09:54.70	Main	The spirits you know are of this type.	Те духи, которых ты видишь, — как раз такие.	neutral		Рукия	Ичиго
-199	0:09:57.58	Main	And the others are called "hollows."	А вторые называются «пустыми».	neutral		Рукия	Ичиго
+199	0:09:57.58	Main	"And the others are called ""hollows."""	А вторые называются «пустыми».	neutral		Рукия	Ичиго
 200	0:10:00.00	Main	They attack the living and dead\Nindiscriminately and eat their souls.	Они нападают без разбора на живых и мёртвых и пожирают их души.	neutral		Рукия	Ичиго
 201	0:10:03.83	Main	They are evil spirits.	Это злые духи.	neutral		Рукия	Ичиго
 202	0:10:06.38	Main	Do you have any questions so far?	Есть вопросы?	neutral		Рукия	Ичиго
 203	0:10:08.38	Main	Let's see...	Посмотрим…	neutral		Ичиго	Рукия
-204	0:10:09.50	Main	I'll start with "why do\Nyour drawings suck so bad?"	Начну с «почему ты так ужасно рисуешь?»	neutral		Ичиго	Рукия
+204	0:10:09.50	Main	"I'll start with ""why do\Nyour drawings suck so bad?"""	Начну с «почему ты так ужасно рисуешь?»	neutral		Ичиго	Рукия
 205	0:10:16.89	Main	What the hell are you doing?!	Что ты творишь?!	neutral		Рукия	Ичиго
 206	0:10:18.35	Main	Allow me to continue,\Nyour excellency Baron.	Позвольте продолжить, ваше превосходительство барон.	neutral		Рукия	Ичиго
 207	0:10:21.18	Main	Baron...?	Барон…?	neutral		Ичиго	Рукия
@@ -215,7 +215,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 214	0:10:46.42	Main	What are you talking about?!	О чём ты?!	neutral		Ичиго	Рукия
 215	0:10:48.09	Main	Didn't you hear that loud howl?!	Ты не слышала этот громкий вой?!	neutral		Ичиго	Рукия
 216	0:10:50.17	Main	That's gotta be the monster, right?!	Это же точно монстр, да?!	neutral		Ичиго	Рукия
-217	0:10:52.76	Main	"Loud howl"?	«Громкий вой»?	neutral		Рукия	Ичиго
+217	0:10:52.76	Main	Loud howl?	«Громкий вой»?	neutral		Рукия	Ичиго
 218	0:10:54.47	Main	I did not hear...	Я ничего не слышала…	neutral		Рукия	Ичиго
 219	0:10:57.89	Thoughts	The hollow!	Пустой!	neutral		Ичиго	—
 220	0:10:59.93	Main	That was definitely the cry of a hollow!	Это точно был крик пустого!	neutral		Ичиго	Рукия
@@ -275,7 +275,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 274	0:15:20.94	Main	I do not know if this will work...	Не знаю, сработает ли это…	neutral		Рукия	Ичиго
 275	0:15:23.19	Main	but there is no other hope.	но другой надежды нет.	neutral		Рукия	Ичиго
 276	0:15:30.37	Main	Give me the sword, Soul Reaper.	Дай мне меч, синигами.	neutral		Ичиго	Рукия
-277	0:15:33.58	Main	My name is not "Soul Reaper".	Меня зовут не «синигами».	neutral		Рукия	Ичиго
+277	0:15:33.58	Main	"My name is not ""Soul Reaper""."	Меня зовут не «синигами».	neutral		Рукия	Ичиго
 278	0:15:35.58	Main	It is Rukia Kuchiki.	Меня зовут Рукия Кучики.	neutral		Рукия	Ичиго
 279	0:15:42.13	Main	My name's...	Меня зовут…	neutral		Ичиго	Рукия
 280	0:15:44.71	Main	Ichigo Kurosaki.	Ичиго Куросаки.	neutral		Ичиго	Рукия
@@ -292,7 +292,7 @@ id	start	style	en	ru	register	ru_soft	speaker	addressee
 291	0:00:17.62	Main	We have no form, therefore we fear it.	У нас нет формы, поэтому мы боимся её.	neutral			
 292	0:00:21.50	Main	Yet because we are formless, we revere it.	Но поскольку мы бесформенны, мы её чтим.	neutral			
 293	0:00:37.64	Main	Thus fell the blade of fate.	Так пал клинок судьбы.	neutral			
-294	0:03:41.33	Note	"Kurosaki Clinic"	«Клиника Куросаки»	neutral			
+294	0:03:41.33	Note	Kurosaki Clinic	«Клиника Куросаки»	neutral			
 295	0:09:51.53	Main	Wholes\N(Good Spirits)	Целые\N(добрые духи)	neutral			
 296	0:09:57.33	Main	Hollows\N(Bad Spirits)	Пустые\N(злые духи)	neutral			
 297	0:10:25.18	Main	Soul Burial	Погребение души	neutral			
